@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 417 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 432 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -376,6 +376,14 @@
 - 位置: https://github.com/Fallen-leaves089/project-health
 - 调用: 未安装，收藏备查
 
+### [Fangx-AI/awesome-xiaodou（小豆皇帝模拟器技能）](cards/external-collection/fangx-ai-awesome-xiaodou.md)
+
+- 一句话: 豆包旗下小豆 App 的三省六部技能：减肥、健身、学英语等 30 个生活计划，发一条消息先排首周，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/Fangx-AI/awesome-xiaodou
+- 调用: 未安装，收藏备查
+
 ### [FindDataTechnology/fd-caas（需求转传播物技能集）](cards/external-collection/finddatatechnology-fd-caas.md)
 
 - 一句话: 把需求变成看得见听得见的东西（视频、文章、图表、文档、语音）的服务型技能集。
@@ -638,6 +646,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Leonxlnx/taste-skill
+- 调用: 未安装，收藏备查
+
+### [LinklyAI/best-skills（Agent 技能 Top 100 日榜）](cards/external-collection/linklyai-best-skills.md)
+
+- 一句话: 跨平台的 Agent 技能排行榜单技能：每日更新的 Top 100 榜单（安装量、涨势、社媒热度、官方榜等），只推荐与比对、不安装，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/LinklyAI/best-skills
 - 调用: 未安装，收藏备查
 
 ### [LottieFiles/motion-design-skill（LottieFiles 动态设计技能）](cards/external-collection/lottiefiles-motion-design-skill.md)
@@ -952,6 +968,14 @@
 - 位置: https://github.com/Vincentwei1021/video-shotcraft
 - 调用: 未安装，收藏备查
 
+### [Visdenda/skills（SEO 与 AI 搜索技能）](cards/external-collection/visdenda-skills.md)
+
+- 一句话: 面向 SEO 与 AI 搜索工作的 agent 技能：确定性站点诊断等，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/Visdenda/skills
+- 调用: 未安装，收藏备查
+
 ### [VoltAgent/awesome-agent-skills（1000+ 技能清单）](cards/external-collection/voltagent-awesome-agent-skills.md)
 
 - 一句话: 清单型合集：自称收录 1000+ 来自官方团队与社区的 agent skill（兼容 Claude Code / Codex / Gemini CLI / Cursor 等），仓内只有清单没有 SKILL.md 本体。
@@ -990,6 +1014,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/WenyuChiou/awesome-agentic-ai-zh
+- 调用: 未安装，收藏备查
+
+### [WireCatLabs/claude-plugins（WireCat 办公 CLI 技能集）](cards/external-collection/wirecatlabs-claude-plugins.md)
+
+- 一句话: WireCat 各 CLI 的 Claude Code 插件技能集：云盘、文件、日历、邮件、即时通讯、会议等，共 9 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/WireCatLabs/claude-plugins
 - 调用: 未安装，收藏备查
 
 ### [aaron-he-zhu/aaron-marketing-skills（120 个营销技能）](cards/external-collection/aaron-he-zhu-aaron-marketing-skills.md)
@@ -1062,6 +1094,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/ahmedmostafa147/whiteboard-lesson
+- 调用: 未安装，收藏备查
+
+### [aigorahub/elves（自主多批次开发技能）](cards/external-collection/aigorahub-elves.md)
+
+- 一句话: 让 Claude Code 与 Codex 自主多批次开发的技能：主技能 elves 加 council、cobbler 等别名形态，共 14 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/aigorahub/elves
 - 调用: 未安装，收藏备查
 
 ### [aiskillstore/marketplace（技能市场）](cards/external-collection/aiskillstore-marketplace.md)
@@ -1350,6 +1390,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/borghei/Claude-Skills
+- 调用: 未安装，收藏备查
+
+### [bruc3van/awesome-dsh-plugin-pro（DSH 插件审核目录·清单）](cards/external-collection/bruc3van-awesome-dsh-plugin-pro.md)
+
+- 一句话: 清单型合集：DeepSeek Harness（DSH）插件的审核目录与订阅源，自称 30,000+ 核实仓库、300 编辑精选，仓内无 SKILL.md 本体。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/bruc3van/awesome-dsh-plugin-pro
 - 调用: 未安装，收藏备查
 
 ### [cardene777/agent-shuriken（Claude Code 谨慎插件集）](cards/external-collection/cardene777-agent-shuriken.md)
@@ -1784,6 +1832,14 @@
 - 位置: https://github.com/flyboy-byte/toolbox
 - 调用: 未安装，收藏备查
 
+### [formationlane/llc-fees-skill（美国 LLC 费用技能）](cards/external-collection/formationlane-llc-fees-skill.md)
+
+- 一句话: 查美国各州 LLC 费用与年报截止日期的 agent 技能，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/formationlane/llc-fees-skill
+- 调用: 未安装，收藏备查
+
 ### [fortunto2/solo-factory（独立开发者创业流水线）](cards/external-collection/fortunto2-solo-factory.md)
 
 - 一句话: 一人公司的整条流水线——调研、验证、脚手架、搭建、规划、构建、部署、上线、复盘，51 个 SKILL.md。
@@ -2096,6 +2152,14 @@
 - 位置: https://github.com/irinabuht12-oss/marketing-skills
 - 调用: 未安装，收藏备查
 
+### [jacobdelljr/writing-context（个人文风写作技能）](cards/external-collection/jacobdelljr-writing-context.md)
+
+- 一句话: 用你自己的写作样本做参照、写出风格一致内容的 AI 技能，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/jacobdelljr/writing-context
+- 调用: 未安装，收藏备查
+
 ### [jaemyeong-hwnag/claude-marketplaces（Claude Code 插件市场与工程规范）](cards/external-collection/jaemyeong-hwnag-claude-marketplaces.md)
 
 - 一句话: Claude Code 插件市场：用 hooks、技能与 MCP 强制执行命名规范、GitHub 工作流、AI 测试覆盖、密钥扫描、压力测试与证据式 AI 评审，共 46 个 SKILL.md。
@@ -2110,6 +2174,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/jakubkrehel/skills
+- 调用: 未安装，收藏备查
+
+### [jamcgrath/music-theory-skill（爵士电子作曲技能）](cards/external-collection/jamcgrath-music-theory-skill.md)
+
+- 一句话: 给 Claude Code 的作曲技能 music-composer：按乐理写爵士风电子音乐，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/jamcgrath/music-theory-skill
 - 调用: 未安装，收藏备查
 
 ### [jamditis/claude-skills-journalism（新闻与学术技能）](cards/external-collection/jamditis-claude-skills-journalism.md)
@@ -2664,6 +2736,14 @@
 - 位置: https://github.com/nilbuild/stick-scene
 - 调用: 未安装，收藏备查
 
+### [novincode/creator-skills（人味内容创作技能集）](cards/external-collection/novincode-creator-skills.md)
+
+- 一句话: 让内容听起来像人写的 agent 技能集：故事、钩子、剧本、人味改写、配音、配乐等，共 24 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/novincode/creator-skills
+- 调用: 未安装，收藏备查
+
 ### [oaustegard/claude-skills（个人 Claude 技能合集，含 declauding）](cards/external-collection/oaustegard-claude-skills.md)
 
 - 一句话: 作者个人的 Claude 技能合集，226 个 SKILL.md，含去 AI 味改写技能 declauding、agent 路由、提问、图表、视频、Bluesky 等。
@@ -2976,6 +3056,14 @@
 - 位置: https://github.com/sheduxdev/beril
 - 调用: 未安装，收藏备查
 
+### [shenchuangwl/AI-to-Notion（AI 问答归档 Notion 技能）](cards/external-collection/shenchuangwl-ai-to-notion.md)
+
+- 一句话: 把 Claude Code、Codex 等 AI 编程工具的问答、需求/问题/决策记录与文档归档为 Notion 页面的技能，1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/shenchuangwl/AI-to-Notion
+- 调用: 未安装，收藏备查
+
 ### [sherifabdlnaby/skills（手作日常 AI 技能集）](cards/external-collection/sherifabdlnaby-skills.md)
 
 - 一句话: 作者日常经验手作的 AI 技能集：Git、Mise、CI/CD、K8s 排障、评审、快反馈模式等，自有约 20 个技能。
@@ -3136,6 +3224,14 @@
 - 位置: https://github.com/titanwings/distilly
 - 调用: 未安装，收藏备查
 
+### [tomoyaf/tiktok-slideshow-skill（TikTok 幻灯片视频技能）](cards/external-collection/tomoyaf-tiktok-slideshow-skill.md)
+
+- 一句话: 免费的 agent 技能：规划并制作 TikTok 幻灯片视频，兼容 Claude Code、Codex、Cursor、Gemini CLI，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/tomoyaf/tiktok-slideshow-skill
+- 调用: 未安装，收藏备查
+
 ### [tradermonty/claude-trading-skills（股票交易 74 技能）](cards/external-collection/tradermonty-claude-trading-skills.md)
 
 - 一句话: 给股票投资者与交易员的 Claude Code 技能：行情分析、技术图表、经济日历、选股器、交易策略开发，可交付约 74 个技能。
@@ -3182,6 +3278,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/vercel-labs/agent-browser
+- 调用: 未安装，收藏备查
+
+### [vercel-labs/agent-skills（Vercel 官方 Agent 技能集）](cards/external-collection/vercel-labs-agent-skills.md)
+
+- 一句话: Vercel 官方的 9 个 agent 技能：React/Next.js 最佳实践、Web 设计指南、视图过渡、Vercel 优化与部署，共 9 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/vercel-labs/agent-skills
 - 调用: 未安装，收藏备查
 
 ### [vercel-labs/skills（npx skills 工具与找技能技能）](cards/external-collection/vercel-labs-skills.md)
@@ -3272,6 +3376,14 @@
 - 位置: https://github.com/why20261/kuaishou-opportunity-research
 - 调用: 未安装，收藏备查
 
+### [will-wright-eng/skills（设计评审与研究方法技能集）](cards/external-collection/will-wright-eng-skills.md)
+
+- 一句话: Claude Code 与其他编码 agent 的技能集：设计评审、自主研究方法、代码库架构、ADR 蒸馏等，共 19 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/will-wright-eng/skills
+- 调用: 未安装，收藏备查
+
 ### [wshobson/agents（多 harness 插件市场）](cards/external-collection/wshobson-agents.md)
 
 - 一句话: 面向多 harness 的 agentic 插件市场（Claude Code / Codex / Cursor / OpenCode / Copilot / Antigravity / Pi），含 185 个 SKILL.md。
@@ -3286,6 +3398,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/xikhar/papercraft
+- 调用: 未安装，收藏备查
+
+### [yan-labs/yan-skills（Yan 的 Agent 技能集）](cards/external-collection/yan-labs-yan-skills.md)
+
+- 一句话: Yan 的 agent 技能合集：Google Trends SEO 工作流、AI 新闻、外链、博客、出图与 agent 编队，共 11 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/yan-labs/yan-skills
 - 调用: 未安装，收藏备查
 
 ### [ydmitry/skill-finder（找技能的技能）](cards/external-collection/ydmitry-skill-finder.md)
