@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 432 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 454 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -118,6 +118,62 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/23blocks-OS/ai-maestro
+- 调用: 未安装，收藏备查
+
+### [ADRenaline-Suite/plugin-documentation（文档写作插件）](cards/external-collection/adrenaline-suite-plugin-documentation.md)
+
+- 一句话: 文档写作插件：按 Diataxis 类型一次写一份面向读者的文档，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ADRenaline-Suite/plugin-documentation
+- 调用: 未安装，收藏备查
+
+### [ADRenaline-Suite/plugin-project-context（项目上下文插件）](cards/external-collection/adrenaline-suite-plugin-project-context.md)
+
+- 一句话: 项目上下文插件：记录项目的现状图——边界、有来源的事实、适配的 ADRenaline 插件，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ADRenaline-Suite/plugin-project-context
+- 调用: 未安装，收藏备查
+
+### [ADRenaline-Suite/plugin-project-manager（项目管理插件）](cards/external-collection/adrenaline-suite-plugin-project-manager.md)
+
+- 一句话: 项目管理插件：写用例、跨仓任务、进度报告、冲刺计划与排好序的 backlog，共 5 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ADRenaline-Suite/plugin-project-manager
+- 调用: 未安装，收藏备查
+
+### [ADRenaline-Suite/plugin-software-architect（软件架构师插件）](cards/external-collection/adrenaline-suite-plugin-software-architect.md)
+
+- 一句话: 软件架构师插件：评估架构，写 4+1 视图与 arc42 手册，每节白话加一张图，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ADRenaline-Suite/plugin-software-architect
+- 调用: 未安装，收藏备查
+
+### [ADRenaline-Suite/plugin-ui-ux-design（UI/UX 设计插件）](cards/external-collection/adrenaline-suite-plugin-ui-ux-design.md)
+
+- 一句话: UI/UX 设计插件：从任务到交付与评估，设计屏幕的体验与界面，不写代码，共 8 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ADRenaline-Suite/plugin-ui-ux-design
+- 调用: 未安装，收藏备查
+
+### [ADRenaline-Suite/plugin-uml-diagrams（UML 图绘制插件）](cards/external-collection/adrenaline-suite-plugin-uml-diagrams.md)
+
+- 一句话: UML 图绘制插件：9 种 UML 1.5 图与 14 种 UML 2.5.1 图各按自家符号画，不混版本，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ADRenaline-Suite/plugin-uml-diagrams
+- 调用: 未安装，收藏备查
+
+### [ADRenaline-Suite/plugin-ux-writing（界面文案写作插件）](cards/external-collection/adrenaline-suite-plugin-ux-writing.md)
+
+- 一句话: 界面文案写作插件：按产品语言写界面文案，兼顾语气与术语表，共 4 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ADRenaline-Suite/plugin-ux-writing
 - 调用: 未安装，收藏备查
 
 ### [AIPMAndy/ClearSkill（磁盘清理决策技能）](cards/external-collection/aipmandy-clearskill.md)
@@ -454,6 +510,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/HuaHua-Technophile/qoder-task-manager
+- 调用: 未安装，收藏备查
+
+### [Hutchy147/AllForOne（AllForOne 技能合集）](cards/external-collection/hutchy147-allforone.md)
+
+- 一句话: AllForOne 技能合集：Claude Code 用的技能、插件、MCP 与工具，西英双语，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Hutchy147/AllForOne
 - 调用: 未安装，收藏备查
 
 ### [Illyism/seo-skills（开源 SEO 技能集）](cards/external-collection/illyism-seo-skills.md)
@@ -958,6 +1022,14 @@
 - 来源: 外部
 - 许可: NOASSERTION
 - 位置: https://github.com/TACTlancer/tact-profile
+- 调用: 未安装，收藏备查
+
+### [Victris-AI/victris-arena-sdk（Victris Arena 竞技场 SDK 技能）](cards/external-collection/victris-ai-victris-arena-sdk.md)
+
+- 一句话: Victris Arena SDK 附带的 agent 技能：起手 bot、JS/Python 模拟器、对战、赛后复盘与可靠性，共 5 个技能、两处存放 10 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Victris-AI/victris-arena-sdk
 - 调用: 未安装，收藏备查
 
 ### [Vincentwei1021/video-shotcraft（AI 视频制作技能）](cards/external-collection/vincentwei1021-video-shotcraft.md)
@@ -1840,6 +1912,14 @@
 - 位置: https://github.com/formationlane/llc-fees-skill
 - 调用: 未安装，收藏备查
 
+### [fortuneflick/agentisend-claude-plugin（AgentiSend 技能插件）](cards/external-collection/fortuneflick-agentisend-claude-plugin.md)
+
+- 一句话: AgentiSend 的 agent 技能与插件：Claude Code / Cursor / Grok Build 的插件清单与托管 MCP 服务器，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/fortuneflick/agentisend-claude-plugin
+- 调用: 未安装，收藏备查
+
 ### [fortunto2/solo-factory（独立开发者创业流水线）](cards/external-collection/fortunto2-solo-factory.md)
 
 - 一句话: 一人公司的整条流水线——调研、验证、脚手架、搭建、规划、构建、部署、上线、复盘，51 个 SKILL.md。
@@ -1976,6 +2056,14 @@
 - 位置: https://github.com/greensock/gsap-skills
 - 调用: 未安装，收藏备查
 
+### [guaikei/douyin-reply（抖音评论回复数据技能）](cards/external-collection/guaikei-douyin-reply.md)
+
+- 一句话: 抖音评论回复数据技能：回复列表与回复数按需取回，评论结果返回 reply_comment / reply_comment_total，公开数据只读，输出结构化 JSON，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/guaikei/douyin-reply
+- 调用: 未安装，收藏备查
+
 ### [guaikei/dy-diagnosis（抖音账号诊断技能）](cards/external-collection/guaikei-dy-diagnosis.md)
 
 - 一句话: 抖音账号诊断技能：博主作品、作品表现、评论反馈与对标账号，只读公开数据，另支持用户与达人搜索、公域获客与竞品分析，根目录 1 个 SKILL.md。
@@ -2000,6 +2088,22 @@
 - 位置: https://github.com/guaikei/ks-video
 - 调用: 未安装，收藏备查
 
+### [guaikei/kuaishou-reply（快手评论回复数据技能）](cards/external-collection/guaikei-kuaishou-reply.md)
+
+- 一句话: 快手评论回复数据技能：回复数按需取回，评论结果返回 sub_comment_count，公开数据只读，输出结构化 JSON，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/guaikei/kuaishou-reply
+- 调用: 未安装，收藏备查
+
+### [guaikei/tiktok-reply（TikTok 评论回复数据技能）](cards/external-collection/guaikei-tiktok-reply.md)
+
+- 一句话: TikTok 评论回复数据技能：回复数按需取回，评论结果返回 reply_comment_total，公开数据只读，输出多语言结构化 JSON，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/guaikei/tiktok-reply
+- 调用: 未安装，收藏备查
+
 ### [guaikei/tt-diagnosis（TikTok 账号诊断技能）](cards/external-collection/guaikei-tt-diagnosis.md)
 
 - 一句话: TikTok 账号诊断技能：博主作品、作品表现、评论反馈与对标账号，只读公开数据，输出多语言结构化 JSON，根目录 1 个 SKILL.md。
@@ -2016,12 +2120,36 @@
 - 位置: https://github.com/guaikei/tt-video
 - 调用: 未安装，收藏备查
 
+### [guaikei/weibo-reply（微博评论回复数据技能）](cards/external-collection/guaikei-weibo-reply.md)
+
+- 一句话: 微博评论回复数据技能：热搜榜、关键词搜索、单条微博评论，公开数据只读，输出结构化 JSON，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/guaikei/weibo-reply
+- 调用: 未安装，收藏备查
+
 ### [guaikei/xhs-diagnosis（小红书账号诊断技能）](cards/external-collection/guaikei-xhs-diagnosis.md)
 
 - 一句话: 小红书账号诊断技能：博主作品、作品表现、评论反馈与对标账号，只读公开数据，为账号诊断提供结构化 JSON，根目录 1 个 SKILL.md。
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/guaikei/xhs-diagnosis
+- 调用: 未安装，收藏备查
+
+### [guaikei/xiao-hong-shu-reply（小红书评论回复数据技能）](cards/external-collection/guaikei-xiao-hong-shu-reply.md)
+
+- 一句话: 小红书评论回复数据技能：回复列表按需取回，评论结果返回 sub_comments，公开数据只读，输出结构化 JSON，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/guaikei/xiao-hong-shu-reply
+- 调用: 未安装，收藏备查
+
+### [guaikei/xiaohongshu-reply（小红书评论回复数据技能）](cards/external-collection/guaikei-xiaohongshu-reply.md)
+
+- 一句话: 小红书评论回复数据技能：回复列表按需取回，评论结果返回 sub_comments，公开数据只读，输出结构化 JSON，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/guaikei/xiaohongshu-reply
 - 调用: 未安装，收藏备查
 
 ### [guanmo-ai/guanmo-studio（观默工作室 · 产品宣传片）](cards/external-collection/guanmo-ai-guanmo-studio.md)
@@ -2038,6 +2166,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/hany202507/finance-ai-skills
+- 调用: 未安装，收藏备查
+
+### [hariharanvisves/indian-market-skills（印度市场技能集）](cards/external-collection/hariharanvisves-indian-market-skills.md)
+
+- 一句话: 面向印度市场的 agent 技能与评审 agent：资本利得税、个税申报、F&O、NSE 数据、回测与券商 API，共 22 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/hariharanvisves/indian-market-skills
 - 调用: 未安装，收藏备查
 
 ### [heartleo/zlib（Z-Library 命令行工具）](cards/external-collection/heartleo-zlib.md)
@@ -2350,6 +2486,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/konlu/story-studio
+- 调用: 未安装，收藏备查
+
+### [kotaooka/app-dev-workflow（日语 App 开发流程技能）](cards/external-collection/kotaooka-app-dev-workflow.md)
+
+- 一句话: 让 Claude 做 App 时的推进方法技能：从需求到交付的开发流程，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/kotaooka/app-dev-workflow
 - 调用: 未安装，收藏备查
 
 ### [krillinai/OpenCreator（AI 创作工作台技能）](cards/external-collection/krillinai-opencreator.md)
@@ -2832,6 +2976,14 @@
 - 位置: https://github.com/pbakaus/impeccable
 - 调用: 未安装，收藏备查
 
+### [pfangueiro/claude-code-agents（SDLC 专家 Agent 与工作流技能集）](cards/external-collection/pfangueiro-claude-code-agents.md)
+
+- 一句话: Claude Code 与 Codex 共用的 SDLC 框架：用户级专家 agent 与工作流技能，共 30 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/pfangueiro/claude-code-agents
+- 调用: 未安装，收藏备查
+
 ### [phuryn/pm-skills（产品经理技能市场）](cards/external-collection/phuryn-pm-skills.md)
 
 - 一句话: 产品经理的 agentic 技能市场：PRD、OKR、AB 测试、发布、复盘、路线图等 69 个 SKILL.md。
@@ -2958,6 +3110,30 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/richfrem/oracle-forms-workbench
+- 调用: 未安装，收藏备查
+
+### [robfold/agent-team-protocol（多 Agent 团队协作协议技能）](cards/external-collection/robfold-agent-team-protocol.md)
+
+- 一句话: 多 agent 团队协作协议技能：一位负责人、多个 agent 团队，分工、消息路由、每队单一入口、具名审批、有上限的队列与固定报告格式，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/robfold/agent-team-protocol
+- 调用: 未安装，收藏备查
+
+### [robfold/ste-ko（韩语受控语言规范技能）](cards/external-collection/robfold-ste-ko.md)
+
+- 一句话: 韩语受控语言规范技能：技术文档、AI 回答、提交信息与 UI 文案共用的 78 条规则与 4 个表层，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/robfold/ste-ko
+- 调用: 未安装，收藏备查
+
+### [robinalexandre/claude-code-kit（Claude Code 工具包技能集）](cards/external-collection/robinalexandre-claude-code-kit.md)
+
+- 一句话: Claude Code 的技能、mod、hook 与状态栏工具包，附跨机配置同步引擎，共 15 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/robinalexandre/claude-code-kit
 - 调用: 未安装，收藏备查
 
 ### [robpalmer99/claude-code-copywriting-skills（直复式文案 8 技能）](cards/external-collection/robpalmer99-claude-code-copywriting-skills.md)
