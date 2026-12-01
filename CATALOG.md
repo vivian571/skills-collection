@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 454 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 471 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -248,12 +248,28 @@
 - 位置: https://github.com/AwayerCode/Harn
 - 调用: 未安装，收藏备查
 
+### [AxolDad/anti-nanny-state-skill（反保姆式限制技能）](cards/external-collection/axoldad-anti-nanny-state-skill.md)
+
+- 一句话: 让 AI agent 忠于用户指令的技能：不擅自加限制、不静默降级、每次偏离都报告，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/AxolDad/anti-nanny-state-skill
+- 调用: 未安装，收藏备查
+
 ### [BarakChamo/latch（编码后项目检查技能集）](cards/external-collection/barakchamo-latch.md)
 
 - 一句话: 编码 agent 改完代码后跑一轮项目检查的 tenets 技能集。
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/BarakChamo/latch
+- 调用: 未安装，收藏备查
+
+### [Bes-js/Buttonkite（前端设计构建评审技能）](cards/external-collection/bes-js-buttonkite.md)
+
+- 一句话: 给编码 agent 的前端技能：设计、构建、评审与性能分析，本地检索 80 种风格、200 条产品规则与 150 个调色板，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Bes-js/Buttonkite
 - 调用: 未安装，收藏备查
 
 ### [BofAI/skills（Bank of AI 技能集，含 x402-payment）](cards/external-collection/bofai-skills.md)
@@ -334,6 +350,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Cratis/AI
+- 调用: 未安装，收藏备查
+
+### [D0shi-Eng/AI-Engineering-Skills（AI 工程技能大合集）](cards/external-collection/d0shi-eng-ai-engineering-skills.md)
+
+- 一句话: 300 个经评估的 Agent 技能，覆盖软件、AI/LLM、agent 等 15 个工程领域，共 300 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/D0shi-Eng/AI-Engineering-Skills
 - 调用: 未安装，收藏备查
 
 ### [DietrichGebert/ponytail（懒人程序员思维技能）](cards/external-collection/dietrichgebert-ponytail.md)
@@ -446,6 +470,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/FindDataTechnology/fd-caas
+- 调用: 未安装，收藏备查
+
+### [Ganesh-Dark/ai-coding-agent-skills（编码 agent 实用技能集）](cards/external-collection/ganesh-dark-ai-coding-agent-skills.md)
+
+- 一句话: 给编码 agent 的实用技能集：防 token 浪费、幽灵 API、范围蔓延、重复代码、静默错误与假测试，共 17 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Ganesh-Dark/ai-coding-agent-skills
 - 调用: 未安装，收藏备查
 
 ### [GangJaeYu/harness_loop_full_korean（韩语 agent 开发循环）](cards/external-collection/gangjaeyu-harness-loop-full-korean.md)
@@ -750,6 +782,22 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/MSKazemi/reachweaver
+- 调用: 未安装，收藏备查
+
+### [Microck/ordinary-claude-skills（聚合型技能大合集）](cards/external-collection/microck-ordinary-claude-skills.md)
+
+- 一句话: 聚合型技能大合集：skills_all/ 下 2,148 个 SKILL.md，作者自称「不起眼的」技能与资源合集。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/Microck/ordinary-claude-skills
+- 调用: 未安装，收藏备查
+
+### [Mingo07-dev/Clean_your_phone（手机清理技术员技能）](cards/external-collection/mingo07-dev-clean-your-phone.md)
+
+- 一句话: AI 手机技术员技能：安全精简安卓手机（无需 root、可逆），并审查 iPhone 隐私设置，共 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Mingo07-dev/Clean_your_phone
 - 调用: 未安装，收藏备查
 
 ### [Moh4696/cinematic-skill（纯代码叙事电影技能）](cards/external-collection/moh4696-cinematic-skill.md)
@@ -1464,6 +1512,14 @@
 - 位置: https://github.com/borghei/Claude-Skills
 - 调用: 未安装，收藏备查
 
+### [browser-use/browser-use（浏览器 agent 基础设施技能集）](cards/external-collection/browser-use-browser-use.md)
+
+- 一句话: 开源浏览器 agent 基础设施，skills/ 下 6 个技能目录，已确认 x402 技能含 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/browser-use/browser-use
+- 调用: 未安装，收藏备查
+
 ### [bruc3van/awesome-dsh-plugin-pro（DSH 插件审核目录·清单）](cards/external-collection/bruc3van-awesome-dsh-plugin-pro.md)
 
 - 一句话: 清单型合集：DeepSeek Harness（DSH）插件的审核目录与订阅源，自称 30,000+ 核实仓库、300 编辑精选，仓内无 SKILL.md 本体。
@@ -1928,6 +1984,14 @@
 - 位置: https://github.com/fortunto2/solo-factory
 - 调用: 未安装，收藏备查
 
+### [francosae/maneki-vfx（Godot 游戏特效技能）](cards/external-collection/francosae-maneki-vfx.md)
+
+- 一句话: Godot 4 游戏特效技能：用 JSON 写特效、编译成 GLSL，Godot 插件 + agent 技能一体，共 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/francosae/maneki-vfx
+- 调用: 未安装，收藏备查
+
 ### [frontmost-ai/aeo-skills（AEO 技能集）](cards/external-collection/frontmost-ai-aeo-skills.md)
 
 - 一句话: Frontmost AI 的 AEO（AI 引擎优化）技能集：查品牌在 ChatGPT 等 AI 应用里的提及与排名、找竞品缺口、起草问答页与外联内容，树内 20 个 SKILL.md。
@@ -2248,6 +2312,14 @@
 - 位置: https://github.com/hieuday88/claude-image
 - 调用: 未安装，收藏备查
 
+### [hoangsonww/Claude-Code-Agent-Monitor（Claude Code 实时监控台技能集）](cards/external-collection/hoangsonww-claude-code-agent-monitor.md)
+
+- 一句话: Claude Code 与 Codex 的实时监控台，附带调试、发布、i18n 等 agent 技能，树内 86 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/hoangsonww/Claude-Code-Agent-Monitor
+- 调用: 未安装，收藏备查
+
 ### [holland-built/no-yolo（Claude Code 规则与技能集）](cards/external-collection/holland-built-no-yolo.md)
 
 - 一句话: Claude Code 规则与技能集：先问再猜、回答简短、贵活先征求第二意见。
@@ -2350,6 +2422,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/jek-bao-choo/productivity-plugins
+- 调用: 未安装，收藏备查
+
+### [jezweb/claude-skills（全栈开发技能集）](cards/external-collection/jezweb-claude-skills.md)
+
+- 一句话: 全栈开发技能集：Cloudflare、React、Tailwind v4、AI 出图等，树内 63 个 SKILL.md（含 archive 旧版）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/jezweb/claude-skills
 - 调用: 未安装，收藏备查
 
 ### [jnMetaCode/superpowers-zh（superpowers 中文增强版）](cards/external-collection/jnmetacode-superpowers-zh.md)
@@ -2632,6 +2712,14 @@
 - 位置: https://github.com/masonmosen/muse-video-prompt-skill
 - 调用: 未安装，收藏备查
 
+### [matheusmongarde/cara-propria（去 AI 味界面技能）](cards/external-collection/matheusmongarde-cara-propria.md)
+
+- 一句话: 去 AI 味界面技能：方法、设计 token、DESIGN.md 与浏览器实机验证，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/matheusmongarde/cara-propria
+- 调用: 未安装，收藏备查
+
 ### [mattpocock/skills（给真实工程师的技能集）](cards/external-collection/mattpocock-skills.md)
 
 - 一句话: Matt Pocock 每天自用的工程技能——对齐先问透（grill-me）、TDD、查 bug、领域建模、代码评审，38 个 SKILL.md。
@@ -2912,6 +3000,14 @@
 - 位置: https://github.com/obsidianmd/obsidian-skills
 - 调用: 未安装，收藏备查
 
+### [oliver-kriska/claude-elixir-phoenix（Elixir/Phoenix 开发插件技能集）](cards/external-collection/oliver-kriska-claude-elixir-phoenix.md)
+
+- 一句话: Claude Code 的 Elixir/Phoenix/LiveView 插件：26 个专家 agent 与铁律执行，树内 329 个 SKILL.md（含插件与实验目录复本）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/oliver-kriska/claude-elixir-phoenix
+- 调用: 未安装，收藏备查
+
 ### [omnigami-ai/skill-finder（问哪个 omnigami 技能适合当前任务）](cards/external-collection/omnigami-ai-skill-finder.md)
 
 - 一句话: 技能查找器：问它当前任务适合用哪个 omnigami 技能，单技能。
@@ -3054,6 +3150,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/qzxcle/field-notes-formatter
+- 调用: 未安装，收藏备查
+
+### [rahadexe/agent-video-editor（本地视频剪辑技能集）](cards/external-collection/rahadexe-agent-video-editor.md)
+
+- 一句话: 本地开源视频剪辑流水线 + agent 技能：粗剪、动效、产品广告与 Reels，共 5 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/rahadexe/agent-video-editor
 - 调用: 未安装，收藏备查
 
 ### [ramboz/jig（跨平台工程技能集）](cards/external-collection/ramboz-jig.md)
@@ -3200,6 +3304,14 @@
 - 位置: https://github.com/saki-orbit/link-to-content
 - 调用: 未安装，收藏备查
 
+### [samber/cc-skills-golang（Golang 开发技能集）](cards/external-collection/samber-cc-skills-golang.md)
+
+- 一句话: Golang 开发的 agent 技能集：基准测试、CLI、并发、数据库、设计模式、文档等，共 46 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/samber/cc-skills-golang
+- 调用: 未安装，收藏备查
+
 ### [say8425/SimpleKorean（易懂韩语写作技能）](cards/external-collection/say8425-simplekorean.md)
 
 - 一句话: 让 LLM 把技术文档和聊天回答写成简单易懂的韩语，源自 SimpleEnglish（ASD-STE100）的韩语派生项目。
@@ -3246,6 +3358,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/sherifabdlnaby/skills
+- 调用: 未安装，收藏备查
+
+### [shifulegend/claude-ready（仓库就绪审计单技能）](cards/external-collection/shifulegend-claude-ready.md)
+
+- 一句话: 一条命令让仓库就绪：审计仓库并搭出精简的 CLAUDE.md、作用域规则、权限与 hook，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/shifulegend/claude-ready
 - 调用: 未安装，收藏备查
 
 ### [showheyohtaki/motion-prompt（动作词典技能）](cards/external-collection/showheyohtaki-motion-prompt.md)
@@ -3408,6 +3528,14 @@
 - 位置: https://github.com/tomoyaf/tiktok-slideshow-skill
 - 调用: 未安装，收藏备查
 
+### [tornikeo/declaude（Claude 残留规则取证技能）](cards/external-collection/tornikeo-declaude.md)
+
+- 一句话: Agent 技能 + 只读取证扫描器：找出并修复 Claude 留下的静默覆盖、植入规则、隐藏拒绝、ML 破坏与机密泄露，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/tornikeo/declaude
+- 调用: 未安装，收藏备查
+
 ### [tradermonty/claude-trading-skills（股票交易 74 技能）](cards/external-collection/tradermonty-claude-trading-skills.md)
 
 - 一句话: 给股票投资者与交易员的 Claude Code 技能：行情分析、技术图表、经济日历、选股器、交易策略开发，可交付约 74 个技能。
@@ -3478,6 +3606,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX；仓库未声明开源许可）
 - 位置: https://github.com/vibe-motion/sound
+- 调用: 未安装，收藏备查
+
+### [vinvcn/mattpocock-skills-zh-CN（Matt Pocock 技能简体中文版）](cards/external-collection/vinvcn-mattpocock-skills-zh-cn.md)
+
+- 一句话: Matt Pocock 技能的简体中文本地化：人工审核每次更新、定期同步上游，支持 Claude、Codex 与 DSH 插件，共 39 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/vinvcn/mattpocock-skills-zh-CN
 - 调用: 未安装，收藏备查
 
 ### [virgiliojr94/book-to-skill（书转技能）](cards/external-collection/virgiliojr94-book-to-skill.md)
