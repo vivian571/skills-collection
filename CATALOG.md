@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 471 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 483 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -1056,6 +1056,14 @@
 - 位置: https://github.com/SufianWajid/ai-product-skills
 - 调用: 未安装，收藏备查
 
+### [SummerRiversound/awesome-claude-harness（Claude Code 工作台市场）](cards/external-collection/summerriversound-awesome-claude-harness.md)
+
+- 一句话: 一个市场装完 Claude Code 工作台：评审门、复盘、先展示再动手等 5 个技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/SummerRiversound/awesome-claude-harness
+- 调用: 未安装，收藏备查
+
 ### [SupercmoHQ/superCMO-skills（AI 营销官技能包）](cards/external-collection/supercmohq-supercmo-skills.md)
 
 - 一句话: 把 Claude/Cursor/Codex 变成 AI CMO —— 端到端营销 campaign 技能包：UGC 视频、广告视频、产品摄影等，共 23 个 SKILL.md。
@@ -1144,6 +1152,22 @@
 - 位置: https://github.com/WireCatLabs/claude-plugins
 - 调用: 未安装，收藏备查
 
+### [XBlueSky/cortexes（个人知识库插件技能）](cards/external-collection/xbluesky-cortexes.md)
+
+- 一句话: 个人知识库插件：会话记录、记忆沉淀与跨会话查询，共 6 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/XBlueSky/cortexes
+- 调用: 未安装，收藏备查
+
+### [YeagerZhao/feishu-interview-retro（飞书访谈复盘技能）](cards/external-collection/yeagerzhao-feishu-interview-retro.md)
+
+- 一句话: 跨 agent 的访谈转录与结构化复盘技能：把飞书访谈记录整理成复盘，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/YeagerZhao/feishu-interview-retro
+- 调用: 未安装，收藏备查
+
 ### [aaron-he-zhu/aaron-marketing-skills（120 个营销技能）](cards/external-collection/aaron-he-zhu-aaron-marketing-skills.md)
 
 - 一句话: 一支可安装的 AI 营销团队——叙事、SEO/GEO、社媒、邮件、付费广告、网红、发布 7 大学科共 120 个技能。
@@ -1190,6 +1214,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/addyosmani/agent-skills
+- 调用: 未安装，收藏备查
+
+### [adimaulanat/claude-skills（视频创作技能集）](cards/external-collection/adimaulanat-claude-skills.md)
+
+- 一句话: Claude Code 视频技能 8 个：分镜到旁白讲解、短视频、照片轮播、平台文案与 TikTok 表现诊断。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/adimaulanat/claude-skills
 - 调用: 未安装，收藏备查
 
 ### [affaan-m/ECC（Agent Harness 性能优化系统）](cards/external-collection/affaan-m-ecc.md)
@@ -1512,6 +1544,14 @@
 - 位置: https://github.com/borghei/Claude-Skills
 - 调用: 未安装，收藏备查
 
+### [brahm/project-kit（AI 编码建软件启动套件）](cards/external-collection/brahm-project-kit.md)
+
+- 一句话: 用 AI 编码 agent 建软件的启动套件：规则加 22 个技能，从立项、规划、写码到评审收尾。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/brahm/project-kit
+- 调用: 未安装，收藏备查
+
 ### [browser-use/browser-use（浏览器 agent 基础设施技能集）](cards/external-collection/browser-use-browser-use.md)
 
 - 一句话: 开源浏览器 agent 基础设施，skills/ 下 6 个技能目录，已确认 x402 技能含 SKILL.md。
@@ -1766,6 +1806,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/diffusionstudio/lottie
+- 调用: 未安装，收藏备查
+
+### [dislop-ai/dislop（AI 味检查器技能集）](cards/external-collection/dislop-ai-dislop.md)
+
+- 一句话: AI Slop 检查器：文档、网页 UI、幻灯片与核查 5 个技能，插拔式编辑与产物检查。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/dislop-ai/dislop
 - 调用: 未安装，收藏备查
 
 ### [dmoreq/agent-grimoire（跨 harness 可移植 AGENTS.md 内核与技能包）](cards/external-collection/dmoreq-agent-grimoire.md)
@@ -2456,6 +2504,14 @@
 - 位置: https://github.com/jonathanjuliani/skilldeck
 - 调用: 未安装，收藏备查
 
+### [jposluns/cleanlanguage（跨平台 AI 写作编辑标准）](cards/external-collection/jposluns-cleanlanguage.md)
+
+- 一句话: 免费跨平台 AI 写作编辑标准：给 AI 写作立一套可复用的编辑规范，1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/jposluns/cleanlanguage
+- 调用: 未安装，收藏备查
+
 ### [jrgilbertson/the-rookery（跨工具 AI 构建实地指南）](cards/external-collection/jrgilbertson-the-rookery.md)
 
 - 一句话: 作者跨工具用 AI 构建的实地指南与实践技能：同一套做法跑在多个 agent 工具上，共 2 个 SKILL.md。
@@ -3072,6 +3128,22 @@
 - 位置: https://github.com/pbakaus/impeccable
 - 调用: 未安装，收藏备查
 
+### [peryixing-lab/HarmonyOS-Development-Skill（鸿蒙开发技能包）](cards/external-collection/peryixing-lab-harmonyos-development-skill.md)
+
+- 一句话: 一站式 HarmonyOS NEXT 鸿蒙开发技能包：离线文档查询、ArkTS/ArkUI 编码，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/peryixing-lab/HarmonyOS-Development-Skill
+- 调用: 未安装，收藏备查
+
+### [peryixing-lab/Immersive-Light-Effect-Development-Skill（鸿蒙沉浸光感技能）](cards/external-collection/peryixing-lab-immersive-light-effect-development-skill.md)
+
+- 一句话: HarmonyOS 沉浸光感技能：ArkUI / HDS 材质、悬浮导航与窗口适配，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/peryixing-lab/Immersive-Light-Effect-Development-Skill
+- 调用: 未安装，收藏备查
+
 ### [pfangueiro/claude-code-agents（SDLC 专家 Agent 与工作流技能集）](cards/external-collection/pfangueiro-claude-code-agents.md)
 
 - 一句话: Claude Code 与 Codex 共用的 SDLC 框架：用户级专家 agent 与工作流技能，共 30 个 SKILL.md。
@@ -3110,6 +3182,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/pku2319/project-template
+- 调用: 未安装，收藏备查
+
+### [postware-ai/postware（开源业务数据模型与技能）](cards/external-collection/postware-ai-postware.md)
+
+- 一句话: 开源业务数据模型、MCP 与 agent 技能：给 agent 用的业务数据层，1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/postware-ai/postware
 - 调用: 未安装，收藏备查
 
 ### [product-on-purpose/critique-skills（按量规出机器可读评审）](cards/external-collection/product-on-purpose-critique-skills.md)
@@ -3230,6 +3310,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/robfold/ste-ko
+- 调用: 未安装，收藏备查
+
+### [robfromboulder/mini-brain-toolkit（AI 编码 agent 长期项目记忆）](cards/external-collection/robfromboulder-mini-brain-toolkit.md)
+
+- 一句话: 给 AI 编码 agent 的长期项目记忆工具包：Claude Code、Codex 等通用，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/robfromboulder/mini-brain-toolkit
 - 调用: 未安装，收藏备查
 
 ### [robinalexandre/claude-code-kit（Claude Code 工具包技能集）](cards/external-collection/robinalexandre-claude-code-kit.md)
@@ -3742,6 +3830,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/yusufkaraaslan/Skill_Seekers
+- 调用: 未安装，收藏备查
+
+### [yzfly/awesome-dsh-skills（DeepSeek Harness 技能清单）](cards/external-collection/yzfly-awesome-dsh-skills.md)
+
+- 一句话: 清单型合集：DeepSeek Harness（DSH）技能的自动发现、验证与编目清单，仓内只有清单没有 SKILL.md 本体。
+- 来源: 外部
+- 许可: CC0-1.0
+- 位置: https://github.com/yzfly/awesome-dsh-skills
 - 调用: 未安装，收藏备查
 
 ### [zanwei/design-dna（参考 UI 转量化设计 DNA 单技能）](cards/external-collection/zanwei-design-dna.md)
