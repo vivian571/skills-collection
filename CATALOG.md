@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 483 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 498 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -272,6 +272,14 @@
 - 位置: https://github.com/Bes-js/Buttonkite
 - 调用: 未安装，收藏备查
 
+### [Blakeem/aipromptguide-workflows（AI Prompt Guide 工作流技能）](cards/external-collection/blakeem-aipromptguide-workflows.md)
+
+- 一句话: AI Prompt Guide 的 Claude Code 插件工作流 8 个：头脑风暴、调试、决策、开发、文档、增强、调查与打磨。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Blakeem/aipromptguide-workflows
+- 调用: 未安装，收藏备查
+
 ### [BofAI/skills（Bank of AI 技能集，含 x402-payment）](cards/external-collection/bofai-skills.md)
 
 - 一句话: Bank of AI 的技能合集仓（TRON 生态为主）；其中的 x402-payment 技能让 agent 用 USDT/USDD/USDC 经 x402 协议为付费 API 付款（带 --dry-run 与单笔上限）。
@@ -302,6 +310,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/CathyErer/frog-and-toad-studio
+- 调用: 未安装，收藏备查
+
+### [CedarLoom/cedarloom（Claude Code 插件技能集）](cards/external-collection/cedarloom-cedarloom.md)
+
+- 一句话: 有计划、有评审的 agent 工作流插件技能 19 个：编排、仓库治理、技能自检与四档工作流。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/CedarLoom/cedarloom
 - 调用: 未安装，收藏备查
 
 ### [ChaseSunstrom/sampo（通用 agent 插件技能集）](cards/external-collection/chasesunstrom-sampo.md)
@@ -352,12 +368,28 @@
 - 位置: https://github.com/Cratis/AI
 - 调用: 未安装，收藏备查
 
+### [Cumplida/skills-fiscales-mx（墨西哥税法技能）](cards/external-collection/cumplida-skills-fiscales-mx.md)
+
+- 一句话: 墨西哥税法技能 4 个：查税法、算税务期限、解释 CFDI 发票、核查供应商 69-B 黑名单。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Cumplida/skills-fiscales-mx
+- 调用: 未安装，收藏备查
+
 ### [D0shi-Eng/AI-Engineering-Skills（AI 工程技能大合集）](cards/external-collection/d0shi-eng-ai-engineering-skills.md)
 
 - 一句话: 300 个经评估的 Agent 技能，覆盖软件、AI/LLM、agent 等 15 个工程领域，共 300 个 SKILL.md。
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/D0shi-Eng/AI-Engineering-Skills
+- 调用: 未安装，收藏备查
+
+### [DannyQuick/kiko-public-skills（创作者营销技能）](cards/external-collection/dannyquick-kiko-public-skills.md)
+
+- 一句话: 创作者营销与增长技能 10 个：钩子分析、赞助定价、创作者背调、投稿审核、内容排期与简报撰写。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/DannyQuick/kiko-public-skills
 - 调用: 未安装，收藏备查
 
 ### [DietrichGebert/ponytail（懒人程序员思维技能）](cards/external-collection/dietrichgebert-ponytail.md)
@@ -968,6 +1000,14 @@
 - 位置: https://github.com/SHARPLEE00/lookbk-skills
 - 调用: 未安装，收藏备查
 
+### [SHU0744/ai-dev-skills（AI 开发证据型技能）](cards/external-collection/shu0744-ai-dev-skills.md)
+
+- 一句话: AI 驱动开发技能 5 个：钉死需求文档、交叉评审、证据报告、变异探针与作弊检查。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/SHU0744/ai-dev-skills
+- 调用: 未安装，收藏备查
+
 ### [SPYfighting/my-academic-skills（学术研究技能）](cards/external-collection/spyfighting-my-academic-skills.md)
 
 - 一句话: Claude Code / Codex / OpenCode 通用的学术研究技能：论文插图、PPT 绘图、装订设计投稿等，共 4 个 SKILL.md。
@@ -1166,6 +1206,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/YeagerZhao/feishu-interview-retro
+- 调用: 未安装，收藏备查
+
+### [YoussTech-Gn/Provenia（Agent 无关设计技能）](cards/external-collection/yousstech-gn-provenia.md)
+
+- 一句话: 不绑定特定 agent 的 UI/UX 设计技能：设计系统与界面设计方法论，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/YoussTech-Gn/Provenia
 - 调用: 未安装，收藏备查
 
 ### [aaron-he-zhu/aaron-marketing-skills（120 个营销技能）](cards/external-collection/aaron-he-zhu-aaron-marketing-skills.md)
@@ -1792,12 +1840,36 @@
 - 位置: https://github.com/deeprdai21-ai/practical-claude-skills
 - 调用: 未安装，收藏备查
 
+### [depuschm/christian-guidelines（基督教信仰指引技能）](cards/external-collection/depuschm-christian-guidelines.md)
+
+- 一句话: 引用优先的基督教信仰指引技能：查经、读经计划、教会评估、分辨记录与生活规则，共 6 个技能。
+- 来源: 外部
+- 许可: CC-BY-4.0
+- 位置: https://github.com/depuschm/christian-guidelines
+- 调用: 未安装，收藏备查
+
+### [depuschm/procedural-generation-guidelines（程序化生成指引技能）](cards/external-collection/depuschm-procedural-generation-guidelines.md)
+
+- 一句话: 带来源引用的程序化生成指引技能：生成器设计记录、评审、表达范围与管线图解，共 5 个技能。
+- 来源: 外部
+- 许可: CC-BY-4.0
+- 位置: https://github.com/depuschm/procedural-generation-guidelines
+- 调用: 未安装，收藏备查
+
 ### [dereknex/immune-brain（Agent 免疫大脑）](cards/external-collection/dereknex-immune-brain.md)
 
 - 一句话: 给 agent 的免疫式工作流技能：澄清、起草、驱动、修 PR、精简文档与测试、复盘，共 9 个 SKILL.md。
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/dereknex/immune-brain
+- 调用: 未安装，收藏备查
+
+### [dev-yashrakesh/nse-swing-trading-skills（印度 NSE 波段交易技能）](cards/external-collection/dev-yashrakesh-nse-swing-trading-skills.md)
+
+- 一句话: 印度 NSE 波段交易技能 2 个：图表读法与规则化波段交易计划。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/dev-yashrakesh/nse-swing-trading-skills
 - 调用: 未安装，收藏备查
 
 ### [diffusionstudio/lottie（代码写生产级 Lottie 动画单技能）](cards/external-collection/diffusionstudio-lottie.md)
@@ -2048,6 +2120,14 @@
 - 位置: https://github.com/frontmost-ai/aeo-skills
 - 调用: 未安装，收藏备查
 
+### [fulfillbot/product-sourcing-fulfillment（中国采购技能）](cards/external-collection/fulfillbot-product-sourcing-fulfillment.md)
+
+- 一句话: 中国采购 sourcing 技能：对接 Fulfillbot.com 的 MCP 服务器与 AI 技能，帮 agent 走通找货、比价与下单。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/fulfillbot/product-sourcing-fulfillment
+- 调用: 未安装，收藏备查
+
 ### [gaia-harness/gaia（严肃型 Claude Code Harness）](cards/external-collection/gaia-harness-gaia.md)
 
 - 一句话: 严肃型 Claude Code harness：先写规格、每次提交过门禁、每次合并过代码审计团队，共 23 个 SKILL.md。
@@ -2102,6 +2182,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/getcargohq/cargo-skills
+- 调用: 未安装，收藏备查
+
+### [getmykhan/translator-in-chief（翻译总管技能）](cards/external-collection/getmykhan-translator-in-chief.md)
+
+- 一句话: 用母语写、一次出多语的翻译技能 5 个：搭建、翻译、优化、查看与迁移。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/getmykhan/translator-in-chief
 - 调用: 未安装，收藏备查
 
 ### [giostriquer/on-n-off（Claude Code 开关管理桌面应用附带技能）](cards/external-collection/giostriquer-on-n-off.md)
@@ -3024,6 +3112,14 @@
 - 位置: https://github.com/nilbuild/stick-scene
 - 调用: 未安装，收藏备查
 
+### [nk-mjk/design-sense（AI 设计审美补强技能）](cards/external-collection/nk-mjk-design-sense.md)
+
+- 一句话: 给 AI 设计补上欠缺的平衡与审美：韩文字体、风格网格与平衡检查，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/nk-mjk/design-sense
+- 调用: 未安装，收藏备查
+
 ### [novincode/creator-skills（人味内容创作技能集）](cards/external-collection/novincode-creator-skills.md)
 
 - 一句话: 让内容听起来像人写的 agent 技能集：故事、钩子、剧本、人味改写、配音、配乐等，共 24 个 SKILL.md。
@@ -3600,6 +3696,14 @@
 - 位置: https://github.com/thedotmack/claude-mem
 - 调用: 未安装，收藏备查
 
+### [timeqx/Be4fter（本地项目记忆技能）](cards/external-collection/timeqx-be4fter.md)
+
+- 一句话: AI 编码 agent 的本地项目记忆单技能：交接任务、续写上下文，换会话不断档。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/timeqx/Be4fter
+- 调用: 未安装，收藏备查
+
 ### [titanwings/distilly（思维蒸馏成技能）](cards/external-collection/titanwings-distilly.md)
 
 - 一句话: 把「他们是怎么思考的」蒸馏成可复用的 Skills（默认分支就叫 dot-skill）。
@@ -3662,6 +3766,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/vargHQ/skills
+- 调用: 未安装，收藏备查
+
+### [vector-digital-studios/vector-digital-skills（西班牙语生产技能集）](cards/external-collection/vector-digital-studios-vector-digital-skills.md)
+
+- 一句话: 经生产验证的西班牙语 agent 技能 18 个：内容、数据、研究、方法、运维、健康、安全与视频。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/vector-digital-studios/vector-digital-skills
 - 调用: 未安装，收藏备查
 
 ### [vercel-labs/agent-browser（Agent 浏览器技能）](cards/external-collection/vercel-labs-agent-browser.md)
@@ -3838,6 +3950,14 @@
 - 来源: 外部
 - 许可: CC0-1.0
 - 位置: https://github.com/yzfly/awesome-dsh-skills
+- 调用: 未安装，收藏备查
+
+### [z-k-i/remote-mode（远程模式技能）](cards/external-collection/z-k-i-remote-mode.md)
+
+- 一句话: Codex 与 Claude Code 的远程模式单技能：远程开文件、放媒体，让 agent 在远端接着干活。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/z-k-i/remote-mode
 - 调用: 未安装，收藏备查
 
 ### [zanwei/design-dna（参考 UI 转量化设计 DNA 单技能）](cards/external-collection/zanwei-design-dna.md)
