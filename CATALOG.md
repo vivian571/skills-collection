@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 498 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 514 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -432,6 +432,22 @@
 - 位置: https://github.com/EJRyan89/coding-agent-skills
 - 调用: 未安装，收藏备查
 
+### [EL4CTEO/blender-skills（Blender 5.3 专业工作流技能）](cards/external-collection/el4cteo-blender-skills.md)
+
+- 一句话: Blender 5.3 专业工作流技能 28 个：建模、UV、PBR、绑定、动画、渲染、几何节点与导出全覆盖。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/EL4CTEO/blender-skills
+- 调用: 未安装，收藏备查
+
+### [EL4CTEO/fast-anything（只重写慢的那 5%）](cards/external-collection/el4cteo-fast-anything.md)
+
+- 一句话: 别整仓重写 Rust：先 profile 找到慢的 5% 热点函数，移植它，再证明行为一致。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/EL4CTEO/fast-anything
+- 调用: 未安装，收藏备查
+
 ### [EbrahimAbdelwahed/cold-email-skill（个性化 cold email 技能）](cards/external-collection/ebrahimabdelwahed-cold-email-skill.md)
 
 - 一句话: 写让人真正回复的 cold email：定目标、挖背景、起草、过质检、经你点头才发，再安排跟进。
@@ -686,6 +702,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/JimLiu/baoyu-skills
+- 调用: 未安装，收藏备查
+
+### [JimLiu/open-artifact（本地纯文件 artifacts 技能）](cards/external-collection/jimliu-open-artifact.md)
+
+- 一句话: 与 agent、模型无关的开放 artifacts：幻灯片、UI 设计、设计系统、白板、表格等全部存为本地纯文件，可编辑、可评论、可导出。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/JimLiu/open-artifact
 - 调用: 未安装，收藏备查
 
 ### [JuliusBrussee/caveman（洞穴人省 token 技能）](cards/external-collection/juliusbrussee-caveman.md)
@@ -984,6 +1008,14 @@
 - 位置: https://github.com/QingYunA/answer-me-with-html
 - 调用: 未安装，收藏备查
 
+### [Ryze-AI-Adgent/marketing-engineering-skills（营销工程 49 技能）](cards/external-collection/ryze-ai-adgent-marketing-engineering-skills.md)
+
+- 一句话: 49 个免费营销技能：Google Ads、Meta Ads、SEO、AI 可见性审计，另接 Ryze 的广告 MCP。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/Ryze-AI-Adgent/marketing-engineering-skills
+- 调用: 未安装，收藏备查
+
 ### [Ryze-AI-Adgent/open-seo-mcp-skills（SEO 与 GEO 技能集）](cards/external-collection/ryze-ai-adgent-open-seo-mcp-skills.md)
 
 - 一句话: 免费的 SEO MCP 服务器 + 开源 SEO/GEO 技能：关键词研究、竞品缺口、外链检查、排名追踪、SEO 审计等 8 个 SKILL.md。
@@ -1102,6 +1134,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/SummerRiversound/awesome-claude-harness
+- 调用: 未安装，收藏备查
+
+### [Sunghwan0112/spritecast（游戏精灵图生成插件）](cards/external-collection/sunghwan0112-spritecast.md)
+
+- 一句话: Claude Code 插件：按游戏实际镜头角度、按你的美术风格画游戏精灵图——道具、八方向行走角色、坐姿角色。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Sunghwan0112/spritecast
 - 调用: 未安装，收藏备查
 
 ### [SupercmoHQ/superCMO-skills（AI 营销官技能包）](cards/external-collection/supercmohq-supercmo-skills.md)
@@ -1438,6 +1478,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/anjotadena/asterweave
+- 调用: 未安装，收藏备查
+
+### [anthropics/knowledge-work-plugins（Anthropic 知识工作者插件库）](cards/external-collection/anthropics-knowledge-work-plugins.md)
+
+- 一句话: Anthropic 官方的知识工作者插件库：把 Claude 变成销售、法务、财务等领域的专才，共 252 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/anthropics/knowledge-work-plugins
 - 调用: 未安装，收藏备查
 
 ### [anthropics/skills（Anthropic 官方技能库）](cards/external-collection/anthropics-skills.md)
@@ -1984,6 +2032,30 @@
 - 位置: https://github.com/emilkowalski/skills
 - 调用: 未安装，收藏备查
 
+### [ericosiu/ai-marketing-skills（AI 营销技能集）](cards/external-collection/ericosiu-ai-marketing-skills.md)
+
+- 一句话: 开源 AI 营销技能 47 个：增长实验、销售管道、内容运营、出海、SEO 与财务自动化。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ericosiu/ai-marketing-skills
+- 调用: 未安装，收藏备查
+
+### [erkamyaman/rust-anything（分段重写 Rust 技能）](cards/external-collection/erkamyaman-rust-anything.md)
+
+- 一句话: 把应用一段段重写成 Rust，每步对照原版验证行为一致的单技能。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/erkamyaman/rust-anything
+- 调用: 未安装，收藏备查
+
+### [erkamyaman/unslop-anything（去 AI 味界面技能）](cards/external-collection/erkamyaman-unslop-anything.md)
+
+- 一句话: 找出并修掉移动应用、Web 应用与网站里一眼 AI 味的界面与体验。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/erkamyaman/unslop-anything
+- 调用: 未安装，收藏备查
+
 ### [escoffier-labs/brigade（Brigade 编码 agent 工作栈）](cards/external-collection/escoffier-labs-brigade.md)
 
 - 一句话: 让编码 agent 在任何地方跑、并留下一份统一工作记录：共享任务、舰队协调与工作交接。
@@ -2360,6 +2432,14 @@
 - 位置: https://github.com/guanmo-ai/guanmo-studio
 - 调用: 未安装，收藏备查
 
+### [h4ckf0r0day/obscura（AI agent 专用无头浏览器技能）](cards/external-collection/h4ckf0r0day-obscura.md)
+
+- 一句话: 给 AI agent 与网页抓取用的无头浏览器，附 1 个同名 agent 技能。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/h4ckf0r0day/obscura
+- 调用: 未安装，收藏备查
+
 ### [hany202507/finance-ai-skills（韩国会计·税务技能）](cards/external-collection/hany202507-finance-ai-skills.md)
 
 - 一句话: 韩国会计师·税务师用的 Claude Code 技能：法人税、附加税、转让所得税、源泉税申报核查，现金流量表、租赁、决算与外部审计，共 17 个 SKILL.md。
@@ -2470,6 +2550,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/hoobnn/hoobnn-skills
+- 调用: 未安装，收藏备查
+
+### [hugohe3/ppt-master（文档转原生 PPT 技能）](cards/external-collection/hugohe3-ppt-master.md)
+
+- 一句话: 把文档或主题变成真正的原生 PowerPoint：原生形状、转场与动画、数据图表与表格，还能配音。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/hugohe3/ppt-master
 - 调用: 未安装，收藏备查
 
 ### [iflytek/iFly-Skills（科大讯飞官方多模态技能集）](cards/external-collection/iflytek-ifly-skills.md)
@@ -2968,6 +3056,14 @@
 - 位置: https://github.com/morluto/rea
 - 调用: 未安装，收藏备查
 
+### [mukul975/Anthropic-Cybersecurity-Skills（817 个网络安全技能）](cards/external-collection/mukul975-anthropic-cybersecurity-skills.md)
+
+- 一句话: 817 个结构化网络安全技能，对齐 MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 与 MITRE F3 六大框架。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+- 调用: 未安装，收藏备查
+
 ### [muse-skills（300 个 Muse 用法合集）](cards/external-collection/muse-skills-jasonbitsmith.md)
 
 - 一句话: 社区整理的 Muse 使用技巧合集，约 300 条，当作灵感库翻。
@@ -3078,6 +3174,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/nexu-io/open-design
+- 调用: 未安装，收藏备查
+
+### [nexu-io/opengame（Super Game Agent 游戏技能库）](cards/external-collection/nexu-io-opengame.md)
+
+- 一句话: Super Game Agent：用 AI 做游戏的技能库，Unity 与 Unreal 面向 20+ 编码 agent，树内 433 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/nexu-io/opengame
 - 调用: 未安装，收藏备查
 
 ### [nidhinjs/prompt-master（提示词写作技能）](cards/external-collection/nidhinjs-prompt-master.md)
@@ -3520,6 +3624,14 @@
 - 位置: https://github.com/shadcn/improve
 - 调用: 未安装，收藏备查
 
+### [shanraisshan/claude-code-best-practice（从 vibe coding 到 agentic engineering）](cards/external-collection/shanraisshan-claude-code-best-practice.md)
+
+- 一句话: 从 vibe coding 到 agentic engineering 的实践指南仓，附 9 个 agent 技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/shanraisshan/claude-code-best-practice
+- 调用: 未安装，收藏备查
+
 ### [sheduxdev/beril（网络安全情报技能）](cards/external-collection/sheduxdev-beril.md)
 
 - 一句话: 网络安全情报单技能：论坛、专家、工具、方法与证据链档案。
@@ -3896,6 +4008,14 @@
 - 位置: https://github.com/will-wright-eng/skills
 - 调用: 未安装，收藏备查
 
+### [wondelai/skills（畅销书方法论技能库）](cards/external-collection/wondelai-skills.md)
+
+- 一句话: 把畅销书的方法论做成 agent 技能：商业、营销、UX 与编码框架，树内 199 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/wondelai/skills
+- 调用: 未安装，收藏备查
+
 ### [wshobson/agents（多 harness 插件市场）](cards/external-collection/wshobson-agents.md)
 
 - 一句话: 面向多 harness 的 agentic 插件市场（Claude Code / Codex / Cursor / OpenCode / Copilot / Antigravity / Pi），含 185 个 SKILL.md。
@@ -3998,4 +4118,12 @@
 - 来源: 外部
 - 许可: 见上游（API 标注 NOASSERTION）
 - 位置: https://github.com/zhuyansen/awesome-claude-video-skills
+- 调用: 未安装，收藏备查
+
+### [zubair-trabzada/geo-seo-claude（GEO 优先的 SEO 技能）](cards/external-collection/zubair-trabzada-geo-seo-claude.md)
+
+- 一句话: GEO 优先的 SEO 技能：为 AI 搜索优化网站的可引用性、爬虫可见性与品牌权威。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/zubair-trabzada/geo-seo-claude
 - 调用: 未安装，收藏备查
