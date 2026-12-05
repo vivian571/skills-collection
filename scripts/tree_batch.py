@@ -4,22 +4,24 @@ import json, subprocess, sys
 
 GH = "/home/hatch/workspace/custom-connectors/custom.github/bin/gh_api.py"
 
-REPOS = """erkamyaman/rust-anything main
-shanraisshan/claude-code-best-practice main
-zubair-trabzada/geo-seo-claude main
-anthropics/knowledge-work-plugins main
-ericosiu/ai-marketing-skills main
-hugohe3/ppt-master main
-mukul975/Anthropic-Cybersecurity-Skills main
-EL4CTEO/fast-anything main
-EL4CTEO/blender-skills main
-Ryze-AI-Adgent/marketing-engineering-skills main
-erkamyaman/unslop-anything main
-wondelai/skills main
-nexu-io/opengame main
-h4ckf0r0day/obscura main
-JimLiu/open-artifact main
-Sunghwan0112/spritecast main""".splitlines()
+REPOS = """kubai087/kubai-icons master
+ffroliva/gflow-cli develop
+oso95/scroll-world main
+AgriciDaniel/claude-blog main
+e2e-inc/e2e main
+JamesDimachkie/make-the-film main
+activeing123/mcptoon main
+solanabr/ai-kit main
+KehanLiu/anim-slides main
+AlexjComeau/marmalade main
+gnawbit/tabretake main
+orca-zhang/filens main
+kelano86/reverse-video main
+Ohmframe/abaqus-ai-skills main
+KylonAI/self-driving-crm main
+Jakeschincariol/card-skill main
+beginwithu/agent-skills main
+laweit-lxy/optics-agent-skills main""".splitlines()
 
 def api(path):
     r = subprocess.run(["python3", GH, "GET", path], capture_output=True, text=True, timeout=90)

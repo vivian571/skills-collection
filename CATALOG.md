@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 514 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 532 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -200,6 +200,14 @@
 - 位置: https://github.com/AgriciDaniel/claude-ads
 - 调用: 未安装，收藏备查
 
+### [AgriciDaniel/claude-blog（博客写作技能库）](cards/external-collection/agricidaniel-claude-blog.md)
+
+- 一句话: Claude Code 的免费开源博客写作技能：查最新来源、按答案优先写 Google 与 AI 问答友好的文章，另有独立审稿人打分，共 33 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/AgriciDaniel/claude-blog
+- 调用: 未安装，收藏备查
+
 ### [AgriciDaniel/claude-obsidian（Obsidian 第二大脑技能）](cards/external-collection/agricidaniel-claude-obsidian.md)
 
 - 一句话: 给 Claude Code 的自组织 Obsidian 第二大脑：wiki 检索、摄入、整理、研究、画布等 15 个可交付技能。
@@ -214,6 +222,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/AgriciDaniel/claude-seo
+- 调用: 未安装，收藏备查
+
+### [AlexjComeau/marmalade（开源 AEO / GEO 替代品技能）](cards/external-collection/alexjcomeau-marmalade.md)
+
+- 一句话: 不再为 AEO / GEO 付高价：开源替代 Profound、Peec AI 与 Jam，查 AI 向买家推荐了哪些品牌，共 8 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/AlexjComeau/marmalade
 - 调用: 未安装，收藏备查
 
 ### [Alisa0808/vox-director（Vox 拼贴讲解视频技能）](cards/external-collection/alisa0808-vox-director.md)
@@ -616,6 +632,14 @@
 - 位置: https://github.com/JDhruv14/line-art-animation
 - 调用: 未安装，收藏备查
 
+### [Jakeschincariol/card-skill（宝可梦卡牌抢购 11 技能）](cards/external-collection/jakeschincariol-card-skill.md)
+
+- 一句话: 11 个找最稀有宝可梦卡牌的 Claude 技能：盯发售、查库存、发售秒下单、峰值转卖，共 11 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Jakeschincariol/card-skill
+- 调用: 未安装，收藏备查
+
 ### [Jakeschincariol/day-trader-skill（日内交易 11 技能）](cards/external-collection/jakeschincariol-day-trader-skill.md)
 
 - 一句话: 11 个日内交易技能：扫描大量图表、盯突发新闻、掐进出场时机、事前复盘每一次结果再动真钱。
@@ -654,6 +678,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Jakeschincariol/replica-skill
+- 调用: 未安装，收藏备查
+
+### [JamesDimachkie/make-the-film（短片制作单技能）](cards/external-collection/jamesdimachkie-make-the-film.md)
+
+- 一句话: 让编码 agent 按一份开放简报做画面与声音同步的短片与动态作品的单技能。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/JamesDimachkie/make-the-film
 - 调用: 未安装，收藏备查
 
 ### [JasonHMY/personal-finance-visualizer（本地交互式财务报告）](cards/external-collection/jasonhmy-personal-finance-visualizer.md)
@@ -768,6 +800,14 @@
 - 位置: https://github.com/KKKKhazix/khazix-skills
 - 调用: 未安装，收藏备查
 
+### [KehanLiu/anim-slides（幻灯片转动画 SVG 图解单技能）](cards/external-collection/kehanliu-anim-slides.md)
+
+- 一句话: 把枯燥的幻灯片与文档变成动画的自包含 SVG 图解的单技能，适配 Claude Code、Codex、Cursor、Copilot 等 10+ agent。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/KehanLiu/anim-slides
+- 调用: 未安装，收藏备查
+
 ### [Ken-Technology/ken-ai-plugin（Kenso 冷邮件与销售外联技能集）](cards/external-collection/ken-technology-ken-ai-plugin.md)
 
 - 一句话: Kenso 冷邮件与销售外联技能与插件：campaign、回复、报告与送达率，走 Kenso MCP。
@@ -790,6 +830,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Kulaxyz/self-learning-skills
+- 调用: 未安装，收藏备查
+
+### [KylonAI/self-driving-crm（自更新 CRM 技能集）](cards/external-collection/kylonai-self-driving-crm.md)
+
+- 一句话: 自己保持最新的开源 CRM：基于 Kylon，由 agent 以 Skills 方式安装，共 4 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/KylonAI/self-driving-crm
 - 调用: 未安装，收藏备查
 
 ### [Leonxlnx/taste-skill（给 agent 审美的技能）](cards/external-collection/leonxlnx-taste-skill.md)
@@ -934,6 +982,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/OWENWANG-GULIAI/guliai-skills
+- 调用: 未安装，收藏备查
+
+### [Ohmframe/abaqus-ai-skills（Abaqus 有限元分析技能集）](cards/external-collection/ohmframe-abaqus-ai-skills.md)
+
+- 一句话: 给 Claude Code、Codex、Cursor、Gemini CLI 的 Abaqus 有限元技能：建模、运行、调试与后处理，Abaqus 2023 上验证过，共 7 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/Ohmframe/abaqus-ai-skills
 - 调用: 未安装，收藏备查
 
 ### [OneWave-AI/claude-skills（200+ 生产级技能合集）](cards/external-collection/onewave-ai-claude-skills.md)
@@ -1296,6 +1352,14 @@
 - 位置: https://github.com/abhishakec/archistry
 - 调用: 未安装，收藏备查
 
+### [activeing123/mcptoon（零依赖 MCP 网关技能）](cards/external-collection/activeing123-mcptoon.md)
+
+- 一句话: 一个零依赖 MCP 网关 CLI，配给所有服务器与 agent 技能用：工具发现与上下文压缩（自称 71,929 → 581 tokens），共 6 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/activeing123/mcptoon
+- 调用: 未安装，收藏备查
+
 ### [addyosmani/agent-skills（工程技能库）](cards/external-collection/addyosmani-agent-skills.md)
 
 - 一句话: Addy Osmani 出品的生产级工程技能库，25 个 SKILL.md，覆盖 API 设计、代码审查、CI/CD 等。
@@ -1558,6 +1622,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/baodhg/FLOW
+- 调用: 未安装，收藏备查
+
+### [beginwithu/agent-skills（1,177 技能聚合大合集）](cards/external-collection/beginwithu-agent-skills.md)
+
+- 一句话: 自称 1,148 个技能的 Agent Skills 大合集，覆盖 Claude Code、Cursor、Codex、Gemini CLI 与 Antigravity，树内 1,177 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/beginwithu/agent-skills
 - 调用: 未安装，收藏备查
 
 ### [benjitaylor/skills（AI 编码 agent 技能）](cards/external-collection/benjitaylor-skills.md)
@@ -1968,6 +2040,14 @@
 - 位置: https://github.com/e1dred/agent-skills
 - 调用: 未安装，收藏备查
 
+### [e2e-inc/e2e（新一代端到端测试框架技能）](cards/external-collection/e2e-inc-e2e.md)
+
+- 一句话: 新一代 Web 与移动端端到端测试框架附带技能：e2e、migrate-to-e2e、create-verification-skill 等，共 14 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/e2e-inc/e2e
+- 调用: 未安装，收藏备查
+
 ### [egguy886/h3-drama-kit（MiniMax H3 AI 短剧全流程技能）](cards/external-collection/egguy886-h3-drama-kit.md)
 
 - 一句话: 端到端 AI 短剧流水线技能：剧本→素材→分镜提示词→质检→AutoDL 生成→审片→后期，从 60 集实战生产里提炼的方法，根目录 1 个 SKILL.md。
@@ -2110,6 +2190,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/felipebasurto/unslop-ui
+- 调用: 未安装，收藏备查
+
+### [ffroliva/gflow-cli（Google Flow 视频与出图技能）](cards/external-collection/ffroliva-gflow-cli.md)
+
+- 一句话: Google Flow 的 MCP 服务器与 CLI 附带技能：用 Veo 3.1、Omni 生成视频，用 Nano Banana、Imagen 出图，共 22 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ffroliva/gflow-cli
 - 调用: 未安装，收藏备查
 
 ### [finolabs/finolabs-vibecode（AI 编码 agent 工程实践技能）](cards/external-collection/finolabs-finolabs-vibecode.md)
@@ -2286,6 +2374,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/github/spec-kit
+- 调用: 未安装，收藏备查
+
+### [gnawbit/tabretake（可重复 Web 演示与 GIF 录制单技能）](cards/external-collection/gnawbit-tabretake.md)
+
+- 一句话: 用可编辑 JSON 步骤或已有录屏，做出可重复的 Web 应用演示、README GIF 与 9:16 视频：本地 CLI + Claude Code agent 技能，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/gnawbit/tabretake
 - 调用: 未安装，收藏备查
 
 ### [google-labs-code/stitch-skills（Google Labs Stitch 设计与构建技能）](cards/external-collection/google-labs-code-stitch-skills.md)
@@ -2736,6 +2832,14 @@
 - 位置: https://github.com/kbrianps/claude-aws-health
 - 调用: 未安装，收藏备查
 
+### [kelano86/reverse-video（视频逐项逆向单技能）](cards/external-collection/kelano86-reverse-video.md)
+
+- 一句话: 把任意视频拆开看它到底怎么做出来的：脚本、节奏、剪辑、字幕、动画、配色、音乐与音效，免费 Claude Code 单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/kelano86/reverse-video
+- 调用: 未安装，收藏备查
+
 ### [kele-dev/Claude-Orchestrator-Skill（省 token 多 agent 编排插件）](cards/external-collection/kele-dev-claude-orchestrator-skill.md)
 
 - 一句话: Claude Code 省 token 多 agent 编排插件：Opus 规划与核验、Haiku 执行，autopilot、team、status、learn 等 9 个技能。
@@ -2816,6 +2920,14 @@
 - 位置: https://github.com/krillinai/OpenCreator
 - 调用: 未安装，收藏备查
 
+### [kubai087/kubai-icons（统一风格的动画图标技能）](cards/external-collection/kubai087-kubai-icons.md)
+
+- 一句话: 按统一风格画动画图标的 agent 技能，附 2,600+ 开源图标，面向 Claude Code、Codex 等编码 agent。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/kubai087/kubai-icons
+- 调用: 未安装，收藏备查
+
 ### [kubersharmax/amda-skill（AI 输出要不要人工复核的分流技能）](cards/external-collection/kubersharmax-amda-skill.md)
 
 - 一句话: 告诉你哪些 AI 输出需要人工复核、哪些不用：把营销与 GTM 决策按治理强度分进三档，共 2 个 SKILL.md。
@@ -2838,6 +2950,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/latent-spaces/brag
+- 调用: 未安装，收藏备查
+
+### [laweit-lxy/optics-agent-skills（光学设计多引擎交叉核验技能）](cards/external-collection/laweit-lxy-optics-agent-skills.md)
+
+- 一句话: 光学设计 agent 技能：用 Optiland、RayOptics、OpticStudio 参考做独立多引擎交叉核验，共 7 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/laweit-lxy/optics-agent-skills
 - 调用: 未安装，收藏备查
 
 ### [lawson2019/agent-task-takeover（Agent 任务接管技能）](cards/external-collection/lawson2019-agent-task-takeover.md)
@@ -3296,12 +3416,28 @@
 - 位置: https://github.com/opengamehq/brush-stroke-shader-style
 - 调用: 未安装，收藏备查
 
+### [orca-zhang/filens（浏览器本地文件预览与转换技能）](cards/external-collection/orca-zhang-filens.md)
+
+- 一句话: Office / PDF / iWork / CAD / 3D / RAW / 360° 文件的浏览器本地预览与转换，附带带 OCR 与结构化文本抽取的 Agent CLI，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/orca-zhang/filens
+- 调用: 未安装，收藏备查
+
 ### [osnoser1/agent-orchestration（额度感知多 agent 编排单技能）](cards/external-collection/osnoser1-agent-orchestration.md)
 
 - 一句话: 额度感知多 agent 编排单技能：按复杂度、风险与剩余配额把活分给子 agent 与模型，带质量关卡。
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/osnoser1/agent-orchestration
+- 调用: 未安装，收藏备查
+
+### [oso95/scroll-world（品牌可滚动 3D 世界落地页技能）](cards/external-collection/oso95-scroll-world.md)
+
+- 一句话: 把任意品牌做成可滚动 3D 世界落地页的单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/oso95/scroll-world
 - 调用: 未安装，收藏备查
 
 ### [paperclipai/paperclip（Agent 管理应用的技能包）](cards/external-collection/paperclipai-paperclip.md)
@@ -3710,6 +3846,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/smixs/mentor
+- 调用: 未安装，收藏备查
+
+### [solanabr/ai-kit（Solana 专家构建者配置技能）](cards/external-collection/solanabr-ai-kit.md)
+
+- 一句话: 给 Solana 专家构建者的 Claude Code / Codex 配置：CLAUDE.md、agents、commands、hooks、rules、skills 与 settings，覆盖 Web、Anchor、Pinocchio 等，共 4 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/solanabr/ai-kit
 - 调用: 未安装，收藏备查
 
 ### [sonlovinbot-team/Muse-animated-short-film（Muse 动画短片全流程）](cards/external-collection/sonlovinbot-team-muse-animated-short-film.md)

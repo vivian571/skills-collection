@@ -11,7 +11,6 @@ zszdsze/metro-anything
 guaikei/xhs-engine
 Jakeschincariol/card-skill
 prj-vaillancourt/career-evidence
-Ryze-AI-Adgent/marketing-engineering-skills
 kaweraw/Raw-Organize
 data-x-api/skills
 eprouveze/claude-skills
@@ -21,11 +20,9 @@ lodebar2026/BibleSkill
 deeflect/cloudflare-prod-audit
 NineUPFLOW/skillmesh
 geokao/resources
-Sunghwan0112/spritecast
 vadiole/skills
 fabulousxuan/promptvault
 Jzrmanzano/panelready
-JimLiu/open-artifact
 GauravAlbal/agent-skills
 activeing123/mcptoon
 dcc-mcp/dcc-ai-openai-image
@@ -34,31 +31,20 @@ isatimur/catalog-md
 gnawbit/tabretake
 laweit-lxy/optics-agent-skills
 dcc-mcp/dcc-ai-tripo3d
-nexu-io/opengame
 floohubAI/worklog
 AlexjComeau/marmalade
-erkamyaman/rust-anything
-shanraisshan/claude-code-best-practice
-sickn33/antigravity-awesome-skills
-zubair-trabzada/geo-seo-claude
-ericosiu/ai-marketing-skills
-anthropics/knowledge-work-plugins
 kelano86/reverse-video
 KehanLiu/anim-slides
 KylonAI/self-driving-crm
 Ohmframe/abaqus-ai-skills
 beginwithu/agent-skills
 JamesDimachkie/make-the-film
-erkamyaman/unslop-anything
-EL4CTEO/fast-anything
-EL4CTEO/blender-skills
 kubai087/kubai-icons
-h4ckf0r0day/obscura
-mukul975/Anthropic-Cybersecurity-Skills
-wondelai/skills
-hugohe3/ppt-master
 orca-zhang/filens
-ffroliva/gflow-cli""".splitlines()
+ffroliva/gflow-cli
+oso95/scroll-world
+AgriciDaniel/claude-blog
+e2e-inc/e2e""".splitlines()
 
 def main():
     parts = []
