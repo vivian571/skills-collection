@@ -4,24 +4,29 @@ import json, subprocess, sys
 
 GH = "/home/hatch/workspace/custom-connectors/custom.github/bin/gh_api.py"
 
-REPOS = """kubai087/kubai-icons master
-ffroliva/gflow-cli develop
-oso95/scroll-world main
-AgriciDaniel/claude-blog main
-e2e-inc/e2e main
-JamesDimachkie/make-the-film main
-activeing123/mcptoon main
-solanabr/ai-kit main
-KehanLiu/anim-slides main
-AlexjComeau/marmalade main
-gnawbit/tabretake main
-orca-zhang/filens main
-kelano86/reverse-video main
-Ohmframe/abaqus-ai-skills main
-KylonAI/self-driving-crm main
-Jakeschincariol/card-skill main
-beginwithu/agent-skills main
-laweit-lxy/optics-agent-skills main""".splitlines()
+REPOS = """Berger2012/claude-game-skills-roblox-gta6 main
+BaixuanZhu/skills main
+lageyun/web-deploy main
+zszdsze/metro-anything main
+guaikei/xhs-engine main
+prj-vaillancourt/career-evidence main
+kaweraw/Raw-Organize main
+data-x-api/skills main
+eprouveze/claude-skills main
+jsconu/pmo-skills main
+lodebar2026/BibleSkill main
+deeflect/cloudflare-prod-audit main
+NineUPFLOW/skillmesh main
+geokao/resources main
+vadiole/skills master
+fabulousxuan/promptvault main
+Jzrmanzano/panelready main
+GauravAlbal/agent-skills main
+dcc-mcp/dcc-ai-openai-image main
+yhyhlqzj-spec/agent-playbook main
+isatimur/catalog-md main
+dcc-mcp/dcc-ai-tripo3d main
+floohubAI/worklog main""".splitlines()
 
 def api(path):
     r = subprocess.run(["python3", GH, "GET", path], capture_output=True, text=True, timeout=90)

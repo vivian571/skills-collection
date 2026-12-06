@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 532 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 559 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -272,12 +272,28 @@
 - 位置: https://github.com/AxolDad/anti-nanny-state-skill
 - 调用: 未安装，收藏备查
 
+### [BaixuanZhu/skills（Java 生态与敏捷技能集）](cards/external-collection/baixuanzhu-skills.md)
+
+- 一句话: Java 生态与敏捷技能集：9 个可交付技能，覆盖敏捷 backlog/冲刺/战略、Java 契约测试、MyBatis-Plus、消息可靠性与 Sa-Token 开发。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/BaixuanZhu/skills
+- 调用: 未安装，收藏备查
+
 ### [BarakChamo/latch（编码后项目检查技能集）](cards/external-collection/barakchamo-latch.md)
 
 - 一句话: 编码 agent 改完代码后跑一轮项目检查的 tenets 技能集。
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/BarakChamo/latch
+- 调用: 未安装，收藏备查
+
+### [Berger2012/claude-game-skills-roblox-gta6（GTA6 与 Roblox 游戏创作技能）](cards/external-collection/berger2012-claude-game-skills-roblox-gta6.md)
+
+- 一句话: GTA6 与 Roblox 游戏创作技能：gta6-creator 与 roblox-game-studio 两个技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Berger2012/claude-game-skills-roblox-gta6
 - 调用: 未安装，收藏备查
 
 ### [Bes-js/Buttonkite（前端设计构建评审技能）](cards/external-collection/bes-js-buttonkite.md)
@@ -406,6 +422,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/DannyQuick/kiko-public-skills
+- 调用: 未安装，收藏备查
+
+### [DeadInternetStudios/100x-engineer-skill（100x 工程师技能）](cards/external-collection/deadinternetstudios-100x-engineer-skill.md)
+
+- 一句话: 100x 工程师技能：前 Cursor 工程师出品，把提示词变成形式化验证的生产级代码，13 个技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/DeadInternetStudios/100x-engineer-skill
 - 调用: 未安装，收藏备查
 
 ### [DietrichGebert/ponytail（懒人程序员思维技能）](cards/external-collection/dietrichgebert-ponytail.md)
@@ -550,6 +574,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/GangJaeYu/harness_loop_full_korean
+- 调用: 未安装，收藏备查
+
+### [GauravAlbal/agent-skills（日常开发技能集）](cards/external-collection/gauravalbal-agent-skills.md)
+
+- 一句话: 日常开发技能集 7 个：清房间、代码评审、收尾、定范围、简化与核查。
+- 来源: 外部
+- 许可: CC-BY-4.0
+- 位置: https://github.com/GauravAlbal/agent-skills
 - 调用: 未安装，收藏备查
 
 ### [Gentleman-Programming/gentle-shell（Pi 原生并行开发工作台技能）](cards/external-collection/gentleman-programming-gentle-shell.md)
@@ -768,6 +800,14 @@
 - 位置: https://github.com/JuneYaooo/rea-video（本地安装：~/workspace/custom-skills/local-rea-video/）
 - 调用: 未安装，收藏备查
 
+### [Jzrmanzano/panelready（评审小组准备技能集）](cards/external-collection/jzrmanzano-panelready.md)
+
+- 一句话: 评审小组准备技能集 6 个：从 intake 到 slides 与演练，走完一次 panel 筹备。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Jzrmanzano/panelready
+- 调用: 未安装，收藏备查
+
 ### [K-Dense-AI/claude-scientific-writer（科学写作技能库）](cards/external-collection/k-dense-ai-claude-scientific-writer.md)
 
 - 一句话: 通用科学写作技能库：文献综述、假设生成、科学写作、同行评审、信息图、科学示意图、幻灯片与海报、基金申请、临床报告等 26 个可交付技能。
@@ -862,6 +902,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/LottieFiles/motion-design-skill
+- 调用: 未安装，收藏备查
+
+### [LuminaBench/lumina-sfx（离线音效工作室单技能）](cards/external-collection/luminabench-lumina-sfx.md)
+
+- 一句话: 离线音效工作室单技能：给编码 agent 用的声音设计，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/LuminaBench/lumina-sfx
 - 调用: 未安装，收藏备查
 
 ### [LuoJiangYong/muse-video-skill（视频创作虚拟剧组引擎）](cards/external-collection/luojiangyong-muse-video-skill.md)
@@ -966,6 +1014,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/NiazMorshed2007/reanimate
+- 调用: 未安装，收藏备查
+
+### [NineUPFLOW/skillmesh（技能聚合大合集）](cards/external-collection/nineupflow-skillmesh.md)
+
+- 一句话: 技能聚合大合集：树内 3,903 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/NineUPFLOW/skillmesh
 - 调用: 未安装，收藏备查
 
 ### [Nutlope/hallmark（反 AI 味设计技能）](cards/external-collection/nutlope-hallmark.md)
@@ -1118,6 +1174,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/SVN11X/skills
+- 调用: 未安装，收藏备查
+
+### [SamuelZ12/research-sources（研究来源技能）](cards/external-collection/samuelz12-research-sources.md)
+
+- 一句话: 研究来源技能：让 agent 读到网页搜索漏掉的 X、Reddit 等平台内容，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/SamuelZ12/research-sources
 - 调用: 未安装，收藏备查
 
 ### [SandroDuarsa/lawful-ui（让 UI 遵守法律的技能）](cards/external-collection/sandroduarsa-lawful-ui.md)
@@ -1896,6 +1960,14 @@
 - 位置: https://github.com/danielwh2/sprite-stacking
 - 调用: 未安装，收藏备查
 
+### [data-x-api/skills（DataX API 数据技能集）](cards/external-collection/data-x-api-skills.md)
+
+- 一句话: DataX API 数据技能集 50 个：覆盖抖音、B站、小红书、微信、微博、X、YouTube 等平台的数据检索与分析。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/data-x-api/skills
+- 调用: 未安装，收藏备查
+
 ### [daveebbelaar/bama（原生 macOS 应用构建技能）](cards/external-collection/daveebbelaar-bama.md)
 
 - 一句话: BAMA：用 agent 技能调研、克隆、设计、构建、优化与测试原生 macOS 应用（Swift + SwiftUI），21 个技能。
@@ -1928,6 +2000,22 @@
 - 位置: https://github.com/dcbruck/claude-skills
 - 调用: 未安装，收藏备查
 
+### [dcc-mcp/dcc-ai-openai-image（OpenAI 出图纹理单技能）](cards/external-collection/dcc-mcp-dcc-ai-openai-image.md)
+
+- 一句话: OpenAI 出图纹理单技能，skill/openai-image-textures 下 1 个 SKILL.md；同组织 dcc-asset 系列已收录在先。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/dcc-mcp/dcc-ai-openai-image
+- 调用: 未安装，收藏备查
+
+### [dcc-mcp/dcc-ai-tripo3d（Tripo 3D 生成单技能）](cards/external-collection/dcc-mcp-dcc-ai-tripo3d.md)
+
+- 一句话: Tripo 3D 生成单技能，skill/tripo3d 下 1 个 SKILL.md；同组织 dcc-asset 系列已收录在先。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/dcc-mcp/dcc-ai-tripo3d
+- 调用: 未安装，收藏备查
+
 ### [dcc-mcp/dcc-asset-blender-extensions（Blender 扩展商店技能）](cards/external-collection/dcc-mcp-dcc-asset-blender-extensions.md)
 
 - 一句话: DCC-MCP 网关里的 Blender 扩展商店技能——让 agent 经共享网关调用已安装的扩展包技能，1 个 SKILL.md。
@@ -1950,6 +2038,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/deanpeters/Product-Manager-Skills
+- 调用: 未安装，收藏备查
+
+### [deeflect/cloudflare-prod-audit（Cloudflare 生产审计单技能）](cards/external-collection/deeflect-cloudflare-prod-audit.md)
+
+- 一句话: Cloudflare 生产审计单技能，skills/cloudflare-prod-audit 下 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/deeflect/cloudflare-prod-audit
 - 调用: 未安装，收藏备查
 
 ### [deeprdai21-ai/practical-claude-skills（实用小技能两件套）](cards/external-collection/deeprdai21-ai-practical-claude-skills.md)
@@ -2112,6 +2208,14 @@
 - 位置: https://github.com/emilkowalski/skills
 - 调用: 未安装，收藏备查
 
+### [eprouveze/claude-skills（通用日常技能集）](cards/external-collection/eprouveze-claude-skills.md)
+
+- 一句话: 通用日常技能集 19 个：写作、评审、会议准备、Gmail 附件、关键词研究、计划复盘等。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/eprouveze/claude-skills
+- 调用: 未安装，收藏备查
+
 ### [ericosiu/ai-marketing-skills（AI 营销技能集）](cards/external-collection/ericosiu-ai-marketing-skills.md)
 
 - 一句话: 开源 AI 营销技能 47 个：增长实验、销售管道、内容运营、出海、SEO 与财务自动化。
@@ -2230,6 +2334,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/fliqrlabs/instagram-creator-skills
+- 调用: 未安装，收藏备查
+
+### [floohubAI/worklog（工作日志单技能）](cards/external-collection/floohubai-worklog.md)
+
+- 一句话: 工作日志单技能，skills/worklog 下 1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/floohubAI/worklog
 - 调用: 未安装，收藏备查
 
 ### [flyboy-byte/toolbox（PCB/F-Droid/PR 等技能工具箱）](cards/external-collection/flyboy-byte-toolbox.md)
@@ -2504,6 +2616,14 @@
 - 位置: https://github.com/guaikei/xhs-diagnosis
 - 调用: 未安装，收藏备查
 
+### [guaikei/xhs-engine（小红书引擎单技能）](cards/external-collection/guaikei-xhs-engine.md)
+
+- 一句话: 小红书引擎单技能，根目录 1 个 SKILL.md；同作者诊断与回复数据系列已收录在先。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/guaikei/xhs-engine
+- 调用: 未安装，收藏备查
+
 ### [guaikei/xiao-hong-shu-reply（小红书评论回复数据技能）](cards/external-collection/guaikei-xiao-hong-shu-reply.md)
 
 - 一句话: 小红书评论回复数据技能：回复列表按需取回，评论结果返回 sub_comments，公开数据只读，输出结构化 JSON，根目录 1 个 SKILL.md。
@@ -2680,6 +2800,14 @@
 - 位置: https://github.com/irinabuht12-oss/marketing-skills
 - 调用: 未安装，收藏备查
 
+### [isatimur/catalog-md（Markdown 目录单技能）](cards/external-collection/isatimur-catalog-md.md)
+
+- 一句话: Markdown 目录单技能，skills/catalog-md 下 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/isatimur/catalog-md
+- 调用: 未安装，收藏备查
+
 ### [jacobdelljr/writing-context（个人文风写作技能）](cards/external-collection/jacobdelljr-writing-context.md)
 
 - 一句话: 用你自己的写作样本做参照、写出风格一致内容的 AI 技能，根目录 1 个 SKILL.md。
@@ -2792,6 +2920,14 @@
 - 位置: https://github.com/jrgilbertson/the-rookery
 - 调用: 未安装，收藏备查
 
+### [jsconu/pmo-skills（PMO 项目管理办公室技能集）](cards/external-collection/jsconu-pmo-skills.md)
+
+- 一句话: PMO 项目管理办公室技能集 26 个：立项、决策追踪、组合报告、周报与复盘。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/jsconu/pmo-skills
+- 调用: 未安装，收藏备查
+
 ### [kaankiziltug/logo-design-skill（Logo 设计技能）](cards/external-collection/kaankiziltug-logo-design-skill.md)
 
 - 一句话: 给 AI agent 的 Logo 设计技能：设计原则、流程、SVG 手艺与自检，适配 Claude、Gemini CLI、Codex 等多家 agent。
@@ -2822,6 +2958,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/karefined-eng/information-is-beautiful-skill
+- 调用: 未安装，收藏备查
+
+### [kaweraw/Raw-Organize（拍摄片段整理单技能）](cards/external-collection/kaweraw-raw-organize.md)
+
+- 一句话: 整理拍摄片段（takes）的单技能，skills/organizar-takes 下 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/kaweraw/Raw-Organize
 - 调用: 未安装，收藏备查
 
 ### [kbrianps/claude-aws-health（只读 AWS 健康审计单技能）](cards/external-collection/kbrianps-claude-aws-health.md)
@@ -2944,6 +3088,14 @@
 - 位置: https://github.com/kumodeck/game-studio
 - 调用: 未安装，收藏备查
 
+### [lageyun/web-deploy（代码 agent 部署单技能）](cards/external-collection/lageyun-web-deploy.md)
+
+- 一句话: 代码 agent 部署单技能：skills/code-agent-deploy 下 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/lageyun/web-deploy
+- 调用: 未安装，收藏备查
+
 ### [latent-spaces/brag（项目启动视频技能）](cards/external-collection/latent-spaces-brag.md)
 
 - 一句话: 刚做完的项目一句话变成可分享的短启动视频，2 个 SKILL.md（完整版 + 精简版）。
@@ -3000,6 +3152,14 @@
 - 位置: https://github.com/lmxcode/infocard-video
 - 调用: 未安装，收藏备查
 
+### [lodebar2026/BibleSkill（圣经研读技能集）](cards/external-collection/lodebar2026-bibleskill.md)
+
+- 一句话: 圣经研读技能集 5 个：分析、一致性核查、学习、审读与翻译。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/lodebar2026/BibleSkill
+- 调用: 未安装，收藏备查
+
 ### [lottshin/scholar-kit（学术研究全流程技能）](cards/external-collection/lottshin-scholar-kit.md)
 
 - 一句话: 面向学术研究全流程的 AI 技能：知网/OpenAlex/PubMed/Zotero 检索与核心预警筛查、硕博切片精读、对比矩阵与极性核验、实证三线表、GB/T 7714 引用。
@@ -3038,6 +3198,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/magnus919/agent-skills
+- 调用: 未安装，收藏备查
+
+### [mankidev/antialgorithm（去平均化创意单技能）](cards/external-collection/mankidev-antialgorithm.md)
+
+- 一句话: 去平均化创意单技能：先点出模型最平庸的首选，再有理由地避开它。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/mankidev/antialgorithm
 - 调用: 未安装，收藏备查
 
 ### [markfulton/luck-accelerator（本周该见谁的技能）](cards/external-collection/markfulton-luck-accelerator.md)
@@ -3528,6 +3696,14 @@
 - 位置: https://github.com/postware-ai/postware
 - 调用: 未安装，收藏备查
 
+### [prj-vaillancourt/career-evidence（求职证据技能集）](cards/external-collection/prj-vaillancourt-career-evidence.md)
+
+- 一句话: 求职证据技能集 6 个：简历、求职信、面试复盘，从证据出发写申请材料。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/prj-vaillancourt/career-evidence
+- 调用: 未安装，收藏备查
+
 ### [product-on-purpose/critique-skills（按量规出机器可读评审）](cards/external-collection/product-on-purpose-critique-skills.md)
 
 - 一句话: 按评分量规做评审的技能包，输出机器可解析的结论而非自由发挥的意见，8 个 SKILL.md。
@@ -3920,6 +4096,14 @@
 - 位置: https://github.com/sybil-solutions/inference-optimisation-skill
 - 调用: 未安装，收藏备查
 
+### [sybil-solutions/skill-distill（会话蒸馏技能）](cards/external-collection/sybil-solutions-skill-distill.md)
+
+- 一句话: 会话蒸馏技能：把一次好的 Claude Code/Codex 会话蒸馏成开源权重模型可复现的技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/sybil-solutions/skill-distill
+- 调用: 未安装，收藏备查
+
 ### [tamnguyendinh/Anvien（代码智能 MCP 技能）](cards/external-collection/tamnguyendinh-anvien.md)
 
 - 一句话: 本地 MCP 代码智能工具的技能包：定位问题、找文件符号、验证调用链，仓内 78 个 SKILL.md。
@@ -4014,6 +4198,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/ueberdosis/tiptap
+- 调用: 未安装，收藏备查
+
+### [vadiole/skills（触感与加载态技能）](cards/external-collection/vadiole-skills.md)
+
+- 一句话: 触感与加载态技能 3 个：触觉反馈、加载状态与触摸交互。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/vadiole/skills
 - 调用: 未安装，收藏备查
 
 ### [vargHQ/skills（73 个 AI 视频技能）](cards/external-collection/varghq-skills.md)
@@ -4176,6 +4368,14 @@
 - 位置: https://github.com/xikhar/papercraft
 - 调用: 未安装，收藏备查
 
+### [xikhar/pixelcore（像素风游戏与动画单技能）](cards/external-collection/xikhar-pixelcore.md)
+
+- 一句话: 像素风游戏与动画单技能：像素画场景、游戏、影片与循环动画，skills/pixelcore 下 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/xikhar/pixelcore
+- 调用: 未安装，收藏备查
+
 ### [yan-labs/yan-skills（Yan 的 Agent 技能集）](cards/external-collection/yan-labs-yan-skills.md)
 
 - 一句话: Yan 的 agent 技能合集：Google Trends SEO 工作流、AI 新闻、外链、博客、出图与 agent 编队，共 11 个 SKILL.md。
@@ -4190,6 +4390,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/ydmitry/skill-finder
+- 调用: 未安装，收藏备查
+
+### [yhyhlqzj-spec/agent-playbook（Agent 工作手册单技能）](cards/external-collection/yhyhlqzj-spec-agent-playbook.md)
+
+- 一句话: Agent 工作手册单技能，skills/agent-playbook 下 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/yhyhlqzj-spec/agent-playbook
 - 调用: 未安装，收藏备查
 
 ### [yikart/AiToEarn（AI 内容变现平台技能插件）](cards/external-collection/yikart-aitoearn.md)
@@ -4262,6 +4470,14 @@
 - 来源: 外部
 - 许可: 见上游（API 标注 NOASSERTION）
 - 位置: https://github.com/zhuyansen/awesome-claude-video-skills
+- 调用: 未安装，收藏备查
+
+### [zszdsze/metro-anything（Metro 单技能）](cards/external-collection/zszdsze-metro-anything.md)
+
+- 一句话: Metro 主题的 agent 单技能，skills/metro 下 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/zszdsze/metro-anything
 - 调用: 未安装，收藏备查
 
 ### [zubair-trabzada/geo-seo-claude（GEO 优先的 SEO 技能）](cards/external-collection/zubair-trabzada-geo-seo-claude.md)
