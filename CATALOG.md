@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 559 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 568 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -182,6 +182,22 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/AIPMAndy/ClearSkill
+- 调用: 未安装，收藏备查
+
+### [Aaryan1524/visualize（一步一图的可视化讲解单技能）](cards/external-collection/aaryan1524-visualize.md)
+
+- 一句话: 一句话需求变成一步一步的可视化讲解：图以运行中的模型为准校对，配语音讲解，读者边预测边练习，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Aaryan1524/visualize
+- 调用: 未安装，收藏备查
+
+### [Acurast/acurast-cli（手机算力网络部署单技能）](cards/external-collection/acurast-acurast-cli.md)
+
+- 一句话: 把代码部署到 Acurast 手机算力网络的单技能：acurast.json、NodeJS 任务、Linux 容器、隧道公开服务、费用估算与取消部署，1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/Acurast/acurast-cli
 - 调用: 未安装，收藏备查
 
 ### [Agents365-ai/drawio-skill（自然语言转 Draw.io 图技能）](cards/external-collection/agents365-ai-drawio-skill.md)
@@ -1128,12 +1144,12 @@
 - 位置: https://github.com/Ryze-AI-Adgent/marketing-engineering-skills
 - 调用: 未安装，收藏备查
 
-### [Ryze-AI-Adgent/open-seo-mcp-skills（SEO 与 GEO 技能集）](cards/external-collection/ryze-ai-adgent-open-seo-mcp-skills.md)
+### [Ryze-AI-Adgent/open-seo-mcp-claude-skills（SEO 与 GEO 技能集）](cards/external-collection/ryze-ai-adgent-open-seo-mcp-claude-skills.md)
 
 - 一句话: 免费的 SEO MCP 服务器 + 开源 SEO/GEO 技能：关键词研究、竞品缺口、外链检查、排名追踪、SEO 审计等 8 个 SKILL.md。
 - 来源: 外部
 - 许可: MIT
-- 位置: https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills
+- 位置: https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills
 - 调用: 未安装，收藏备查
 
 ### [SHARPLEE00/lookbk-skills（视频/幻灯片/图片/网页技能）](cards/external-collection/sharplee00-lookbk-skills.md)
@@ -1190,6 +1206,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/SandroDuarsa/lawful-ui
+- 调用: 未安装，收藏备查
+
+### [ScrapeCreators/social-media-research-skills（社媒研究技能集）](cards/external-collection/scrapecreators-social-media-research-skills.md)
+
+- 一句话: 社媒研究技能集：爆款帖挖掘、评论挖矿、竞品拆解、广告库拆解、创作者背调与趋势发现，共 13 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ScrapeCreators/social-media-research-skills
 - 调用: 未安装，收藏备查
 
 ### [ScrapeGraphAI/just-scrape（网页抓取转结构化数据技能）](cards/external-collection/scrapegraphai-just-scrape.md)
@@ -1680,6 +1704,14 @@
 - 位置: https://github.com/b0bsl3d/InformedVoter
 - 调用: 未安装，收藏备查
 
+### [backnotprop/Plannotator（Agent 评审工作台技能）](cards/external-collection/backnotprop-plannotator.md)
+
+- 一句话: 让人类留在 agent 工作循环里的评审工作台：塑形、决策、规划、批注、审代码、分享给团队，一键把反馈发回 agent，树内 25 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/backnotprop/Plannotator
+- 调用: 未安装，收藏备查
+
 ### [baodhg/FLOW（FLOW Harness 工作流技能包）](cards/external-collection/baodhg-flow.md)
 
 - 一句话: FLOW Harness：带编码 agent 从探索、规划、执行到复盘走完一整套工作流的技能包与 CLI，各仓库上下文留在本地，共 14 个 SKILL.md。
@@ -1910,6 +1942,14 @@
 - 来源: 外部
 - 许可: 见上游（GitHub API 未标注 SPDX）
 - 位置: https://github.com/code-yeongyu/oh-my-openagent
+- 调用: 未安装，收藏备查
+
+### [coinbase/agentic-wallet-skills（Coinbase Agent 钱包技能）](cards/external-collection/coinbase-agentic-wallet-skills.md)
+
+- 一句话: Coinbase 出品的 agent 钱包技能：钱包认证、充值、搜索 x402 服务并代付、查链上数据，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/coinbase/agentic-wallet-skills
 - 调用: 未安装，收藏备查
 
 ### [coreyhaines31/marketingskills（营销技能库）](cards/external-collection/coreyhaines31-marketingskills.md)
@@ -3568,6 +3608,14 @@
 - 位置: https://github.com/oo-pibe/audio-bed-check
 - 调用: 未安装，收藏备查
 
+### [open-gsd/gsd-core（Get Shit Done 社区续命版）](cards/external-collection/open-gsd-gsd-core.md)
+
+- 一句话: 规格驱动开发框架 GSD 的社区分叉续命版：原仓 2026 年 5 月归档后贡献者分叉至此，树内 144 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/open-gsd/gsd-core
+- 调用: 未安装，收藏备查
+
 ### [openfilm/openfilm（AI 视频 Agent 技能）](cards/external-collection/openfilm-openfilm.md)
 
 - 一句话: 把任何编码 agent 变成视频 agent 的开源技能：用网页做视频，带可手动编辑的编辑器，共 4 个 SKILL.md。
@@ -3606,6 +3654,22 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/oso95/scroll-world
+- 调用: 未安装，收藏备查
+
+### [oxylabs/agent-skills（Oxylabs 官方 Agent 技能集）](cards/external-collection/oxylabs-agent-skills.md)
+
+- 一句话: Oxylabs 官方 Agent 技能集：生产级网页抓取 API、远程托管浏览器、代理、视频数据与反封锁，共 5 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/oxylabs/agent-skills
+- 调用: 未安装，收藏备查
+
+### [oxylabs/web-api-skills（Oxylabs Web API 技能）](cards/external-collection/oxylabs-web-api-skills.md)
+
+- 一句话: Oxylabs Web API 官方技能：联网搜索与抓取的接口用法、带引用的网络研究方法、从 Tavily/Exa/Firecrawl 等迁移过来，共 3 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/oxylabs/web-api-skills
 - 调用: 未安装，收藏备查
 
 ### [paperclipai/paperclip（Agent 管理应用的技能包）](cards/external-collection/paperclipai-paperclip.md)
@@ -3974,6 +4038,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/shifulegend/claude-ready
+- 调用: 未安装，收藏备查
+
+### [shimo4228/llm-as-judge（LLM 裁判评估器设计单技能）](cards/external-collection/shimo4228-llm-as-judge.md)
+
+- 一句话: 设计 LLM-as-judge 评估器的单技能：二元 Yes/No 证据核查，给出唯一具名裁决并映射到下一步动作，答案不加总成分数，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/shimo4228/llm-as-judge
 - 调用: 未安装，收藏备查
 
 ### [showheyohtaki/motion-prompt（动作词典技能）](cards/external-collection/showheyohtaki-motion-prompt.md)
