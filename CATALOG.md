@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 568 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 574 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -478,6 +478,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/DozenTwelve/Papermorph
+- 调用: 未安装，收藏备查
+
+### [DrCintas/quantum-safe（后量子密码迁移单技能）](cards/external-collection/drcintas-quantum-safe.md)
+
+- 一句话: 把代码库迁到后量子密码学的单技能：审计 RSA/ECDSA 等量子脆弱算法、建密码清单（CBOM）、按混合 ML-KEM/ML-DSA 方案开 PR，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/DrCintas/quantum-safe
 - 调用: 未安装，收藏备查
 
 ### [EJRyan89/coding-agent-skills（可移植编码 agent 技能）](cards/external-collection/ejryan89-coding-agent-skills.md)
@@ -2120,12 +2128,28 @@
 - 位置: https://github.com/dereknex/immune-brain
 - 调用: 未安装，收藏备查
 
+### [designeraashish/skills（快剪宣传片 promo-teaser 单技能）](cards/external-collection/designeraashish-skills.md)
+
+- 一句话: 用自己的 1–10 条视频片段加几行文案，快剪一条 60fps 宣传片的单技能：竖条分屏、硬切、点阵计数器、镜头套叠与结尾卡，附分镜时间表，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/designeraashish/skills
+- 调用: 未安装，收藏备查
+
 ### [dev-yashrakesh/nse-swing-trading-skills（印度 NSE 波段交易技能）](cards/external-collection/dev-yashrakesh-nse-swing-trading-skills.md)
 
 - 一句话: 印度 NSE 波段交易技能 2 个：图表读法与规则化波段交易计划。
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/dev-yashrakesh/nse-swing-trading-skills
+- 调用: 未安装，收藏备查
+
+### [dickwu/apple-design-skill（Apple HIG 设计评审单技能）](cards/external-collection/dickwu-apple-design-skill.md)
+
+- 一句话: 按 Apple 人机界面指南（HIG）评审 UI/UX 的单技能：排版、配色、间距、布局层级、组件、深色模式与 Liquid Glass、跨平台一致性，2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/dickwu/apple-design-skill
 - 调用: 未安装，收藏备查
 
 ### [diffusionstudio/lottie（代码写生产级 Lottie 动画单技能）](cards/external-collection/diffusionstudio-lottie.md)
@@ -3848,6 +3872,14 @@
 - 位置: https://github.com/remote-controlled-man/skillfit
 - 调用: 未安装，收藏备查
 
+### [remotion-dev/remotion（Remotion 官方视频技能套件）](cards/external-collection/remotion-dev-remotion.md)
+
+- 一句话: Remotion 官方的视频技能套件：最佳实践、字幕、创建、文档、元素、交互、许可证、地图、标记、多媒体、渲染、SaaS、Studio 与升级，共 14 个可交付 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/remotion-dev/remotion
+- 调用: 未安装，收藏备查
+
 ### [resonatingloop/repository-continuity-skills（仓库连续性技能）](cards/external-collection/resonatingloop-repository-continuity-skills.md)
 
 - 一句话: 仓库连续性 agent 技能与文档工具包：状态机式工作流，执行前强制先捕获意图并冻结，单技能。
@@ -4072,6 +4104,14 @@
 - 位置: https://github.com/sickn33/agentic-awesome-skills
 - 调用: 未安装，收藏备查
 
+### [sidharthrajaram/walle（给 coding agent 善后的清理单技能）](cards/external-collection/sidharthrajaram-walle.md)
+
+- 一句话: 给 Claude Code、Codex 等 coding agent 善后的本地清理技能：扫残留文件、清上下文垃圾，附菜单栏工具，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/sidharthrajaram/walle
+- 调用: 未安装，收藏备查
+
 ### [skeptrunedev/call4me（编码 agent 打电话）](cards/external-collection/skeptrunedev-call4me.md)
 
 - 一句话: 让编码 agent 替你打电话：基于 Telnyx + OpenAI GPT-Live 的 MCP 工具，agent 能直接拨号沟通。
@@ -4158,6 +4198,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/staryone/motlab
+- 调用: 未安装，收藏备查
+
+### [supabase/agent-skills（Supabase 官方 agent 技能）](cards/external-collection/supabase-agent-skills.md)
+
+- 一句话: Supabase 官方的 agent 技能：数据库、Auth、Edge Functions、Realtime、Storage、向量、迁移与排障，附 Postgres 最佳实践技能，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/supabase/agent-skills
 - 调用: 未安装，收藏备查
 
 ### [sybil-solutions/inference-optimisation-skill（本地 LLM 推理调优技能）](cards/external-collection/sybil-solutions-inference-optimisation-skill.md)
