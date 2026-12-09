@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 574 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 580 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -1144,6 +1144,14 @@
 - 位置: https://github.com/QingYunA/answer-me-with-html
 - 调用: 未安装，收藏备查
 
+### [RinDig/icm-architect（ICM 工作区架构师单技能）](cards/external-collection/rindig-icm-architect.md)
+
+- 一句话: 把任何流程、想法或问题设计成 ICM（可解释上下文方法论）工作区：文件夹结构即 agent 架构，或把现有文件夹重构成 ICM 结构，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/RinDig/icm-architect
+- 调用: 未安装，收藏备查
+
 ### [Ryze-AI-Adgent/marketing-engineering-skills（营销工程 49 技能）](cards/external-collection/ryze-ai-adgent-marketing-engineering-skills.md)
 
 - 一句话: 49 个免费营销技能：Google Ads、Meta Ads、SEO、AI 可见性审计，另接 Ryze 的广告 MCP。
@@ -1310,6 +1318,14 @@
 - 来源: 外部
 - 许可: NOASSERTION
 - 位置: https://github.com/TACTlancer/tact-profile
+- 调用: 未安装，收藏备查
+
+### [The-Web-Scraping-Insider/awesome-web-scraping-skills（网页抓取技能清单）](cards/external-collection/the-web-scraping-insider-awesome-web-scraping-skills.md)
+
+- 一句话: 清单型合集：精选并按日自动排名的网页抓取方向 Agent Skills 清单，仓内无 SKILL.md 本体。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills
 - 调用: 未安装，收藏备查
 
 ### [Victris-AI/victris-arena-sdk（Victris Arena 竞技场 SDK 技能）](cards/external-collection/victris-ai-victris-arena-sdk.md)
@@ -1798,6 +1814,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/bompus/house-rules
+- 调用: 未安装，收藏备查
+
+### [boracomet/go-anything（分段重写 Go 单技能）](cards/external-collection/boracomet-go-anything.md)
+
+- 一句话: 把现有应用一段一段重写成 Go：每段对照原实现逐项核对，TypeScript、JavaScript、Python、Rust、Ruby、Java、C、PHP、C#、Kotlin、PowerShell、Swift 均可作源语言，同一技能×2 位置共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/boracomet/go-anything
 - 调用: 未安装，收藏备查
 
 ### [boraoztunc/skills（文案与 SEO 综合技能集）](cards/external-collection/boraoztunc-skills.md)
@@ -2366,6 +2390,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/ffroliva/gflow-cli
+- 调用: 未安装，收藏备查
+
+### [figma/mcp-server-guide（Figma 官方 MCP 技能指南）](cards/external-collection/figma-mcp-server-guide.md)
+
+- 一句话: Figma 官方的 MCP 服务器使用指南与技能集：设计转代码、代码生成设计、设计系统库、Code Connect、FigJam、Slides、动效、着色器、SwiftUI 等，19 个技能×2 位置共 38 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（仓库未声明 SPDX；Figma Developer Terms 适用）
+- 位置: https://github.com/figma/mcp-server-guide
 - 调用: 未安装，收藏备查
 
 ### [finolabs/finolabs-vibecode（AI 编码 agent 工程实践技能）](cards/external-collection/finolabs-finolabs-vibecode.md)
@@ -3640,6 +3672,14 @@
 - 位置: https://github.com/open-gsd/gsd-core
 - 调用: 未安装，收藏备查
 
+### [openai/skills（OpenAI 官方 Codex 技能目录）](cards/external-collection/openai-skills.md)
+
+- 一句话: OpenAI 官方的 Codex 技能目录：精选 43 个技能，覆盖 Figma、GitHub、Linear、Jupyter、Cloudflare/Netlify 部署、ChatGPT Apps 等，树内 44 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/openai/skills
+- 调用: 未安装，收藏备查
+
 ### [openfilm/openfilm（AI 视频 Agent 技能）](cards/external-collection/openfilm-openfilm.md)
 
 - 一句话: 把任何编码 agent 变成视频 agent 的开源技能：用网页做视频，带可手动编辑的编辑器，共 4 个 SKILL.md。
@@ -3710,6 +3750,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/patch-gg/pixelfx
+- 调用: 未安装，收藏备查
+
+### [paulklayvc/skills（VC 的 agent 技能集）](cards/external-collection/paulklayvc-skills.md)
+
+- 一句话: 一位风投的实战 agent 技能集：拿机构投资人暖介绍、审 VC 条款文件、触达决策人、零现金冷启动增长、高杠杆求职、研究 playbook，共 6 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/paulklayvc/skills
 - 调用: 未安装，收藏备查
 
 ### [pbakaus/impeccable（设计词汇技能）](cards/external-collection/pbakaus-impeccable.md)
