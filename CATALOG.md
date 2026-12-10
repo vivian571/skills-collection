@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 580 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 601 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -272,6 +272,14 @@
 - 位置: https://github.com/AspireSpartan/spirit-of-fire-sdd
 - 调用: 未安装，收藏备查
 
+### [AustinZ21/cinematic-skills（导演式电影技能）](cards/external-collection/austinz21-cinematic-skills.md)
+
+- 一句话: 指挥拍片而不只是生成画面的 agent 技能：镜头语言、分镜规划与静帧转影片流水线，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/AustinZ21/cinematic-skills
+- 调用: 未安装，收藏备查
+
 ### [AwayerCode/Harn（技能作项目依赖）](cards/external-collection/awayercode-harn.md)
 
 - 一句话: 把技能当成项目依赖来管：版本化、可审计、可复现，换机器换人也能装出同一套技能。
@@ -302,6 +310,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/BarakChamo/latch
+- 调用: 未安装，收藏备查
+
+### [BaratiLab/mechanical-engineering-skills（机械工程 32 技能）](cards/external-collection/baratilab-mechanical-engineering-skills.md)
+
+- 一句话: 机械工程设计、分析与制造的 agent 技能集：CAD、仿真、3D 打印、公差、热流体、材料筛选等，树内 34 个 SKILL.md（含 1 个模板，可交付 33 个）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/BaratiLab/mechanical-engineering-skills
 - 调用: 未安装，收藏备查
 
 ### [Berger2012/claude-game-skills-roblox-gta6（GTA6 与 Roblox 游戏创作技能）](cards/external-collection/berger2012-claude-game-skills-roblox-gta6.md)
@@ -336,6 +352,14 @@
 - 位置: https://github.com/BofAI/skills（x402-payment 本地安装：~/workspace/custom-skills/local-x402-payment/）
 - 调用: 未启用付款通道，收藏备查
 
+### [Butter-Creatives/wrap-anything（任意数据转 Wrapped 式年终回顾视频）](cards/external-collection/butter-creatives-wrap-anything.md)
+
+- 一句话: 把任意数据做成 Wrapped 风格的年终回顾视频的 agent 技能，适配 Claude Code、Codex、Cursor，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Butter-Creatives/wrap-anything
+- 调用: 未安装，收藏备查
+
 ### [BwL1289/ai-vc-skills（VC 融资准备技能集）](cards/external-collection/bwl1289-ai-vc-skills.md)
 
 - 一句话: 帮创业者准备 VC 融资的技能集：股权数学、融资额校验、对 pitch 与 deck 论断的对抗评审。
@@ -366,6 +390,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/CedarLoom/cedarloom
+- 调用: 未安装，收藏备查
+
+### [ChanMeng666/archlang（平面图即代码）](cards/external-collection/chanmeng666-archlang.md)
+
+- 一句话: 平面图即代码：AI 写 ArchLang，编译器画出精确带尺寸的平面图（SVG、DXF、PDF）并指出问题，5 个技能分置 3 处共 15 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ChanMeng666/archlang
 - 调用: 未安装，收藏备查
 
 ### [ChaseSunstrom/sampo（通用 agent 插件技能集）](cards/external-collection/chasesunstrom-sampo.md)
@@ -632,6 +664,14 @@
 - 位置: https://github.com/GoogleChrome/modern-web-guidance
 - 调用: 未安装，收藏备查
 
+### [GoogleCloudPlatform/knowledge-compiler（跨会话本地记忆编译器）](cards/external-collection/googlecloudplatform-knowledge-compiler.md)
+
+- 一句话: 给 AI 编码 agent 的持久本地记忆：把会议、PDF、文档与聊天编译成 OKF v0.3 Markdown wiki 与 3D WebGL 知识图谱，共 10 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/GoogleCloudPlatform/knowledge-compiler
+- 调用: 未安装，收藏备查
+
 ### [HelloYeew/dotnet-skill（个人 C#/.NET 偏好技能）](cards/external-collection/helloyeew-dotnet-skill.md)
 
 - 一句话: 作者个人的 C# 代码风格与 .NET 偏好技能：常用库与 Sakura Framework 用法指南，单技能。
@@ -646,6 +686,14 @@
 - 来源: 外部（本地已安装同源技能）
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/HeyChengC/vibe-knowledge-film（本地安装：~/workspace/custom-skills/local-vibe-knowledge/）
+- 调用: 未安装，收藏备查
+
+### [Horace-Maxwell/factpack（个人每日新闻简报助手）](cards/external-collection/horace-maxwell-factpack.md)
+
+- 一句话: 个人每日新闻简报助手：通宵读 400+ 来源，早上发一条带链接、经过核查的短简报，自托管，1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/Horace-Maxwell/factpack
 - 调用: 未安装，收藏备查
 
 ### [HsuanYuLee/polaris（Claude Code 工作区模板技能）](cards/external-collection/hsuanyulee-polaris.md)
@@ -790,14 +838,6 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/JimLiu/baoyu-skills
-- 调用: 未安装，收藏备查
-
-### [JimLiu/open-artifact（本地纯文件 artifacts 技能）](cards/external-collection/jimliu-open-artifact.md)
-
-- 一句话: 与 agent、模型无关的开放 artifacts：幻灯片、UI 设计、设计系统、白板、表格等全部存为本地纯文件，可编辑、可评论、可导出。
-- 来源: 外部
-- 许可: Apache-2.0
-- 位置: https://github.com/JimLiu/open-artifact
 - 调用: 未安装，收藏备查
 
 ### [JuliusBrussee/caveman（洞穴人省 token 技能）](cards/external-collection/juliusbrussee-caveman.md)
@@ -1120,6 +1160,14 @@
 - 位置: https://github.com/OyadotAI/oya-browser
 - 调用: 未安装，收藏备查
 
+### [Panniantong/Agent-Reach（全网检索 agent 技能）](cards/external-collection/panniantong-agent-reach.md)
+
+- 一句话: 给 AI agent 一双看遍全网的眼睛：一个 CLI 读 X、Reddit、YouTube、GitHub、Bilibili、小红书等平台，零 API 费用，附 1 个 agent-reach 技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Panniantong/Agent-Reach
+- 调用: 未安装，收藏备查
+
 ### [PaodingAI/skills（文档解析技能）](cards/external-collection/paodingai-skills.md)
 
 - 一句话: 把 PDF、DOCX、PPT 等文档解析成 Markdown 的可复用技能，另含招股书审计、对话文档等文档工作流技能。
@@ -1142,6 +1190,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/QingYunA/answer-me-with-html
+- 调用: 未安装，收藏备查
+
+### [Richard5087/taste-atlas（审美图谱技能）](cards/external-collection/richard5087-taste-atlas.md)
+
+- 一句话: 人类美、工艺与永恒观念的图谱：7 大支柱、21 个领域、81 个母题，以有据的跨领域桥接相连，附 4 个 taste-atlas 技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Richard5087/taste-atlas
 - 调用: 未安装，收藏备查
 
 ### [RinDig/icm-architect（ICM 工作区架构师单技能）](cards/external-collection/rindig-icm-architect.md)
@@ -1512,6 +1568,14 @@
 - 位置: https://github.com/ahmedmostafa147/whiteboard-lesson
 - 调用: 未安装，收藏备查
 
+### [aicodedecode/awesome-muse-skills（Muse 技能聚合目录）](cards/external-collection/aicodedecode-awesome-muse-skills.md)
+
+- 一句话: 面向 Meta Muse 个人助手的社区技能目录：自称收录 2,384 个 agent 技能、经安全审查、免费可用，树内 3,494 个 SKILL.md 均为导入的第三方技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/aicodedecode/awesome-muse-skills
+- 调用: 未安装，收藏备查
+
 ### [aigorahub/elves（自主多批次开发技能）](cards/external-collection/aigorahub-elves.md)
 
 - 一句话: 让 Claude Code 与 Codex 自主多批次开发的技能：主技能 elves 加 council、cobbler 等别名形态，共 14 个 SKILL.md。
@@ -1648,6 +1712,14 @@
 - 位置: https://github.com/anbeime/skill
 - 调用: 未安装，收藏备查
 
+### [andrew-babo/muse4ai（Muse 账号常驻 AI 员工桌面应用）](cards/external-collection/andrew-babo-muse4ai.md)
+
+- 一句话: 给 Muse 账号配常驻 AI 员工的开源桌面应用：身份、记忆、技能长期在线，Claude、ChatGPT、Cursor 等 agent 可经 MCP、REST 或 CLI 向它下brief，附 1 个 muse4ai 技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/andrew-babo/muse4ai
+- 调用: 未安装，收藏备查
+
 ### [anjotadena/asterweave（理解仓库、协调专家的 agent 技能集）](cards/external-collection/anjotadena-asterweave.md)
 
 - 一句话: 理解你的仓库、协调多个专家 agent 的技能集：规划、分析、实现、评审、提交 PR、复盘等，共 26 个 SKILL.md。
@@ -1686,6 +1758,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/appariciojunior/video-editor-skills
+- 调用: 未安装，收藏备查
+
+### [artemnovitckii/claude-animation-skills（Reels 动画 11 技能）](cards/external-collection/artemnovitckii-claude-animation-skills.md)
+
+- 一句话: 给 Reels 做动画的 11 个 Claude Code 技能，无需实拍素材：低多边形、Minecraft 体素、3D 卡通讲解、Kurzgesagt 式太空、Dan Koe 线条、火柴人、极简图形等，共 11 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/artemnovitckii/claude-animation-skills
 - 调用: 未安装，收藏备查
 
 ### [assb-lab/github-issue-flow（Issue 优先的 AI 编码技能）](cards/external-collection/assb-lab-github-issue-flow.md)
@@ -1992,6 +2072,14 @@
 - 位置: https://github.com/coreyhaines31/marketingskills
 - 调用: 未安装，收藏备查
 
+### [criptogus/juridico-open（巴西法律技能）](cards/external-collection/criptogus-juridico-open.md)
+
+- 一句话: 巴西法律的版本化立法与开放技能：给法律 agent 与机器人用的可核查来源技能，共 9 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/criptogus/juridico-open
+- 调用: 未安装，收藏备查
+
 ### [crt106/c3rb3r-btrfs-recovery（群晖勒索无密钥恢复）](cards/external-collection/crt106-c3rb3r-btrfs-recovery.md)
 
 - 一句话: 从残存的 Btrfs 写时复制区段里无密钥恢复被 C3RB3R 勒索加密的群晖文件，1 个 SKILL.md。
@@ -2206,6 +2294,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/dogum/procedural-art
+- 调用: 未安装，收藏备查
+
+### [dream-num/univer-sdk-skills（Univer 集成开发技能）](cards/external-collection/dream-num-univer-sdk-skills.md)
+
+- 一句话: 面向 AI agent 的 Univer 开发者技能：集成、扩展与开发的准确指引，共 4 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/dream-num/univer-sdk-skills
 - 调用: 未安装，收藏备查
 
 ### [dreammis/social-auto-upload（社媒自动上传技能）](cards/external-collection/dreammis-social-auto-upload.md)
@@ -2976,6 +3072,14 @@
 - 位置: https://github.com/jezweb/claude-skills
 - 调用: 未安装，收藏备查
 
+### [jinchenma94/jinchenma-ai-video-editing（金尘马 AI 视频剪辑）](cards/external-collection/jinchenma94-jinchenma-ai-video-editing.md)
+
+- 一句话: 金尘马 AI 视频剪辑：从中文口播原片到纯字幕或暗黑科技风成片的一条龙 Agent Skill，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/jinchenma94/jinchenma-ai-video-editing
+- 调用: 未安装，收藏备查
+
 ### [jnMetaCode/superpowers-zh（superpowers 中文增强版）](cards/external-collection/jnmetacode-superpowers-zh.md)
 
 - 一句话: obra/superpowers 的完整汉化 + 4 个中国原创技能：中文代码评审、中文提交规范、中文文档、中文 Git 工作流，共 21 个 SKILL.md。
@@ -3134,6 +3238,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/knowledgeislands/ki-agentic-harness
+- 调用: 未安装，收藏备查
+
+### [komako-workshop/stringers（独立移动应用全栈技能）](cards/external-collection/komako-workshop-stringers.md)
+
+- 一句话: 面向独立移动应用的开源 agent 技能栈：300+ iOS 界面样式、100 个 60fps SwiftUI/Expo 动效、166 种付费墙、1,000 个 ASO 店面、814 条视频广告，附预检 CLI 与 52 万应用 MCP，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/komako-workshop/stringers
 - 调用: 未安装，收藏备查
 
 ### [konlu/story-studio（中文历史人物配音视频技能）](cards/external-collection/konlu-story-studio.md)
@@ -3382,6 +3494,22 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/michael-denyer/pstack-claude
+- 调用: 未安装，收藏备查
+
+### [michaelheina/threejs-cinematic-skill-for-agents（图片转实时电影感 three.js 场景）](cards/external-collection/michaelheina-threejs-cinematic-skill-for-agents.md)
+
+- 一句话: 给 AI agent 一张图，还回一个实时电影感 three.js 场景的开放技能，附一段 64 秒预告片示例，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/michaelheina/threejs-cinematic-skill-for-agents
+- 调用: 未安装，收藏备查
+
+### [michaelrubloff/splat-walkthrough（高斯泼溅转手机实拍感视频）](cards/external-collection/michaelrubloff-splat-walkthrough.md)
+
+- 一句话: 把高斯泼溅（Gaussian splat）转成看起来像手机实拍的视频的免费技能，用 Remotion、HyperFrames 或 PlayCanvas 渲染，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/michaelrubloff/splat-walkthrough
 - 调用: 未安装，收藏备查
 
 ### [microsoft/SkillOpt（文本空间技能优化器）](cards/external-collection/microsoft-skillopt.md)
@@ -3678,6 +3806,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/openai/skills
+- 调用: 未安装，收藏备查
+
+### [openartifactsai/open-artifacts（本地纯文件 artifacts 技能）](cards/external-collection/openartifactsai-open-artifacts.md)
+
+- 一句话: 与 agent、模型无关的开放 artifacts：幻灯片、UI 设计、设计系统、白板、表格等全部存为本地纯文件，可编辑、可评论、可导出。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/openartifactsai/open-artifacts
 - 调用: 未安装，收藏备查
 
 ### [openfilm/openfilm（AI 视频 Agent 技能）](cards/external-collection/openfilm-openfilm.md)
@@ -4040,6 +4176,14 @@
 - 位置: https://github.com/sageadvicellc/bowerloom
 - 调用: 未安装，收藏备查
 
+### [sahenjp/mekiki（开源发现与反抢注核查技能）](cards/external-collection/sahenjp-mekiki.md)
+
+- 一句话: 只读的开源发现、比对、检查与反抢注（anti-slopsquatting）核查 MCP 服务器、CLI 与 Agent 技能，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/sahenjp/mekiki
+- 调用: 未安装，收藏备查
+
 ### [saki-orbit/link-to-content（社媒链接转内容技能）](cards/external-collection/saki-orbit-link-to-content.md)
 
 - 一句话: 把小红书、抖音、快手、B站、微博链接转成内容：跨平台媒体转写、播客转飞书、X/B站转写与创作者归档，共 4 个 SKILL.md。
@@ -4070,6 +4214,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/scavio-ai/skills
+- 调用: 未安装，收藏备查
+
+### [scrolltide/ai-studio-skill（滚动驱动网站技能）](cards/external-collection/scrolltide-ai-studio-skill.md)
+
+- 一句话: 让网站随滚动动起来的免费 Claude 技能：滚动影片、分层视差、自绘路径，取材自 Scrolltide 真实作品源码，1 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/scrolltide/ai-studio-skill
 - 调用: 未安装，收藏备查
 
 ### [shadcn/improve（最强模型审计代码库、给便宜模型写计划）](cards/external-collection/shadcn-improve.md)
@@ -4376,6 +4528,14 @@
 - 位置: https://github.com/vadiole/skills
 - 调用: 未安装，收藏备查
 
+### [valeman/pyconformal（共形预测技能）](cards/external-collection/valeman-pyconformal.md)
+
+- 一句话: 让 AI 编码 agent 直接用 pyconformal：100+ 共形预测与预测方法（表格回归、时间序列、风险控制、LLM 事实性过滤等），1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/valeman/pyconformal
+- 调用: 未安装，收藏备查
+
 ### [vargHQ/skills（73 个 AI 视频技能）](cards/external-collection/varghq-skills.md)
 
 - 一句话: 73 个 AI 视频技能：视频脚本、预演、分镜、配音、音效、评审等，覆盖 Claude Code、Codex、Grok、Cursor 等多个 agent。
@@ -4606,6 +4766,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/zanwei/design-dna
+- 调用: 未安装，收藏备查
+
+### [zemul/wifi-optimizer（Wi-Fi 深度排查与优化技能）](cards/external-collection/zemul-wifi-optimizer.md)
+
+- 一句话: macOS/Windows 的 Wi-Fi 深度排查技能：只读诊断，定位信道、带宽、AWDL、VPN 等根因，给最小修复方案并前后复测，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/zemul/wifi-optimizer
 - 调用: 未安装，收藏备查
 
 ### [zenstory-ai/drama-skills（AI 短剧/漫剧创作技能合集）](cards/external-collection/zenstory-ai-drama-skills.md)
