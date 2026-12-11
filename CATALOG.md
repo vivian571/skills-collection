@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 601 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 616 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -176,6 +176,14 @@
 - 位置: https://github.com/ADRenaline-Suite/plugin-ux-writing
 - 调用: 未安装，收藏备查
 
+### [AGIHunt/blurt（agent 时代键盘技能）](cards/external-collection/agihunt-blurt.md)
+
+- 一句话: 给 agent 用的键盘：听写、屏幕取字、翻译、截图与录屏，服务 Claude Code、Codex 等。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/AGIHunt/blurt
+- 调用: 未安装，收藏备查
+
 ### [AIPMAndy/ClearSkill（磁盘清理决策技能）](cards/external-collection/aipmandy-clearskill.md)
 
 - 一句话: 帮 Claude Code 做安全的磁盘清理决策——先判断能不能删、再决定怎么删的单技能。
@@ -270,6 +278,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/AspireSpartan/spirit-of-fire-sdd
+- 调用: 未安装，收藏备查
+
+### [AtlasCloudAI/atlas-cloud-skills（Atlas Cloud 模型调用技能）](cards/external-collection/atlascloudai-atlas-cloud-skills.md)
+
+- 一句话: 在 coding agent 里生成图片/视频并调用 300+ AI 模型的 Atlas Cloud 技能。
+- 来源: 外部
+- 许可: 未标注
+- 位置: https://github.com/AtlasCloudAI/atlas-cloud-skills
 - 调用: 未安装，收藏备查
 
 ### [AustinZ21/cinematic-skills（导演式电影技能）](cards/external-collection/austinz21-cinematic-skills.md)
@@ -1032,6 +1048,14 @@
 - 位置: https://github.com/Motionsites-AI/claude-skill
 - 调用: 未安装，收藏备查
 
+### [MozartofCode/backtest-the-paper（交易论文回测技能）](cards/external-collection/mozartofcode-backtest-the-paper.md)
+
+- 一句话: 检验交易策略论文：抽取规则并标注页码引用、回测、压力测试，输出通俗易懂的成绩单。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/MozartofCode/backtest-the-paper
+- 调用: 未安装，收藏备查
+
 ### [NAJEMWEHBE/studio-skills（从纠错里攒经验的自我改进技能）](cards/external-collection/najemwehbe-studio-skills.md)
 
 - 一句话: 给 Claude 的经验教训日志：从纠错里起草教训、经你批准、反复出现的就沉淀成规则，附直播示例，共 2 个 SKILL.md。
@@ -1110,6 +1134,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/Ohmframe/abaqus-ai-skills
+- 调用: 未安装，收藏备查
+
+### [Oldcircle/geo-sleuth（照片定位侦探单技能）](cards/external-collection/oldcircle-geo-sleuth.md)
+
+- 一句话: 用 OpenStreetMap 几何、高程天际线、卫星影像与街景，算出一张照片是在哪拍的，并展示推导过程。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Oldcircle/geo-sleuth
 - 调用: 未安装，收藏备查
 
 ### [OneWave-AI/claude-skills（200+ 生产级技能合集）](cards/external-collection/onewave-ai-claude-skills.md)
@@ -1816,6 +1848,14 @@
 - 位置: https://github.com/backnotprop/Plannotator
 - 调用: 未安装，收藏备查
 
+### [baidu-maps/jsapi-skills（百度地图 JSAPI 技能集）](cards/external-collection/baidu-maps-jsapi-skills.md)
+
+- 一句话: 百度地图 JSAPI 技能集：GL、Three、v4 与 UI Kit 四个技能。
+- 来源: 外部
+- 许可: 未标注
+- 位置: https://github.com/baidu-maps/jsapi-skills
+- 调用: 未安装，收藏备查
+
 ### [baodhg/FLOW（FLOW Harness 工作流技能包）](cards/external-collection/baodhg-flow.md)
 
 - 一句话: FLOW Harness：带编码 agent 从探索、规划、执行到复盘走完一整套工作流的技能包与 CLI，各仓库上下文留在本地，共 14 个 SKILL.md。
@@ -2014,6 +2054,14 @@
 - 来源: 外部
 - 许可: AGPL-3.0
 - 位置: https://github.com/chu0119/pojun-skill
+- 调用: 未安装，收藏备查
+
+### [chy3xyz/haix-skills（保险经纪技能集）](cards/external-collection/chy3xyz-haix-skills.md)
+
+- 一句话: 从 Heysen AIX 提炼泛化的保险经纪 agent 技能集（SKILL.md 格式）。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/chy3xyz/haix-skills
 - 调用: 未安装，收藏备查
 
 ### [citrolabs/ego-lite（Agent 浏览器与 ego-browser 技能）](cards/external-collection/citrolabs-ego-lite.md)
@@ -2286,6 +2334,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/dmoreq/agent-grimoire
+- 调用: 未安装，收藏备查
+
+### [dofy/awesome-fun-skills（好玩技能清单）](cards/external-collection/dofy-awesome-fun-skills.md)
+
+- 一句话: 一份精选的好玩、有态度、带玩心的 Agent Skills 清单。
+- 来源: 外部
+- 许可: CC0-1.0
+- 位置: https://github.com/dofy/awesome-fun-skills
 - 调用: 未安装，收藏备查
 
 ### [dogum/procedural-art（代码程序化艺术技能）](cards/external-collection/dogum-procedural-art.md)
@@ -2968,6 +3024,14 @@
 - 位置: https://github.com/hugohe3/ppt-master
 - 调用: 未安装，收藏备查
 
+### [huzlex/readthisplz（全文阅读单技能）](cards/external-collection/huzlex-readthisplz.md)
+
+- 一句话: 治 LLM 不肯读完文档的毛病：强制把论文或文档全文读完。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/huzlex/readthisplz
+- 调用: 未安装，收藏备查
+
 ### [iflytek/iFly-Skills（科大讯飞官方多模态技能集）](cards/external-collection/iflytek-ifly-skills.md)
 
 - 一句话: 科大讯飞官方技能集：语音转写、OCR、翻译、校对、语音克隆 TTS 与视频翻译等多模态能力，共 11 个技能。
@@ -3344,6 +3408,14 @@
 - 位置: https://github.com/linxie654-netizen/Robot-Skills
 - 调用: 未安装，收藏备查
 
+### [liyupi/vibefather（Vibe coding 网站模板技能）](cards/external-collection/liyupi-vibefather.md)
+
+- 一句话: 给 AI coding agent 的网站模板：Agent Skill、远程 MCP 服务器与 CLI，670+ 原创模板带在线演示。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/liyupi/vibefather
+- 调用: 未安装，收藏备查
+
 ### [llodev/skills（Agent 技能合集）](cards/external-collection/llodev-skills.md)
 
 - 一句话: Agent 技能合集 21 个：TS 的 DDD（DTO、实体、用例、查询）、项目管理任务（Jira、Asana、Linear、Notion）与学习摘要等。
@@ -3406,6 +3478,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/magnus919/agent-skills
+- 调用: 未安装，收藏备查
+
+### [manalens/game-marketing-skills（独立游戏营销技能集）](cards/external-collection/manalens-game-marketing-skills.md)
+
+- 一句话: 独立游戏营销技能：Steam 页面评审、Shorts/TikTok 脚本、Reddit 帖、开发日志、媒体包、发售时间线与愿望单归因。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/manalens/game-marketing-skills
 - 调用: 未安装，收藏备查
 
 ### [mankidev/antialgorithm（去平均化创意单技能）](cards/external-collection/mankidev-antialgorithm.md)
@@ -3558,6 +3638,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/modelplan/modelplan
+- 调用: 未安装，收藏备查
+
+### [morganlinton/BeautifulRust（地道 Rust 技能）](cards/external-collection/morganlinton-beautifulrust.md)
+
+- 一句话: 教 coding agent 写、评审、移植地道的 Rust，附经测试的 clippy 配置。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/morganlinton/BeautifulRust
 - 调用: 未安装，收藏备查
 
 ### [morluto/rea（用 agent 逆向任何东西）](cards/external-collection/morluto-rea.md)
@@ -3920,6 +4008,14 @@
 - 位置: https://github.com/peryixing-lab/Immersive-Light-Effect-Development-Skill
 - 调用: 未安装，收藏备查
 
+### [petekp/coordinator（多 agent 会话协调技能）](cards/external-collection/petekp-coordinator.md)
+
+- 一句话: 把一个 Claude Code 会话变成协调者，在 Herdr 里运行、监看、清理一队 agent 会话。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/petekp/coordinator
+- 调用: 未安装，收藏备查
+
 ### [pfangueiro/claude-code-agents（SDLC 专家 Agent 与工作流技能集）](cards/external-collection/pfangueiro-claude-code-agents.md)
 
 - 一句话: Claude Code 与 Codex 共用的 SDLC 框架：用户级专家 agent 与工作流技能，共 30 个 SKILL.md。
@@ -4272,6 +4368,14 @@
 - 位置: https://github.com/shifulegend/claude-ready
 - 调用: 未安装，收藏备查
 
+### [shihaanhussain/odysseus（动画与图像风格库技能）](cards/external-collection/shihaanhussain-odysseus.md)
+
+- 一句话: 5,001 种动画、动态与图像风格，附 AI 提示词、负面提示词与视频方案，免费图库加 Claude 技能。
+- 来源: 外部
+- 许可: NOASSERTION
+- 位置: https://github.com/shihaanhussain/odysseus
+- 调用: 未安装，收藏备查
+
 ### [shimo4228/llm-as-judge（LLM 裁判评估器设计单技能）](cards/external-collection/shimo4228-llm-as-judge.md)
 
 - 一句话: 设计 LLM-as-judge 评估器的单技能：二元 Yes/No 证据核查，给出唯一具名裁决并映射到下一步动作，答案不加总成分数，1 个 SKILL.md。
@@ -4310,6 +4414,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/sidharthrajaram/walle
+- 调用: 未安装，收藏备查
+
+### [silverstein/minutes（本地优先会议记录技能）](cards/external-collection/silverstein-minutes.md)
+
+- 一句话: Granola/Otter 的本地优先替代：会议、通话、语音备忘在设备端转写成自有 Markdown，可被 agent 与 MCP 客户端查询。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/silverstein/minutes
 - 调用: 未安装，收藏备查
 
 ### [skeptrunedev/call4me（编码 agent 打电话）](cards/external-collection/skeptrunedev-call4me.md)
@@ -4734,6 +4846,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/yikart/AiToEarn
+- 调用: 未安装，收藏备查
+
+### [yoorrard/hangeul-gosu（韩文 HWPX 文档技能）](cards/external-collection/yoorrard-hangeul-gosu.md)
+
+- 一句话: 用 AI 制作并检查韩文（HWPX）文档：报告、计划书、提案的表与图按韩文排版，并核查文句、数值与个人信息。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/yoorrard/hangeul-gosu
 - 调用: 未安装，收藏备查
 
 ### [yusufkaraaslan/Skill_Seekers（文档转技能技能）](cards/external-collection/yusufkaraaslan-skill-seekers.md)
