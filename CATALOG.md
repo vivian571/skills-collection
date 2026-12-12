@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 616 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 628 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -656,6 +656,14 @@
 - 位置: https://github.com/GauravAlbal/agent-skills
 - 调用: 未安装，收藏备查
 
+### [Gentleman-Programming/gentle-ai（编码 agent 配置与技能集）](cards/external-collection/gentleman-programming-gentle-ai.md)
+
+- 一句话: 配置你已在用的编码 agent（Claude Code、Cursor、OpenCode、Codex、Pi 等）：持久记忆、精选技能、MCP 服务器与人设，附技能集。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Gentleman-Programming/gentle-ai
+- 调用: 未安装，收藏备查
+
 ### [Gentleman-Programming/gentle-shell（Pi 原生并行开发工作台技能）](cards/external-collection/gentleman-programming-gentle-shell.md)
 
 - 一句话: Pi 原生的 AI 辅助开发工作台技能：并行编码 agent、实时任务、Git diff 回顾，15 个技能覆盖分支、PR、评审与文档。
@@ -1014,6 +1022,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/MSKazemi/reachweaver
+- 调用: 未安装，收藏备查
+
+### [MetcalfSolutions/Satori（AI 智慧单技能）](cards/external-collection/metcalfsolutions-satori.md)
+
+- 一句话: 给 Claude Code、Cursor、Gemini CLI、Codex 与网页聊天的智慧技能：18 种传统、本地 SQLite 记忆，同一技能多 harness 复本。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/MetcalfSolutions/Satori
 - 调用: 未安装，收藏备查
 
 ### [Microck/ordinary-claude-skills（聚合型技能大合集）](cards/external-collection/microck-ordinary-claude-skills.md)
@@ -1414,6 +1430,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills
+- 调用: 未安装，收藏备查
+
+### [UnderleveledBuilder/awesome-short-drama-skills（AI 短剧技能精选清单）](cards/external-collection/underleveledbuilder-awesome-short-drama-skills.md)
+
+- 一句话: 清单型合集：AI 短剧、漫剧技能包精选，覆盖剧本、改编、分镜与 Seedance / 可灵 / MiniMax 视频提示词，仓内附 1 个找技能的技能。
+- 来源: 外部
+- 许可: CC0-1.0
+- 位置: https://github.com/UnderleveledBuilder/awesome-short-drama-skills
 - 调用: 未安装，收藏备查
 
 ### [Victris-AI/victris-arena-sdk（Victris Arena 竞技场 SDK 技能）](cards/external-collection/victris-ai-victris-arena-sdk.md)
@@ -2168,6 +2192,14 @@
 - 位置: https://github.com/danielwh2/sprite-stacking
 - 调用: 未安装，收藏备查
 
+### [danjdewhurst/story-skills（长篇故事写作技能集）](cards/external-collection/danjdewhurst-story-skills.md)
+
+- 一句话: 在 Markdown 里端到端写故事的技能集：前提、情节结构、章节写作、人物与世界观管理、编辑评审与投稿，共 25 个技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/danjdewhurst/story-skills
+- 调用: 未安装，收藏备查
+
 ### [data-x-api/skills（DataX API 数据技能集）](cards/external-collection/data-x-api-skills.md)
 
 - 一句话: DataX API 数据技能集 50 个：覆盖抖音、B站、小红书、微信、微博、X、YouTube 等平台的数据检索与分析。
@@ -2456,6 +2488,14 @@
 - 位置: https://github.com/eprouveze/claude-skills
 - 调用: 未安装，收藏备查
 
+### [ergrelet/windiff（Windows 二进制版本差异分析技能）](cards/external-collection/ergrelet-windiff.md)
+
+- 一句话: 比较不同版本 Windows 二进制的符号、类型与系统调用信息，附 1 个版本差异分析技能。
+- 来源: 外部
+- 许可: GPL-3.0
+- 位置: https://github.com/ergrelet/windiff
+- 调用: 未安装，收藏备查
+
 ### [ericosiu/ai-marketing-skills（AI 营销技能集）](cards/external-collection/ericosiu-ai-marketing-skills.md)
 
 - 一句话: 开源 AI 营销技能 47 个：增长实验、销售管道、内容运营、出海、SEO 与财务自动化。
@@ -2694,6 +2734,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/gengwg/skills
+- 调用: 未安装，收藏备查
+
+### [getaero-io/gtm-eng-skills（GTM 工程技能集）](cards/external-collection/getaero-io-gtm-eng-skills.md)
+
+- 一句话: 10 个 GTM agent 技能：瀑布式邮箱补全、TAM 构建、信号发现、换岗检测与出站自动化，走 Deepline CLI。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/getaero-io/gtm-eng-skills
 - 调用: 未安装，收藏备查
 
 ### [getcargohq/cargo-skills（GTM 工程技能集）](cards/external-collection/getcargohq-cargo-skills.md)
@@ -3688,6 +3736,14 @@
 - 位置: https://github.com/mvanhorn/last30days-skill
 - 调用: 未安装，收藏备查
 
+### [mvschwarz/openrig（多 agent 团队网络技能集）](cards/external-collection/mvschwarz-openrig.md)
+
+- 一句话: 用 Claude Code、Codex 与 Pi 组建自己的 agent 网络：持久团队、角色分工、共享上下文与有主的工作，树内 100 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/mvschwarz/openrig
+- 调用: 未安装，收藏备查
+
 ### [nainishshafi/developer-productivity-skills（开发者生产力技能）](cards/external-collection/nainishshafi-developer-productivity-skills.md)
 
 - 一句话: 可复用的开发者生产力技能：读 README、同步 fork、写技能、Python lint、安全扫描等，共 12 个 SKILL.md。
@@ -3824,6 +3880,14 @@
 - 位置: https://github.com/nk-mjk/design-sense
 - 调用: 未安装，收藏备查
 
+### [notque/vexjoy-agent（Jev 路由的专家 agent 技能集）](cards/external-collection/notque-vexjoy-agent.md)
+
+- 一句话: VexJoy AI Agent：/do 把白话请求路由到对口的专家 agent，并以评审、测试与学习循环把关，共 42 个技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/notque/vexjoy-agent
+- 调用: 未安装，收藏备查
+
 ### [novincode/creator-skills（人味内容创作技能集）](cards/external-collection/novincode-creator-skills.md)
 
 - 一句话: 让内容听起来像人写的 agent 技能集：故事、钩子、剧本、人味改写、配音、配乐等，共 24 个 SKILL.md。
@@ -3854,6 +3918,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/obsidianmd/obsidian-skills
+- 调用: 未安装，收藏备查
+
+### [obywans/human-touch（HumanTouch 写作质量单技能）](cards/external-collection/obywans-human-touch.md)
+
+- 一句话: 写作质量单技能 /human：自然改写、代码安全编辑、纯文本模式、来源评审、Unicode 清理与水印审计。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/obywans/human-touch
 - 调用: 未安装，收藏备查
 
 ### [oliver-kriska/claude-elixir-phoenix（Elixir/Phoenix 开发插件技能集）](cards/external-collection/oliver-kriska-claude-elixir-phoenix.md)
@@ -4030,6 +4102,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/phuryn/pm-skills
+- 调用: 未安装，收藏备查
+
+### [phuryn/product-engineering（产品工程 38 技能）](cards/external-collection/phuryn-product-engineering.md)
+
+- 一句话: 从四个上线产品里提炼的 38 个 agent 技能：决定做什么、用 Claude Code 或 Codex 构建、第二模型评审、发布上线。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/phuryn/product-engineering
 - 调用: 未安装，收藏备查
 
 ### [pierpont-morgan/gcp-free-vps-skill（GCP 永久免费 VPS 部署）](cards/external-collection/pierpont-morgan-gcp-free-vps-skill.md)
@@ -4248,6 +4328,14 @@
 - 位置: https://github.com/rollingedition/agent-skills
 - 调用: 未安装，收藏备查
 
+### [rosslevinsky/portable-agent-skills（可移植跨运行时技能集）](cards/external-collection/rosslevinsky-portable-agent-skills.md)
+
+- 一句话: 运行时无关的技能文件集，Claude Code 与 Codex CLI 双跑：规划、澄清、评审、TDD、交接等 18 个技能。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/rosslevinsky/portable-agent-skills
+- 调用: 未安装，收藏备查
+
 ### [runkids/skillshare（技能跨工具同步管理器）](cards/external-collection/runkids-skillshare.md)
 
 - 一句话: 给技能、agent、MCP、插件与 hook 一个统一的家：一处编辑，同步到 Claude Code、Codex、Pi、OpenCode 等多个 AI 工具，附技能安全审计与团队共享。
@@ -4310,6 +4398,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/scavio-ai/skills
+- 调用: 未安装，收藏备查
+
+### [scenario-labs/skills（Scenario 生成媒体与 DCC 专家技能）](cards/external-collection/scenario-labs-skills.md)
+
+- 一句话: 让 agent 经 Scenario MCP 生成可交付的图片、视频、音频与 3D：先选模型、先报价再花钱，并保持角色与品牌一致。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/scenario-labs/skills
 - 调用: 未安装，收藏备查
 
 ### [scrolltide/ai-studio-skill（滚动驱动网站技能）](cards/external-collection/scrolltide-ai-studio-skill.md)
