@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 628 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 644 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -206,6 +206,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/Acurast/acurast-cli
+- 调用: 未安装，收藏备查
+
+### [Agent-Engineer-Master/skill-engineer（Skill Engineer 公开技能库）](cards/external-collection/agent-engineer-master-skill-engineer.md)
+
+- 一句话: 公开技能库：设计、工程、法务合规、营销、运营、产品与行业分析等域的可执行工作流技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Agent-Engineer-Master/skill-engineer
 - 调用: 未安装，收藏备查
 
 ### [Agents365-ai/drawio-skill（自然语言转 Draw.io 图技能）](cards/external-collection/agents365-ai-drawio-skill.md)
@@ -456,6 +464,14 @@
 - 位置: https://github.com/Cotal-AI/Cotal
 - 调用: 未安装，收藏备查
 
+### [CraftOS-dev/Agent-App（人机共建 Agent App 技能集）](cards/external-collection/craftos-dev-agent-app.md)
+
+- 一句话: 人和 agent 一起建造、演进、运营 agent 应用的工作区产品，附 connect / creator / importer / modify / operator / walk-verify 六技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/CraftOS-dev/Agent-App
+- 调用: 未安装，收藏备查
+
 ### [Cratis/AI（Cratis 生态事件溯源与 CQRS 技能集）](cards/external-collection/cratis-ai.md)
 
 - 一句话: Cratis 生态的免费 AI 技能、规则与 agent 指引：用事件溯源与 CQRS 建应用，共 181 个 SKILL.md。
@@ -696,6 +712,14 @@
 - 位置: https://github.com/GoogleCloudPlatform/knowledge-compiler
 - 调用: 未安装，收藏备查
 
+### [Hasan-Laraib/Mirofy（带出处引用的仓库结构图）](cards/external-collection/hasan-laraib-mirofy.md)
+
+- 一句话: 仓库结构图每条边都标注来源文件、行号与提交，读不了的文件逐个点名；六语言、零依赖、单个自包含 HTML。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Hasan-Laraib/Mirofy
+- 调用: 未安装，收藏备查
+
 ### [HelloYeew/dotnet-skill（个人 C#/.NET 偏好技能）](cards/external-collection/helloyeew-dotnet-skill.md)
 
 - 一句话: 作者个人的 C# 代码风格与 .NET 偏好技能：常用库与 Sakura Framework 用法指南，单技能。
@@ -928,6 +952,14 @@
 - 位置: https://github.com/KKKKhazix/khazix-skills
 - 调用: 未安装，收藏备查
 
+### [KantoYamamoto/image-to-sf-symbol（图片转 SF Symbol 单技能）](cards/external-collection/kantoyamamoto-image-to-sf-symbol.md)
+
+- 一句话: 把图片转成 Xcode 自定义 SF Symbol：本地 Swift 工作流，带各字重渲染预览。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/KantoYamamoto/image-to-sf-symbol
+- 调用: 未安装，收藏备查
+
 ### [KehanLiu/anim-slides（幻灯片转动画 SVG 图解单技能）](cards/external-collection/kehanliu-anim-slides.md)
 
 - 一句话: 把枯燥的幻灯片与文档变成动画的自包含 SVG 图解的单技能，适配 Claude Code、Codex、Cursor、Copilot 等 10+ agent。
@@ -1040,6 +1072,22 @@
 - 位置: https://github.com/Microck/ordinary-claude-skills
 - 调用: 未安装，收藏备查
 
+### [Miluoso/ai-growth-coach-skill（一年长出一项可验证能力单技能）](cards/external-collection/miluoso-ai-growth-coach-skill.md)
+
+- 一句话: 用 AI 在一年内长出一项可验证能力：12 维度方法、6 模式、零依赖文献检索与 DOI 核验。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Miluoso/ai-growth-coach-skill
+- 调用: 未安装，收藏备查
+
+### [Miluoso/scene-speaking-coach（场景化英语口语陪练单技能）](cards/external-collection/miluoso-scene-speaking-coach.md)
+
+- 一句话: 场景化英语口语陪练：五场景开局、对话内纠错、表达升级、笔记固定表达主动激活（作者称 1220 张卡）、复习日志导出。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Miluoso/scene-speaking-coach
+- 调用: 未安装，收藏备查
+
 ### [Mingo07-dev/Clean_your_phone（手机清理技术员技能）](cards/external-collection/mingo07-dev-clean-your-phone.md)
 
 - 一句话: AI 手机技术员技能：安全精简安卓手机（无需 root、可逆），并审查 iPhone 隐私设置，共 1 个 SKILL.md。
@@ -1126,6 +1174,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/NineUPFLOW/skillmesh
+- 调用: 未安装，收藏备查
+
+### [Nisus74/humanise（保原意学声音的写作单技能）](cards/external-collection/nisus74-humanise.md)
+
+- 一句话: AI 写作技能：保留原意并学习你的声音，跨 Claude Code、Codex、Cursor、Gemini、Copilot 与 OpenCode。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Nisus74/humanise
 - 调用: 未安装，收藏备查
 
 ### [Nutlope/hallmark（反 AI 味设计技能）](cards/external-collection/nutlope-hallmark.md)
@@ -1816,12 +1872,28 @@
 - 位置: https://github.com/appariciojunior/video-editor-skills
 - 调用: 未安装，收藏备查
 
+### [arm-pz/harness-audit（Harness 审计修剪单技能）](cards/external-collection/arm-pz-harness-audit.md)
+
+- 一句话: 审计并修剪已有 coding-agent harness：臃肿的 CLAUDE.md/AGENTS.md、无证据无执行的规则、闲置 MCP 工具、过期文档与反复出现的纠正，diff 经批准才落。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/arm-pz/harness-audit
+- 调用: 未安装，收藏备查
+
 ### [artemnovitckii/claude-animation-skills（Reels 动画 11 技能）](cards/external-collection/artemnovitckii-claude-animation-skills.md)
 
 - 一句话: 给 Reels 做动画的 11 个 Claude Code 技能，无需实拍素材：低多边形、Minecraft 体素、3D 卡通讲解、Kurzgesagt 式太空、Dan Koe 线条、火柴人、极简图形等，共 11 个 SKILL.md。
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/artemnovitckii/claude-animation-skills
+- 调用: 未安装，收藏备查
+
+### [asodevapp/skills（ASO.dev 应用商店优化技能集）](cards/external-collection/asodevapp-skills.md)
+
+- 一句话: App Store 优化技能集：关键词研究、元数据、本地化、评论回复与 Apple Ads，兼容 Claude Code、Codex、Cursor。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/asodevapp/skills
 - 调用: 未安装，收藏备查
 
 ### [assb-lab/github-issue-flow（Issue 优先的 AI 编码技能）](cards/external-collection/assb-lab-github-issue-flow.md)
@@ -3520,6 +3592,14 @@
 - 位置: https://github.com/lzhs1995/multi-agent-collaboration
 - 调用: 未安装，收藏备查
 
+### [maddyzohadi/venturine（证据导向创业验证技能集）](cards/external-collection/maddyzohadi-venturine.md)
+
+- 一句话: 证据导向的创业验证技能与 agent：假设台账、客户发现、证据审计、单位经济、定价与上市策略等 12 技能。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/maddyzohadi/venturine
+- 调用: 未安装，收藏备查
+
 ### [magnus919/agent-skills（精选 Agent 技能合集）](cards/external-collection/magnus919-agent-skills.md)
 
 - 一句话: 面向 Hermes 等 agent 框架的精选技能合集：精算风险建模、ADR 写作、agent 评审与可观测性、API 设计演进等，共 191 个 SKILL.md。
@@ -3702,6 +3782,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/morluto/rea
+- 调用: 未安装，收藏备查
+
+### [mujakayadan/tickit（最小权限 Agent 运维工具包）](cards/external-collection/mujakayadan-tickit.md)
+
+- 一句话: 最小权限 agent 运维工具包：分层 MCP 服务器、护栏 hooks、技能与 evals，覆盖 AWS、GitHub、Bitwarden、Google 等运维面。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/mujakayadan/tickit
 - 调用: 未安装，收藏备查
 
 ### [mukul975/Anthropic-Cybersecurity-Skills（817 个网络安全技能）](cards/external-collection/mukul975-anthropic-cybersecurity-skills.md)
@@ -4208,6 +4296,14 @@
 - 位置: https://github.com/ramboz/jig
 - 调用: 未安装，收藏备查
 
+### [ranggaoscar/kanvas-studio（本地优先视觉设计引擎单技能）](cards/external-collection/ranggaoscar-kanvas-studio.md)
+
+- 一句话: 免费开源、本地优先的 agent 视觉设计引擎（经 MCP）：在活画布上做演示、商业报告、海报与可编辑 PDF/Excel。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ranggaoscar/kanvas-studio
+- 调用: 未安装，收藏备查
+
 ### [reactive-resume/reactive-resume（简历与求职技能插件集）](cards/external-collection/reactive-resume-reactive-resume.md)
 
 - 一句话: 开源简历生成器的 Claude 插件技能集：按职业写简历、改子弹句、量身定制、模拟面试与 offer 谈判，共 32 个可交付技能。
@@ -4456,6 +4552,14 @@
 - 位置: https://github.com/sherifabdlnaby/skills
 - 调用: 未安装，收藏备查
 
+### [shervinemp/Skillmake（Agent Skills 格式的确定性超集）](cards/external-collection/shervinemp-skillmake.md)
+
+- 一句话: Agent Skills 格式的确定性、可组合超集：Rust 参考编译器、lockfile、签名与 MCP 服务器。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/shervinemp/Skillmake
+- 调用: 未安装，收藏备查
+
 ### [shifulegend/claude-ready（仓库就绪审计单技能）](cards/external-collection/shifulegend-claude-ready.md)
 
 - 一句话: 一条命令让仓库就绪：审计仓库并搭出精简的 CLAUDE.md、作用域规则、权限与 hook，1 个 SKILL.md。
@@ -4528,6 +4632,14 @@
 - 位置: https://github.com/skeptrunedev/call4me
 - 调用: 未安装，收藏备查
 
+### [skill-smith/wordsmith（写作工匠单技能）](cards/external-collection/skill-smith-wordsmith.md)
+
+- 一句话: 起草、改写、收紧、校对文本：44 个命令分 build / evaluate / refine / adapt / prepare 五科，保留原意、事实与作者声音，站不住的说法标出待核。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/skill-smith/wordsmith
+- 调用: 未安装，收藏备查
+
 ### [skrodahl/delegate-to-local（本地模型写代码）](cards/external-collection/skrodahl-delegate-to-local.md)
 
 - 一句话: Claude 负责规划和评审，本地模型负责写代码的分工技能，1 个 SKILL.md。
@@ -4542,6 +4654,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/smixs/mentor
+- 调用: 未安装，收藏备查
+
+### [smixs/visual-story（视觉叙事单技能）](cards/external-collection/smixs-visual-story.md)
+
+- 一句话: 给 agent 的视觉叙事：带机位的场景短片、交互式系统图、带转场的路演稿与 PDF，逐帧检查后交付链接。
+- 来源: 外部
+- 许可: CC-BY-4.0
+- 位置: https://github.com/smixs/visual-story
 - 调用: 未安装，收藏备查
 
 ### [solanabr/ai-kit（Solana 专家构建者配置技能）](cards/external-collection/solanabr-ai-kit.md)
@@ -4654,6 +4774,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/teng-lin/notebooklm-py
+- 调用: 未安装，收藏备查
+
+### [thatmike1/claude-skills（多 Agent 会话管理技能集）](cards/external-collection/thatmike1-claude-skills.md)
+
+- 一句话: 同时跑多个 Claude Code / Codex agent 的技能与脚本：会话阅读、线程分诊、盲验委派、晨晚简报与思维结构化。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/thatmike1/claude-skills
 - 调用: 未安装，收藏备查
 
 ### [thedotmack/claude-mem（跨会话持久记忆）](cards/external-collection/thedotmack-claude-mem.md)
