@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 644 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 658 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -896,6 +896,14 @@
 - 位置: https://github.com/JuliusBrussee/caveman
 - 调用: 未安装，收藏备查
 
+### [JuneYaooo/awesome-ai-media-skills-cn（AI 视频与自媒体技能清单（中文版））](cards/external-collection/juneyaooo-awesome-ai-media-skills-cn.md)
+
+- 一句话: 清单型合集：AI 视频与自媒体领域的 Claude Code / OpenClaw skills、MCP 服务器与 agent 能力精选，仓内无 SKILL.md 本体。
+- 来源: 外部
+- 许可: 未标注
+- 位置: https://github.com/JuneYaooo/awesome-ai-media-skills-cn
+- 调用: 未安装，收藏备查
+
 ### [JuneYaooo/awesome-ai-media-skills（AI 媒体技能清单）](cards/external-collection/juneyaooo-awesome-ai-media-skills.md)
 
 - 一句话: 清单型合集：精选 AI 媒体方向的 Claude Code 技能、MCP 服务器与 AI agent 清单，仓内只有清单没有 SKILL.md 本体。
@@ -992,12 +1000,28 @@
 - 位置: https://github.com/Kulaxyz/self-learning-skills
 - 调用: 未安装，收藏备查
 
+### [KunanonJ/superstacks（24 个工程 Agent 技能）](cards/external-collection/kunanonj-superstacks.md)
+
+- 一句话: 24 个 AI agent 技能（Claude Code / Codex / Cursor）：从项目史与创始人决策里学习、Swarm 多 agent 规划、TDD 与代码评审验证。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/KunanonJ/superstacks
+- 调用: 未安装，收藏备查
+
 ### [KylonAI/self-driving-crm（自更新 CRM 技能集）](cards/external-collection/kylonai-self-driving-crm.md)
 
 - 一句话: 自己保持最新的开源 CRM：基于 Kylon，由 agent 以 Skills 方式安装，共 4 个 SKILL.md。
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/KylonAI/self-driving-crm
+- 调用: 未安装，收藏备查
+
+### [Leonxlnx/cinetic（代码化电影感发布片单技能）](cards/external-collection/leonxlnx-cinetic.md)
+
+- 一句话: 用代码做电影感产品发布片与动态设计，由 coding agent 导演，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Leonxlnx/cinetic
 - 调用: 未安装，收藏备查
 
 ### [Leonxlnx/taste-skill（给 agent 审美的技能）](cards/external-collection/leonxlnx-taste-skill.md)
@@ -1400,6 +1424,14 @@
 - 位置: https://github.com/ScrapeGraphAI/just-scrape
 - 调用: 未安装，收藏备查
 
+### [SenjuWoo/Ultimate-AI-Starter-Bundle（多 Agent 一键起步包）](cards/external-collection/senjuwoo-ultimate-ai-starter-bundle.md)
+
+- 一句话: 一个 Windows 安装器给 Claude Code / Codex / Grok / Kimi / Hermes / Antigravity 同一套技能、MCP 与项目知识；树内 95 个 SKILL.md 多为打包的第三方插件（ponytail、superpowers 等）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle
+- 调用: 未安装，收藏备查
+
 ### [Servosity/msp-skills（MSP 工具技能集）](cards/external-collection/servosity-msp-skills.md)
 
 - 一句话: 面向 MSP（托管服务商）的免费 MCP 服务器 + Claude Code 技能：PSA、RMM、备份、M365 等工具，共 104 个 SKILL.md。
@@ -1414,6 +1446,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/Shubhamsaboo/awesome-llm-apps
+- 调用: 未安装，收藏备查
+
+### [Sivan757/dsh-agent-plugins-market（DSH 技能与扩展管理器）](cards/external-collection/sivan757-dsh-agent-plugins-market.md)
+
+- 一句话: DeepSeek Harness 的技能与扩展管理器：直接装 Claude Code / Codex / Cursor / Kimi 插件仓；树内 19 个 SKILL.md 含 2 个 e2e 测试夹具。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Sivan757/dsh-agent-plugins-market
 - 调用: 未安装，收藏备查
 
 ### [SnailSploit/Claude-Red（进攻性安全技能库）](cards/external-collection/snailsploit-claude-red.md)
@@ -1478,6 +1518,14 @@
 - 来源: 外部
 - 许可: NOASSERTION
 - 位置: https://github.com/TACTlancer/tact-profile
+- 调用: 未安装，收藏备查
+
+### [TerminallyLazy/Tree-Ring-Memory（本地优先的 Agent 记忆生命周期）](cards/external-collection/terminallylazy-tree-ring-memory.md)
+
+- 一句话: 框架无关、本地优先的 agent 记忆生命周期：Rust CLI、SQLite/FTS 召回、遗忘、审计与整合；同一技能 2 处复本。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/TerminallyLazy/Tree-Ring-Memory
 - 调用: 未安装，收藏备查
 
 ### [The-Web-Scraping-Insider/awesome-web-scraping-skills（网页抓取技能清单）](cards/external-collection/the-web-scraping-insider-awesome-web-scraping-skills.md)
@@ -1984,6 +2032,14 @@
 - 位置: https://github.com/benrwarner/clogo
 - 调用: 未安装，收藏备查
 
+### [billy-enrizky/openbrowser-ai（浏览器自动化 harness 附带技能）](cards/external-collection/billy-enrizky-openbrowser-ai.md)
+
+- 一句话: 智能浏览器自动化 harness（直连 CDP + CodeAgent），仓内 plugin 下 8 个技能：无障碍审计、深度研究、E2E 测试、表单填写、网页抓取等。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/billy-enrizky/openbrowser-ai
+- 调用: 未安装，收藏备查
+
 ### [binance/binance-skills-hub（币安技能中心，21 个加密技能）](cards/external-collection/binance-binance-skills-hub.md)
 
 - 一句话: 币安官方的 agent 技能中心：钱包、交易、跟单、预测市场、代币审计、行情排行等 21 个加密技能，覆盖 Web3 与币安平台两条线。
@@ -2014,6 +2070,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/blader/humanizer
+- 调用: 未安装，收藏备查
+
+### [blotato/contentskills（内容创作与社媒运营技能集）](cards/external-collection/blotato-contentskills.md)
+
+- 一句话: 给 AI agent 的内容技能：做视频、剪视频、写脚本、发社媒与私信自动化，共 21 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/blotato/contentskills
 - 调用: 未安装，收藏备查
 
 ### [bmalthi/hal-light（轻量严谨数据分析 agent）](cards/external-collection/bmalthi-hal-light.md)
@@ -2688,6 +2752,14 @@
 - 位置: https://github.com/firecrawl/firecrawl-workflows
 - 调用: 未安装，收藏备查
 
+### [flaviomartil/herdr-jev（Herdr 的 Jev 多模型分诊插件）](cards/external-collection/flaviomartil-herdr-jev.md)
+
+- 一句话: Jev 驱动的多模型分诊与 Triad 编排插件（面向 Herdr 与 AI-Harness），2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/flaviomartil/herdr-jev
+- 调用: 未安装，收藏备查
+
 ### [fliqrlabs/instagram-creator-skills（Instagram 创作者技能包）](cards/external-collection/fliqrlabs-instagram-creator-skills.md)
 
 - 一句话: 30 个 Instagram 创作者技能：爆款钩子、Reel 脚本、文案、轮播图与评论转私信玩法，33 个 SKILL.md。
@@ -3064,6 +3136,14 @@
 - 位置: https://github.com/herdrdev/herdr
 - 调用: 未安装，收藏备查
 
+### [hermes-labs-ai/lintlang（Agent 指令 linter 技能）](cards/external-collection/hermes-labs-ai-lintlang.md)
+
+- 一句话: 给 agent 指令、系统提示与 MCP 工具定义的 linter：扫 AGENTS.md / CLAUDE.md / SKILL.md，标记无界重试、含糊工具描述与 schema 缺口；树内 16 个 SKILL.md 含示例与测试夹具。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/hermes-labs-ai/lintlang
+- 调用: 未安装，收藏备查
+
 ### [hesreallyhim/awesome-claude-code（Claude Code 资源清单）](cards/external-collection/hesreallyhim-awesome-claude-code.md)
 
 - 一句话: 清单型合集：人工精选的 Claude Code 资源总汇——技能、配置、工具与教程的索引。
@@ -3336,6 +3416,14 @@
 - 位置: https://github.com/kambleakash0/agent-skills
 - 调用: 未安装，收藏备查
 
+### [kaomei/explainer-video（复刻爆款讲解视频风格单技能）](cards/external-collection/kaomei-explainer-video.md)
+
+- 一句话: 用纯 Three.js 与 Canvas 代码复刻 100+ 爆款 YouTube 3D/动画频道的视觉风格（Vox、Kurzgesagt 等），单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/kaomei/explainer-video
+- 调用: 未安装，收藏备查
+
 ### [karefined-eng/information-is-beautiful-skill（可信图表技能）](cards/external-collection/karefined-eng-information-is-beautiful-skill.md)
 
 - 一句话: 教 agent 做出「好看且可信」的图表——五条可核查法则、一张决策表、25 点审计，1 个 SKILL.md。
@@ -3430,6 +3518,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/komako-workshop/stringers
+- 调用: 未安装，收藏备查
+
+### [kongtou20070406/research-direction-selector（一人 AI 研究舰队技能集）](cards/external-collection/kongtou20070406-research-direction-selector.md)
+
+- 一句话: 开放式科学的一人 AI 研究舰队：假设优先工作流、双视角聚焦、代码/理论/LaTeX 确定性门禁与多 agent 验证，共 5 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/kongtou20070406/research-direction-selector
 - 调用: 未安装，收藏备查
 
 ### [konlu/story-studio（中文历史人物配音视频技能）](cards/external-collection/konlu-story-studio.md)
@@ -3768,6 +3864,14 @@
 - 位置: https://github.com/modelplan/modelplan
 - 调用: 未安装，收藏备查
 
+### [mohitagw15856/pm-claude-skills（职业任务技能大库）](cards/external-collection/mohitagw15856-pm-claude-skills.md)
+
+- 一句话: 职业任务 Agent Skills 大库：PRD、复盘、租约、医疗账单、晨间简报等；树内 4,183 个 SKILL.md 含多语言 i18n 复本，仓库自述数量与树内口径不一，按树内登记。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/mohitagw15856/pm-claude-skills
+- 调用: 未安装，收藏备查
+
 ### [morganlinton/BeautifulRust（地道 Rust 技能）](cards/external-collection/morganlinton-beautifulrust.md)
 
 - 一句话: 教 coding agent 写、评审、移植地道的 Rust，附经测试的 clippy 配置。
@@ -4014,6 +4118,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/obywans/human-touch
+- 调用: 未安装，收藏备查
+
+### [oil-oil/oil-slide（先出设计稿再变可编辑 PPT 技能）](cards/external-collection/oil-oil-oil-slide.md)
+
+- 一句话: AI 演示生成：先把整套幻灯片设计成图片，再重建成可编辑 HTML 与原生 PPTX，也做 3:4 小红书轮播；2 个 SKILL.md 含 1 处插件复本。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/oil-oil/oil-slide
 - 调用: 未安装，收藏备查
 
 ### [oliver-kriska/claude-elixir-phoenix（Elixir/Phoenix 开发插件技能集）](cards/external-collection/oliver-kriska-claude-elixir-phoenix.md)
