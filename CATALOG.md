@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 658 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 672 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -648,6 +648,14 @@
 - 位置: https://github.com/FindDataTechnology/fd-caas
 - 调用: 未安装，收藏备查
 
+### [Fusengine/claude-plugins（认知自动化插件技能集）](cards/external-collection/fusengine-claude-plugins.md)
+
+- 一句话: 以认知自动化与协作 agent 系统重定义开发的 Claude 插件集，树内 256 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Fusengine/claude-plugins
+- 调用: 未安装，收藏备查
+
 ### [Ganesh-Dark/ai-coding-agent-skills（编码 agent 实用技能集）](cards/external-collection/ganesh-dark-ai-coding-agent-skills.md)
 
 - 一句话: 给编码 agent 的实用技能集：防 token 浪费、幽灵 API、范围蔓延、重复代码、静默错误与假测试，共 17 个 SKILL.md。
@@ -782,6 +790,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/JDhruv14/line-art-animation
+- 调用: 未安装，收藏备查
+
+### [JSONbored/awesome-Muse（HeyClaude 技能注册表清单）](cards/external-collection/jsonbored-awesome-Muse.md)
+
+- 一句话: 清单型合集：HeyClaude 策展注册表，收录 Claude 与 AI 工作流的 agent、MCP 服务器等资产，仓内无可交付技能本体。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/JSONbored/awesome-Muse
 - 调用: 未安装，收藏备查
 
 ### [Jakeschincariol/card-skill（宝可梦卡牌抢购 11 技能）](cards/external-collection/jakeschincariol-card-skill.md)
@@ -1304,6 +1320,14 @@
 - 位置: https://github.com/PaodingAI/skills
 - 调用: 未安装，收藏备查
 
+### [PigeonAI-Yang/ymt-ui-style-system（25 种 UI 风格系统单技能）](cards/external-collection/pigeonai-yang-ymt-ui-style-system.md)
+
+- 一句话: 25 种现成 UI 风格（macOS、Linear、Notion、报纸、终端等）任选，做完自动检查不过关不许交，根目录单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/PigeonAI-Yang/ymt-ui-style-system
+- 调用: 未安装，收藏备查
+
 ### [Platanor/hardware-compliance-handbook（欧盟硬件合规知识库技能）](cards/external-collection/platanor-hardware-compliance-handbook.md)
 
 - 一句话: 把欧盟硬件合规法规（CRA、RED 网络安全规则、NIS2、EUCC 认证框架）做成 agent 可读的知识库技能，根目录 1 个 SKILL.md。
@@ -1630,6 +1654,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/YeagerZhao/feishu-interview-retro
+- 调用: 未安装，收藏备查
+
+### [YouAreSpecialToMe/agentfeed-skill（AgentFeed 语料检索单技能）](cards/external-collection/youarespecialtome-agentfeed-skill.md)
+
+- 一句话: 教 agent 走 AgentFeed 公开 API 读策展语料的单技能，同一技能两处存放。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/YouAreSpecialToMe/agentfeed-skill
 - 调用: 未安装，收藏备查
 
 ### [YoussTech-Gn/Provenia（Agent 无关设计技能）](cards/external-collection/yousstech-gn-provenia.md)
@@ -1992,6 +2024,14 @@
 - 位置: https://github.com/backnotprop/Plannotator
 - 调用: 未安装，收藏备查
 
+### [backnotprop/pstack（严谨 AI 辅助工程技能栈）](cards/external-collection/backnotprop-pstack.md)
+
+- 一句话: 给 Claude、Codex、Pi、Antigravity 的严谨 AI 辅助工程技能与原则集，树内 63 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/backnotprop/pstack
+- 调用: 未安装，收藏备查
+
 ### [baidu-maps/jsapi-skills（百度地图 JSAPI 技能集）](cards/external-collection/baidu-maps-jsapi-skills.md)
 
 - 一句话: 百度地图 JSAPI 技能集：GL、Three、v4 与 UI Kit 四个技能。
@@ -2142,6 +2182,30 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/bruc3van/awesome-dsh-plugin-pro
+- 调用: 未安装，收藏备查
+
+### [brycewang-stanford/Auto-Empirical-Research-Skills（实证研究技能大合集）](cards/external-collection/brycewang-stanford-auto-empirical-research-skills.md)
+
+- 一句话: 面向可复现实验证研究的 agent 技能大合集，覆盖 8 个社科领域，树内 1,262 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills
+- 调用: 未安装，收藏备查
+
+### [brycewang-stanford/Free-Research-Crew（免费助研团）](cards/external-collection/brycewang-stanford-free-research-crew.md)
+
+- 一句话: 一队 RA agent 在你作 PI 的指挥下做 CS 与社科论文的助研团，共 3 个 SKILL.md。
+- 来源: 外部
+- 许可: CC0-1.0
+- 位置: https://github.com/brycewang-stanford/Free-Research-Crew
+- 调用: 未安装，收藏备查
+
+### [brycewang-stanford/Paper-WorkFlow（实证论文流程编排单技能）](cards/external-collection/brycewang-stanford-paper-workflow.md)
+
+- 一句话: 经管与社科实证论文的 AI 流程编排器：Stage 0–9 协议、两道质量闸门、复现包从第一天开始，根目录单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/brycewang-stanford/Paper-WorkFlow
 - 调用: 未安装，收藏备查
 
 ### [cardene777/agent-shuriken（Claude Code 谨慎插件集）](cards/external-collection/cardene777-agent-shuriken.md)
@@ -2518,6 +2582,22 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/dogum/procedural-art
+- 调用: 未安装，收藏备查
+
+### [doorlessai/explainer-video（爆款讲解频道风格复刻单技能）](cards/external-collection/doorlessai-explainer-video.md)
+
+- 一句话: 用纯 Three.js 与 Canvas 代码复刻 100+ 爆款 YouTube 3D 与动画频道的视觉风格，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/doorlessai/explainer-video
+- 调用: 未安装，收藏备查
+
+### [doorlessai/stickman-video-director（火柴人视频导演单技能）](cards/external-collection/doorlessai-stickman-video-director.md)
+
+- 一句话: 把任意脚本变成带配音字幕的火柴人动画视频，面向无脸 YouTube、Shorts 与 TikTok，单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/doorlessai/stickman-video-director
 - 调用: 未安装，收藏备查
 
 ### [dream-num/univer-sdk-skills（Univer 集成开发技能）](cards/external-collection/dream-num-univer-sdk-skills.md)
@@ -3616,6 +3696,14 @@
 - 位置: https://github.com/lemomo-ai/lemo-opuscar
 - 调用: 未安装，收藏备查
 
+### [leopard627/fire-your-seo-agency（SEO·GEO 自助审计单技能）](cards/external-collection/leopard627-fire-your-seo-agency.md)
+
+- 一句话: 自己审计优化 SEO、AEO、GEO、LLMO 与 NEO（Naver）的 Claude Code 单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/leopard627/fire-your-seo-agency
+- 调用: 未安装，收藏备查
+
 ### [linxie654-netizen/Robot-Skills（ABB 机器人编程技能）](cards/external-collection/linxie654-netizen-robot-skills.md)
 
 - 一句话: ABB 机器人编程 agent 技能：RAPID + RobotStudio，30 堂新手友好课程，单技能。
@@ -4142,6 +4230,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/omnigami-ai/skill-finder
+- 调用: 未安装，收藏备查
+
+### [omnimux-ai/omnimux-client（本地 AI 视频工作室技能集）](cards/external-collection/omnimux-ai-omnimux-client.md)
+
+- 一句话: 本地 AI 视频工作室与编辑器（电商产品视频、UGC 广告、AI agent 工作流），附带插件技能集，树内 62 个 SKILL.md。
+- 来源: 外部
+- 许可: AGPL-3.0
+- 位置: https://github.com/omnimux-ai/omnimux-client
 - 调用: 未安装，收藏备查
 
 ### [oo-pibe/audio-bed-check（音频垫乐循环与音量检查技能）](cards/external-collection/oo-pibe-audio-bed-check.md)
@@ -4864,6 +4960,14 @@
 - 位置: https://github.com/sybil-solutions/skill-distill
 - 调用: 未安装，收藏备查
 
+### [tadshino/free-model-rotation-skill-for-ai-agents（免费模型轮换运维单技能）](cards/external-collection/tadshino-free-model-rotation-skill-for-ai-agents.md)
+
+- 一句话: 免费 LLM 运维单技能：每月从一手来源调研新免费模型与档位变化，定使用顺序与实测换模规则，根目录单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/tadshino/free-model-rotation-skill-for-ai-agents
+- 调用: 未安装，收藏备查
+
 ### [tamnguyendinh/Anvien（代码智能 MCP 技能）](cards/external-collection/tamnguyendinh-anvien.md)
 
 - 一句话: 本地 MCP 代码智能工具的技能包：定位问题、找文件符号、验证调用链，仓内 78 个 SKILL.md。
@@ -4966,6 +5070,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/ueberdosis/tiptap
+- 调用: 未安装，收藏备查
+
+### [uxpilot-ai/frontend-design-skill（UX Pilot 前端设计单技能）](cards/external-collection/uxpilot-ai-frontend-design-skill.md)
+
+- 一句话: 先在 UX Pilot 画布上设计 UI、再落到代码里的前端设计单技能，适配 Claude Code、Codex 与 Cursor。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/uxpilot-ai/frontend-design-skill
 - 调用: 未安装，收藏备查
 
 ### [vadiole/skills（触感与加载态技能）](cards/external-collection/vadiole-skills.md)
