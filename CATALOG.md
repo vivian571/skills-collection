@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 672 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 682 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -624,6 +624,14 @@
 - 位置: https://github.com/EminBudak/launch-film
 - 调用: 未安装，收藏备查
 
+### [EnesKeremAYDIN/SeniorMode（真实世界工程知识单技能）](cards/external-collection/eneskeremaydin-seniormode.md)
+
+- 一句话: 给 AI 编码 agent 补真实世界工程知识的单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/EnesKeremAYDIN/SeniorMode
+- 调用: 未安装，收藏备查
+
 ### [Fallen-leaves089/project-health（企业项目健康审计技能）](cards/external-collection/fallen-leaves089-project-health.md)
 
 - 一句话: 面向企业项目建设与日常维护的技能：证据驱动的审计与交付验收，P0–P3 分级证据、真实回归，单技能。
@@ -1006,6 +1014,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/Kinprove/genealogy-research-recipes
+- 调用: 未安装，收藏备查
+
+### [KnowifyLab/Understand-Anything（代码知识图谱技能集）](cards/external-collection/knowifylab-understand-anything.md)
+
+- 一句话: 把任意代码变成可探索、搜索、提问的交互式知识图谱，含理解、对话、差异、领域、讲解、入职等 10 个技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/KnowifyLab/Understand-Anything
 - 调用: 未安装，收藏备查
 
 ### [Kulaxyz/self-learning-skills（会话最优路径沉淀）](cards/external-collection/kulaxyz-self-learning-skills.md)
@@ -1496,6 +1512,14 @@
 - 位置: https://github.com/SpeakingColors/claude-skills
 - 调用: 未安装，收藏备查
 
+### [StarKnightt/world-taste（3D 世界审美单技能）](cards/external-collection/starknightt-world-taste.md)
+
+- 一句话: 给编码 agent 的 3D 世界审美单技能：美术方向、真实参考与浏览器检查，面向 Three.js 构建。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/StarKnightt/world-taste
+- 调用: 未安装，收藏备查
+
 ### [Stophyuk/solutionzip-skills（问题解决集日常技能 10 个）](cards/external-collection/stophyuk-solutionzip-skills.md)
 
 - 一句话: 作者日常工作用的 10 个 Claude Code 技能：卡片新闻、短视频、App 体检、AI 味检查、文案校对、单机服务器等。
@@ -1606,6 +1630,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/VoltAgent/awesome-openclaw-skills
+- 调用: 未安装，收藏备查
+
+### [VoltAgent/claude-code-skills（Claude Code 技能精选清单）](cards/external-collection/voltagent-claude-code-skills.md)
+
+- 一句话: 精选清单型合集：仓库自述收录官方开发团队与社区的 1000+ agent 技能，兼容 Claude Code、Codex、Gemini CLI、Cursor 等。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/VoltAgent/claude-code-skills
 - 调用: 未安装，收藏备查
 
 ### [Weaverse/.agents（AI 编码 agents、技能与规则集）](cards/external-collection/weaverse-agents.md)
@@ -2416,6 +2448,14 @@
 - 位置: https://github.com/daveebbelaar/bama
 - 调用: 未安装，收藏备查
 
+### [davepoon/buildwithclaude（Claude 技能与插件聚合枢纽）](cards/external-collection/davepoon-buildwithclaude.md)
+
+- 一句话: 聚合枢纽：集中找 Claude Skills、Agents、Commands、Hooks、Plugins 与 Marketplace 合集，扩展 Claude Code、Claude Desktop、Agent SDK 与 OpenClaw。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/davepoon/buildwithclaude
+- 调用: 未安装，收藏备查
+
 ### [davila7/claude-code-templates（Claude Code 组件注册表与 CLI）](cards/external-collection/davila7-claude-code-templates.md)
 
 - 一句话: Claude Code 组件的开源注册表与 CLI：agents、commands、skills、hooks、MCPs、settings 与 mods，树内 926 个 SKILL.md。
@@ -2774,6 +2814,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/f-o-x11/deed-page-skill
+- 调用: 未安装，收藏备查
+
+### [fahniazz/claude-shorts-skills（Claude 短视频动画技能集）](cards/external-collection/fahniazz-claude-shorts-skills.md)
+
+- 一句话: 把电脑变成动画工作室的 4 个技能：3D 卡通故事 Shorts、逐词绿幕字幕、Minecraft 短片脚本与多 agent Minecraft 故事视频，不用 AI 视频生成器。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/fahniazz/claude-shorts-skills
 - 调用: 未安装，收藏备查
 
 ### [feimacode/open-design-agent-kit（专业级 UI 设计技能包）](cards/external-collection/feimacode-open-design-agent-kit.md)
@@ -3318,6 +3366,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/iflytek/iFly-Skills
+- 调用: 未安装，收藏备查
+
+### [ikaijua/Awesome-AITools（AI 工具清单）](cards/external-collection/ikaijua-awesome-aitools.md)
+
+- 一句话: 清单型合集：收集各类 AI 工具的 awesome 清单，欢迎推荐补充。
+- 来源: 外部
+- 许可: CC-BY-4.0
+- 位置: https://github.com/ikaijua/Awesome-AITools
 - 调用: 未安装，收藏备查
 
 ### [inkatze/planwright（规格驱动开发自动驾驶）](cards/external-collection/inkatze-planwright.md)
@@ -4216,6 +4272,14 @@
 - 位置: https://github.com/oil-oil/oil-slide
 - 调用: 未安装，收藏备查
 
+### [oil-oil/oil-ui（UI 设计单技能）](cards/external-collection/oil-oil-oil-ui.md)
+
+- 一句话: 给 AI agent 用的 UI 设计技能：探索不同方向、并排对比、对照真实截图精修。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/oil-oil/oil-ui
+- 调用: 未安装，收藏备查
+
 ### [oliver-kriska/claude-elixir-phoenix（Elixir/Phoenix 开发插件技能集）](cards/external-collection/oliver-kriska-claude-elixir-phoenix.md)
 
 - 一句话: Claude Code 的 Elixir/Phoenix/LiveView 插件：26 个专家 agent 与铁律执行，树内 329 个 SKILL.md（含插件与实验目录复本）。
@@ -4520,6 +4584,14 @@
 - 位置: https://github.com/reactive-resume/reactive-resume
 - 调用: 未安装，收藏备查
 
+### [rebelytics/one-skill-to-rule-them-all（改进技能的元技能）](cards/external-collection/rebelytics-one-skill-to-rule-them-all.md)
+
+- 一句话: 元技能 task-observer：把会话里的纠正、判断与重复流程变成带证据与理由的小步技能更新和新技能候选，批准前不动任何技能。
+- 来源: 外部
+- 许可: CC-BY-4.0
+- 位置: https://github.com/rebelytics/one-skill-to-rule-them-all
+- 调用: 未安装，收藏备查
+
 ### [rediumvex/meta-facebook-ads-optimizer-claude（广告诊断技能）](cards/external-collection/rediumvex-meta-facebook-ads-optimizer-claude.md)
 
 - 一句话: 单技能：诊断"广告烧钱不转化"——投放审计、交付停滞、样本量规则、像素核查五步诊断流程，附完整 teardown 实战案例。
@@ -4718,6 +4790,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/scrolltide/ai-studio-skill
+- 调用: 未安装，收藏备查
+
+### [sergebulaev/linkedin-skills（LinkedIn 内容技能集）](cards/external-collection/sergebulaev-linkedin-skills.md)
+
+- 一句话: 12 个 LinkedIn 技能：写帖子、拟评论、分析信息流、建发布节奏，全在终端里完成。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/sergebulaev/linkedin-skills
 - 调用: 未安装，收藏备查
 
 ### [shadcn/improve（最强模型审计代码库、给便宜模型写计划）](cards/external-collection/shadcn-improve.md)
