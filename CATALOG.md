@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 682 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 693 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -1120,6 +1120,14 @@
 - 位置: https://github.com/MetcalfSolutions/Satori
 - 调用: 未安装，收藏备查
 
+### [MicTx/enterprise-frontend（企业前端扩展迁移评审单技能）](cards/external-collection/mictx-enterprise-frontend.md)
+
+- 一句话: 参考驱动的企业前端 agent skill：在 React / Ant Design 存量代码库上做扩展、迁移与评审。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明 SPDX）
+- 位置: https://github.com/MicTx/enterprise-frontend
+- 调用: 未安装，收藏备查
+
 ### [Microck/ordinary-claude-skills（聚合型技能大合集）](cards/external-collection/microck-ordinary-claude-skills.md)
 
 - 一句话: 聚合型技能大合集：skills_all/ 下 2,148 个 SKILL.md，作者自称「不起眼的」技能与资源合集。
@@ -1928,6 +1936,14 @@
 - 位置: https://github.com/amierlorenz/skills
 - 调用: 未安装，收藏备查
 
+### [anan1999/skillctl（跨工具 Agent 技能管理）](cards/external-collection/anan1999-skillctl.md)
+
+- 一句话: 在 Claude Code、Codex、Cursor 与 Pi 之间管理更新 agent 技能：预览冲突、保留本地修改、用可移植锁文件钉住项目技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/anan1999/skillctl
+- 调用: 未安装，收藏备查
+
 ### [anbeime/skill（中文技能商店精选合集）](cards/external-collection/anbeime-skill.md)
 
 - 一句话: 中文技能商店：精选原创技能包（文档处理、内容创作、编程开发、机器学习、自动化工作流）打包好可直接安装，并自动抓取上游更新。
@@ -2078,6 +2094,22 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/baodhg/FLOW
+- 调用: 未安装，收藏备查
+
+### [bberka/skills（编码 Agent 工程技能集）](cards/external-collection/bberka-skills.md)
+
+- 一句话: 作者的 agent 技能集，面向 Claude Code、Codex、Cursor 等读 SKILL.md 的工具：动手前先挑战功能想法、可用性审计、CI 优化、agent 工作流审计等。
+- 来源: 外部
+- 许可: 未标注（仓库未声明 SPDX）
+- 位置: https://github.com/bberka/skills
+- 调用: 未安装，收藏备查
+
+### [bberka/unslop-skills（去 AI 味技能集）](cards/external-collection/bberka-unslop-skills.md)
+
+- 一句话: 找出并去掉文档、界面、提交信息、测试与多语言代码里的 AI 味，扫描器标模式、账本记每处改动的理由。
+- 来源: 外部
+- 许可: 未标注（仓库未声明 SPDX）
+- 位置: https://github.com/bberka/unslop-skills
 - 调用: 未安装，收藏备查
 
 ### [beginwithu/agent-skills（1,177 技能聚合大合集）](cards/external-collection/beginwithu-agent-skills.md)
@@ -2656,6 +2688,14 @@
 - 位置: https://github.com/dreammis/social-auto-upload
 - 调用: 未安装，收藏备查
 
+### [driftproofhq/driftproof（Agent 技能持续验证）](cards/external-collection/driftproofhq-driftproof.md)
+
+- 一句话: 持续的、绑定模型版本的 agent 技能验证：跑技能的 eval 套件（带与不带技能各一遍），产出哈希验证的带日期收据与置信区间。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/driftproofhq/driftproof
+- 调用: 未安装，收藏备查
+
 ### [e1dred/agent-skills（桌面应用驱动技能）](cards/external-collection/e1dred-agent-skills.md)
 
 - 一句话: 让 agent 动手操作桌面应用的技能：CAD、演示文稿、办公套件、图片处理，共 7 个 SKILL.md。
@@ -2830,6 +2870,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/feimacode/open-design-agent-kit
+- 调用: 未安装，收藏备查
+
+### [felipe-venturini/alembra（Obsidian AI 第二大脑技能集）](cards/external-collection/felipe-venturini-alembra.md)
+
+- 一句话: 免费开源的 Obsidian AI 第二大脑（原 Mind++）：会议记录、任务、每日简报、周回顾，作 Claude Code / Codex 插件或 AGENTS.md agent 使用。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/felipe-venturini/alembra
 - 调用: 未安装，收藏备查
 
 ### [felipebasurto/unslop-ui（去 AI 味界面技能）](cards/external-collection/felipebasurto-unslop-ui.md)
@@ -3216,6 +3264,14 @@
 - 位置: https://github.com/guanmo-ai/guanmo-studio
 - 调用: 未安装，收藏备查
 
+### [gusfeliciano/kitbag（Claude Code 项目记忆库与工作流技能集）](cards/external-collection/gusfeliciano-kitbag.md)
+
+- 一句话: 给 Claude Code 的项目记忆库，配读写更新记忆的工作流技能，可作插件或复制进项目。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/gusfeliciano/kitbag
+- 调用: 未安装，收藏备查
+
 ### [h4ckf0r0day/obscura（AI agent 专用无头浏览器技能）](cards/external-collection/h4ckf0r0day-obscura.md)
 
 - 一句话: 给 AI agent 与网页抓取用的无头浏览器，附 1 个同名 agent 技能。
@@ -3238,6 +3294,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/hariharanvisves/indian-market-skills
+- 调用: 未安装，收藏备查
+
+### [haroldjeshua/agent-skills（个人 Agent 技能集）](cards/external-collection/haroldjeshua-agent-skills.md)
+
+- 一句话: 作者个人的 agent 技能集，目前偏设计方向：反平均化设计、版式构图与 AI 味审计。
+- 来源: 外部
+- 许可: 未标注（仓库未声明 SPDX）
+- 位置: https://github.com/haroldjeshua/agent-skills
 - 调用: 未安装，收藏备查
 
 ### [heartleo/zlib（Z-Library 命令行工具）](cards/external-collection/heartleo-zlib.md)
@@ -4088,6 +4152,14 @@
 - 位置: https://github.com/nainishshafi/developer-productivity-skills
 - 调用: 未安装，收藏备查
 
+### [naman-sharma12345/skillforge-agent-kit（42 个生产级 Agent 技能包）](cards/external-collection/naman-sharma12345-skillforge-agent-kit.md)
+
+- 一句话: 一套号称生产就绪的 AI agent 技能包，带零依赖 CLI、校验器与可搜索目录。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/naman-sharma12345/skillforge-agent-kit
+- 调用: 未安装，收藏备查
+
 ### [nanaism/yomiyasu（AI 日语润色技能）](cards/external-collection/nanaism-yomiyasu.md)
 
 - 一句话: 把 AI 生成的日语推敲成自然日语的单技能：改掉机器味，保留原意。
@@ -4174,6 +4246,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/nexu-io/opengame
+- 调用: 未安装，收藏备查
+
+### [nexu-io/opentv（短剧与漫剧模板技能集）](cards/external-collection/nexu-io-opentv.md)
+
+- 一句话: 开源的 Higgsfield 与 LibTV 替代：200+ 爆款短剧与动态漫模板，一键 remix 工作流，面向 20+ 编码 agent。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/nexu-io/opentv
 - 调用: 未安装，收藏备查
 
 ### [nidhinjs/prompt-master（提示词写作技能）](cards/external-collection/nidhinjs-prompt-master.md)
@@ -4806,6 +4886,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/shadcn/improve
+- 调用: 未安装，收藏备查
+
+### [shaharsha/claude-skills（文档演示与品牌技能集）](cards/external-collection/shaharsha-claude-skills.md)
+
+- 一句话: 作者发布的 Claude Code 技能索引与合集：Google 文档/幻灯片/表格同步、演示生成、品牌系统、图片生成、提示词工程、域名管理等。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/shaharsha/claude-skills
 - 调用: 未安装，收藏备查
 
 ### [shanraisshan/claude-code-best-practice（从 vibe coding 到 agentic engineering）](cards/external-collection/shanraisshan-claude-code-best-practice.md)
