@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 693 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 707 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -1184,6 +1184,14 @@
 - 位置: https://github.com/MozartofCode/backtest-the-paper
 - 调用: 未安装，收藏备查
 
+### [MrPippi/MJP-Paper-Skills（Minecraft Paper 插件开发技能）](cards/external-collection/mrpippi-mjp-paper-skills.md)
+
+- 一句话: Minecraft Paper 插件开发技能：树内 96 个 SKILL.md（Paper 1.21.11 / 26.x 插件开发，NMS 官方 Mojang 映射）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/MrPippi/MJP-Paper-Skills
+- 调用: 未安装，收藏备查
+
 ### [NAJEMWEHBE/studio-skills（从纠错里攒经验的自我改进技能）](cards/external-collection/najemwehbe-studio-skills.md)
 
 - 一句话: 给 Claude 的经验教训日志：从纠错里起草教训、经你批准、反复出现的就沉淀成规则，附直播示例，共 2 个 SKILL.md。
@@ -1254,6 +1262,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Nutlope/hallmark
+- 调用: 未安装，收藏备查
+
+### [OKHP3/skillz（OverKill Hill 技能大合集）](cards/external-collection/okhp3-skillz.md)
+
+- 一句话: OverKill Hill 技能大合集：树内 511 个 SKILL.md（含多位置复本；BPMN 感知 Mermaid 图、LinkedIn 声音等）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/OKHP3/skillz
 - 调用: 未安装，收藏备查
 
 ### [OWENWANG-GULIAI/guliai-skills（谷粒 AI 实用技能合集）](cards/external-collection/owenwang-guliai-guliai-skills.md)
@@ -1712,6 +1728,22 @@
 - 位置: https://github.com/YoussTech-Gn/Provenia
 - 调用: 未安装，收藏备查
 
+### [Yvson/my-skills（可复用 Agent 技能集）](cards/external-collection/yvson-my-skills.md)
+
+- 一句话: 可复用 Agent 技能集：树内 48 个 SKILL.md（行动项、ADR、API 文档、bug 报告、changelog、代码评审等）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Yvson/my-skills
+- 调用: 未安装，收藏备查
+
+### [Zaious/journal-atlas（论文投稿期刊地图技能）](cards/external-collection/zaious-journal-atlas.md)
+
+- 一句话: 论文投稿期刊地图技能：2 个 SKILL.md（journal-atlas 与 contribute；按引用软元数据答投稿去向、字数、费用与评审待遇）。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/Zaious/journal-atlas
+- 调用: 未安装，收藏备查
+
 ### [aaron-he-zhu/aaron-marketing-skills（120 个营销技能）](cards/external-collection/aaron-he-zhu-aaron-marketing-skills.md)
 
 - 一句话: 一支可安装的 AI 营销团队——叙事、SEO/GEO、社媒、邮件、付费广告、网红、发布 7 大学科共 120 个技能。
@@ -1968,6 +2000,14 @@
 - 位置: https://github.com/anjotadena/asterweave
 - 调用: 未安装，收藏备查
 
+### [anndahiya/free-ai-library（免费 AI 日常工作技能库）](cards/external-collection/anndahiya-free-ai-library.md)
+
+- 一句话: 免费 AI 日常工作技能库：树内 13 个 SKILL.md（日常工作：合同白话、邮件回复、报销、会议纪要转行动、发票核查、周计划等）。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/anndahiya/free-ai-library
+- 调用: 未安装，收藏备查
+
 ### [anthropics/knowledge-work-plugins（Anthropic 知识工作者插件库）](cards/external-collection/anthropics-knowledge-work-plugins.md)
 
 - 一句话: Anthropic 官方的知识工作者插件库：把 Claude 变成销售、法务、财务等领域的专才，共 252 个 SKILL.md。
@@ -1998,6 +2038,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/appariciojunior/video-editor-skills
+- 调用: 未安装，收藏备查
+
+### [arcasilesgroup/ai-engineering（AI 工程护栏技能集）](cards/external-collection/arcasilesgroup-ai-engineering.md)
+
+- 一句话: AI 工程护栏技能集：28 个 SKILL.md（对抗循环、架构、代码/设计/文档审计、头脑风暴、调试、探索等）。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/arcasilesgroup/ai-engineering
 - 调用: 未安装，收藏备查
 
 ### [arm-pz/harness-audit（Harness 审计修剪单技能）](cards/external-collection/arm-pz-harness-audit.md)
@@ -2398,6 +2446,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/coinbase/agentic-wallet-skills
+- 调用: 未安装，收藏备查
+
+### [corcassianwalnut/git-workflow-skill（多并行 Agent Git 工程规范单技能）](cards/external-collection/corcassianwalnut-git-workflow-skill.md)
+
+- 一句话: 多并行 Agent Git 工程规范单技能：1 个 SKILL.md（skills/git-workflow；git worktree 物理隔离、主控串行合流提 PR、中文 Conventional Commits、冲突分诊与 SemVer Tag）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/corcassianwalnut/git-workflow-skill
 - 调用: 未安装，收藏备查
 
 ### [coreyhaines31/marketingskills（营销技能库）](cards/external-collection/coreyhaines31-marketingskills.md)
@@ -2854,6 +2910,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/f-o-x11/deed-page-skill
+- 调用: 未安装，收藏备查
+
+### [f-tiger/verified-ai-free-tiers（AI 免费档核查单技能）](cards/external-collection/f-tiger-verified-ai-free-tiers.md)
+
+- 一句话: AI 免费档核查单技能：1 个 SKILL.md（skills/ai-free-tiers；人工核验 700+ 工具免费档限额，附官方来源与核查日期，另有免 key MCP）。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/f-tiger/verified-ai-free-tiers
 - 调用: 未安装，收藏备查
 
 ### [fahniazz/claude-shorts-skills（Claude 短视频动画技能集）](cards/external-collection/fahniazz-claude-shorts-skills.md)
@@ -3592,6 +3656,14 @@
 - 位置: https://github.com/jsconu/pmo-skills
 - 调用: 未安装，收藏备查
 
+### [juninmd/skills（证据优先工程技能集）](cards/external-collection/juninmd-skills.md)
+
+- 一句话: 证据优先工程技能集：树内 124 个 SKILL.md（含多位置复本；简介自述 39 个工程技能，从意图发现到可复现交付）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/juninmd/skills
+- 调用: 未安装，收藏备查
+
 ### [kaankiziltug/logo-design-skill（Logo 设计技能）](cards/external-collection/kaankiziltug-logo-design-skill.md)
 
 - 一句话: 给 AI agent 的 Logo 设计技能：设计原则、流程、SVG 手艺与自检，适配 Claude、Gemini CLI、Codex 等多家 agent。
@@ -4064,6 +4136,14 @@
 - 位置: https://github.com/mjmirza/app-store-compliance
 - 调用: 未安装，收藏备查
 
+### [mnaimfaizy/agent-kit（仓库内 Claude Code 技能与 Actions 套件）](cards/external-collection/mnaimfaizy-agent-kit.md)
+
+- 一句话: 仓库内 Claude Code 技能与 Actions 套件：树内 23 个 SKILL.md（含 examples/ 示例 8 个；私有安全审计、代码评审、PR 流程等，另有可复用 GitHub Actions 工作流）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/mnaimfaizy/agent-kit
+- 调用: 未安装，收藏备查
+
 ### [modelplan/modelplan（选模型选档位选套餐的技能）](cards/external-collection/modelplan-modelplan.md)
 
 - 一句话: 帮 agent 回答「哪个 AI 编码模型、用多大力度、买哪个套餐」的推荐技能，Claude Code 与 Codex 双份，共 6 个 SKILL.md。
@@ -4456,6 +4536,14 @@
 - 位置: https://github.com/oso95/scroll-world
 - 调用: 未安装，收藏备查
 
+### [ouxxyy/ouba-classmate（中文求职 Agent 技能集）](cards/external-collection/ouxxyy-ouba-classmate.md)
+
+- 一句话: 中文求职 Agent 技能集：9 个 SKILL.md（求职搜索、简历-JD 确定性匹配、免费语音模拟面试、职业雷达、公司侦察等，另有 MCP）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ouxxyy/ouba-classmate
+- 调用: 未安装，收藏备查
+
 ### [oxylabs/agent-skills（Oxylabs 官方 Agent 技能集）](cards/external-collection/oxylabs-agent-skills.md)
 
 - 一句话: Oxylabs 官方 Agent 技能集：生产级网页抓取 API、远程托管浏览器、代理、视频数据与反封锁，共 5 个 SKILL.md。
@@ -4838,6 +4926,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/samber/cc-skills-golang
+- 调用: 未安装，收藏备查
+
+### [sarojkjha/aaj-marketing-skills（营销数学层技能集）](cards/external-collection/sarojkjha-aaj-marketing-skills.md)
+
+- 一句话: 营销数学层技能集：树内 172 个 SKILL.md（简介自述 86 个技能、71 个带确定性引擎，含复本）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/sarojkjha/aaj-marketing-skills
 - 调用: 未安装，收藏备查
 
 ### [say8425/SimpleKorean（易懂韩语写作技能）](cards/external-collection/say8425-simplekorean.md)
@@ -5414,6 +5510,22 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/wshobson/agents
+- 调用: 未安装，收藏备查
+
+### [xezom-labs/xezom-macos-accessibility（macOS 无障碍界面单技能）](cards/external-collection/xezom-labs-xezom-macos-accessibility.md)
+
+- 一句话: macOS 无障碍界面单技能：根目录 1 个 SKILL.md（SwiftUI 原生 Mac 界面的无障碍构建与验证）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/xezom-labs/xezom-macos-accessibility
+- 调用: 未安装，收藏备查
+
+### [xezom-labs/xezom-web-accessibility（Web 无障碍单技能）](cards/external-collection/xezom-labs-xezom-web-accessibility.md)
+
+- 一句话: Web 无障碍单技能：根目录 1 个 SKILL.md（从开发初期就把无障碍带进网站与 Web 应用）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/xezom-labs/xezom-web-accessibility
 - 调用: 未安装，收藏备查
 
 ### [xikhar/papercraft（立体剪纸风游戏与动画技能）](cards/external-collection/xikhar-papercraft.md)
