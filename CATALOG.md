@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 707 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 723 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -752,6 +752,14 @@
 - 位置: https://github.com/HeyChengC/vibe-knowledge-film（本地安装：~/workspace/custom-skills/local-vibe-knowledge/）
 - 调用: 未安装，收藏备查
 
+### [Heyvhuang/copybook-skills（编码 Agent 提示与规则插件）](cards/external-collection/heyvhuang-copybook-skills.md)
+
+- 一句话: 给编码 agent 的 prompts、规则与技能，一个插件装进 Claude Code 与 Codex，树内 78 个 SKILL.md 含中英与多位置复本。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Heyvhuang/copybook-skills
+- 调用: 未安装，收藏备查
+
 ### [Horace-Maxwell/factpack（个人每日新闻简报助手）](cards/external-collection/horace-maxwell-factpack.md)
 
 - 一句话: 个人每日新闻简报助手：通宵读 400+ 来源，早上发一条带链接、经过核查的短简报，自托管，1 个 SKILL.md。
@@ -862,6 +870,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/JamesDimachkie/make-the-film
+- 调用: 未安装，收藏备查
+
+### [JasonColapietro/suede-creator-skills（创作者 SEO 与营销技能集）](cards/external-collection/jasoncolapietro-suede-creator-skills.md)
+
+- 一句话: Claude Code 与 Codex 技能：简介自述 67 个开源 agent 技能（SEO、AI 搜索 GEO/AEO、营销、AI 代码评审等），树内 84 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/JasonColapietro/suede-creator-skills
 - 调用: 未安装，收藏备查
 
 ### [JasonHMY/personal-finance-visualizer（本地交互式财务报告）](cards/external-collection/jasonhmy-personal-finance-visualizer.md)
@@ -1046,6 +1062,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/KylonAI/self-driving-crm
+- 调用: 未安装，收藏备查
+
+### [LemonFace0309/charles-skills（设计手艺与剪辑技能集）](cards/external-collection/lemonface0309-charles-skills.md)
+
+- 一句话: Claude Code 与 Codex 技能集：设计手艺、reel 剪辑、生活小工具，以及作者 reels 里的每个技能，共 29 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/LemonFace0309/charles-skills
 - 调用: 未安装，收藏备查
 
 ### [Leonxlnx/cinetic（代码化电影感发布片单技能）](cards/external-collection/leonxlnx-cinetic.md)
@@ -1704,6 +1728,14 @@
 - 位置: https://github.com/XBlueSky/cortexes
 - 调用: 未安装，收藏备查
 
+### [XiaoMaColtAI/math-modeling-skill（数学建模竞赛三阶段工作流）](cards/external-collection/xiaomacoltai-math-modeling-skill.md)
+
+- 一句话: 面向 CUMCM、MCM/ICM 等数学建模竞赛的三阶段工作流：建模分析、Python/MATLAB 编程与 DOCX 论文生成，含算法资源库与论文模板，树内 20 个 SKILL.md 含角色与工具子技能及复本。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/XiaoMaColtAI/math-modeling-skill
+- 调用: 未安装，收藏备查
+
 ### [YeagerZhao/feishu-interview-retro（飞书访谈复盘技能）](cards/external-collection/yeagerzhao-feishu-interview-retro.md)
 
 - 一句话: 跨 agent 的访谈转录与结构化复盘技能：把飞书访谈记录整理成复盘，根目录 1 个 SKILL.md。
@@ -2352,6 +2384,14 @@
 - 位置: https://github.com/cathrynlavery/diagram-design
 - 调用: 未安装，收藏备查
 
+### [cbrock84/headcount（公司式 Agent 组织技能库）](cards/external-collection/cbrock84-headcount.md)
+
+- 一句话: 把 agent 组织成一家公司：15+ 部门、125+ 可独立安装技能（树内 354 个 SKILL.md 含多位置复本），每个技能引用其方法论出处。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/cbrock84/headcount
+- 调用: 未安装，收藏备查
+
 ### [chauhan17nitin/post-master（AI 原生 Postman 式 API 测试技能）](cards/external-collection/chauhan17nitin-post-master.md)
 
 - 一句话: 轻量 AI 原生 Postman：Claude Code 帮你测 API，每个测试用例存成可读文件，再在浏览器 UI 里复核，单技能。
@@ -2928,6 +2968,14 @@
 - 位置: https://github.com/fahniazz/claude-shorts-skills
 - 调用: 未安装，收藏备查
 
+### [fcakyon/claude-codex-settings（Claude Code / Codex 配置与插件集）](cards/external-collection/fcakyon-claude-codex-settings.md)
+
+- 一句话: 久经实战的 Claude Code、OpenAI Codex、Cursor 配置、插件、hooks 与 agents，支持 Kimi、MiniMax、GLM API，树内 153 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/fcakyon/claude-codex-settings
+- 调用: 未安装，收藏备查
+
 ### [feimacode/open-design-agent-kit（专业级 UI 设计技能包）](cards/external-collection/feimacode-open-design-agent-kit.md)
 
 - 一句话: 把专业级 UI 设计装进你已在用的编码 agent：自称 270+ 设计技能、150+ 品牌设计系统、160+ 可混搭示例，适配 Copilot Chat、Claude Code、Codex、Cursor。
@@ -3080,6 +3128,14 @@
 - 位置: https://github.com/gaia-harness/gaia
 - 调用: 未安装，收藏备查
 
+### [galleonlabs/hypergrok-trading-desk（Hyperliquid 交易台技能集）](cards/external-collection/galleonlabs-hypergrok-trading-desk.md)
+
+- 一句话: 给 AI agent 的 Hyperliquid 交易台：七个 desk 角色、17 个 SKILL.md，研究无需 key，执行需钱包。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/galleonlabs/hypergrok-trading-desk
+- 调用: 未安装，收藏备查
+
 ### [gamedev-skills/awesome-gamedev-agent-skills（游戏开发技能包）](cards/external-collection/gamedev-skills-awesome-gamedev-agent-skills.md)
 
 - 一句话: 给 AI 编码 agent 的游戏开发技能包：79 个游戏开发技能加一个路由器，覆盖 Godot、Unity、Unreal、Roblox、three.js、Phaser 等 12 个引擎。
@@ -3206,6 +3262,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/gosom/google-maps-scraper
+- 调用: 未安装，收藏备查
+
+### [gosuda/The-Dalcom-Skills（编码 Agent 软件工厂技能集）](cards/external-collection/gosuda-the-dalcom-skills.md)
+
+- 一句话: 有主见的编码 agent 软件工厂：先定不变量、设约束，再提一个改动并检查结果，树内 321 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/gosuda/The-Dalcom-Skills
 - 调用: 未安装，收藏备查
 
 ### [greensock/gsap-skills（GSAP 官方动画技能）](cards/external-collection/greensock-gsap-skills.md)
@@ -3688,6 +3752,14 @@
 - 位置: https://github.com/kambleakash0/agent-skills
 - 调用: 未安装，收藏备查
 
+### [kanfu-panda/pdlc-skills（让编码 Agent 自证其工作）](cards/external-collection/kanfu-panda-pdlc-skills.md)
+
+- 一句话: 让 AI 编码 agent 证明自己的工作：简介自述 39 条命令从 PRD → TDD → review → release，以退出码而非 AI 自述为准，树内 39 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/kanfu-panda/pdlc-skills
+- 调用: 未安装，收藏备查
+
 ### [kaomei/explainer-video（复刻爆款讲解视频风格单技能）](cards/external-collection/kaomei-explainer-video.md)
 
 - 一句话: 用纯 Three.js 与 Canvas 代码复刻 100+ 爆款 YouTube 3D/动画频道的视觉风格（Vox、Kurzgesagt 等），单技能。
@@ -3880,6 +3952,14 @@
 - 位置: https://github.com/lawson2019/agent-task-takeover
 - 调用: 未安装，收藏备查
 
+### [legalize-kr/agent-skills（韩国法令判例查询技能）](cards/external-collection/legalize-kr-agent-skills.md)
+
+- 一句话: 为 AI Agent 查询与运用韩国法令、判例、行政规则与自治法规的技能与插件，1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/legalize-kr/agent-skills
+- 调用: 未安装，收藏备查
+
 ### [lemomo-ai/lemo-opuscar（代码化电影风格工具箱）](cards/external-collection/lemomo-ai-lemo-opuscar.md)
 
 - 一句话: 给 Claude Code 的代码化电影风格工具箱：66 套开箱即用的影片风格，也可自定风格，2 个 SKILL.md。
@@ -3982,6 +4062,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/magnus919/agent-skills
+- 调用: 未安装，收藏备查
+
+### [majiayu000/claude-skill-registry（Claude 技能注册表）](cards/external-collection/majiayu000-claude-skill-registry.md)
+
+- 一句话: 可搜索的 Claude Code 技能目录，带来源链接指南与生成的注册表产物；树查截断（truncated），截断部分内已有 33,551 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/majiayu000/claude-skill-registry
 - 调用: 未安装，收藏备查
 
 ### [manalens/game-marketing-skills（独立游戏营销技能集）](cards/external-collection/manalens-game-marketing-skills.md)
@@ -4120,6 +4208,14 @@
 - 位置: https://github.com/mileson/chaojifeng-video-design
 - 调用: 「用 chaojifeng-video-design 做一期关于 XX 的概念知识科普视频」
 
+### [miqdadbadjuber/anti-slop（去 AI 味规则技能集）](cards/external-collection/miqdadbadjuber-anti-slop.md)
+
+- 一句话: 给编码 agent 的去 AI 味规则：过滤千篇一律的 AI 生成 UI、文案与代码，共 7 个 SKILL.md（antislop 主技能 + code/copywriting/human/layoutmobile/pixel/ui）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/miqdadbadjuber/anti-slop
+- 调用: 未安装，收藏备查
+
 ### [mitsuhiko/gh-issue-sync（GitHub Issue 本地同步工具技能）](cards/external-collection/mitsuhiko-gh-issue-sync.md)
 
 - 一句话: 在本地处理 GitHub issue 的同步工具，附 1 个同名 agent 技能。
@@ -4199,6 +4295,14 @@
 - 许可: 见上游仓库
 - 位置: https://github.com/jasonbitsmith/muse-skills （本地克隆在个人档案馆「外部收藏」分区）
 - 调用: 「在外部收藏里找 XX 用法」
+
+### [mutonby/openshorts（长视频转竖屏短片）](cards/external-collection/mutonby-openshorts.md)
+
+- 一句话: 开源 AI 切片工具：把长视频切成 9:16 竖屏短片，AI 找高光时刻、人脸跟踪、字幕，附 2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/mutonby/openshorts
+- 调用: 未安装，收藏备查
 
 ### [muzbox1973/arcade-rom-3d-remaster（自有街机 ROM 转 Three.js 3D 重制）](cards/external-collection/muzbox1973-arcade-rom-3d-remaster.md)
 
@@ -5272,6 +5376,14 @@
 - 位置: https://github.com/thedotmack/claude-mem
 - 调用: 未安装，收藏备查
 
+### [threerocks/article2media（文章一键转多平台媒体）](cards/external-collection/threerocks-article2media.md)
+
+- 一句话: 把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频，21 套主题、自动验收、零 npm 依赖，共 11 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/threerocks/article2media
+- 调用: 未安装，收藏备查
+
 ### [timeqx/Be4fter（本地项目记忆技能）](cards/external-collection/timeqx-be4fter.md)
 
 - 一句话: AI 编码 agent 的本地项目记忆单技能：交接任务、续写上下文，换会话不断档。
@@ -5326,6 +5438,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/tt-a1i/archify
+- 调用: 未安装，收藏备查
+
+### [tw93/Waza（工程习惯技能集）](cards/external-collection/tw93-waza.md)
+
+- 一句话: 把你已经懂的工程习惯变成 Claude Code、Codex、Cursor 能跑的技能：check/health/hunt/learn/read/think/ui/write 8 个，树内 16 个 SKILL.md 含插件复本。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/tw93/Waza
 - 调用: 未安装，收藏备查
 
 ### [ueberdosis/tiptap（Tiptap 编辑器集成技能）](cards/external-collection/ueberdosis-tiptap.md)
@@ -5638,6 +5758,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/zenstory-ai/oh-story-claudecode
+- 调用: 未安装，收藏备查
+
+### [zenstory-ai/video-recap-skills（AI 视频解说技能包）](cards/external-collection/zenstory-ai-video-recap-skills.md)
+
+- 一句话: AI 视频解说 Agent 技能包：自动切镜、看画面写解说词、配音混音合成成片，可导出剪映/CapCut 草稿，无需 GPU，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/zenstory-ai/video-recap-skills
 - 调用: 未安装，收藏备查
 
 ### [zhanghao123vip/ai-manju-skills（21 题材 AI 漫剧全流程技能）](cards/external-collection/zhanghao123vip-ai-manju-skills.md)
