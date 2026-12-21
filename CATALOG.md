@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 723 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 737 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -278,6 +278,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/ApolloMonasa/contest-solver
+- 调用: 未安装，收藏备查
+
+### [Ar9av/obsidian-wiki（Obsidian 数字大脑技能集）](cards/external-collection/ar9av-obsidian-wiki.md)
+
+- 一句话: 让 agent 用 Obsidian wiki 构建与维护数字大脑的记忆系统框架，树内 42 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Ar9av/obsidian-wiki
 - 调用: 未安装，收藏备查
 
 ### [AspireSpartan/spirit-of-fire-sdd（Halo Wars 主题规格驱动开发技能包）](cards/external-collection/aspirespartan-spirit-of-fire-sdd.md)
@@ -798,6 +806,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/Illyism/seo-skills
+- 调用: 未安装，收藏备查
+
+### [Intelfy-Co/virality-skills（游戏点击率技能）](cards/external-collection/intelfy-co-virality-skills.md)
+
+- 一句话: 做让人想点开的游戏的 agent 技能，基于 Intelfy 免费游戏数据 API，首批面向 Roblox 缩略图与图标，4 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Intelfy-Co/virality-skills
 - 调用: 未安装，收藏备查
 
 ### [JDhruv14/line-art-animation（线条动画技能）](cards/external-collection/jdhruv14-line-art-animation.md)
@@ -1760,6 +1776,14 @@
 - 位置: https://github.com/YoussTech-Gn/Provenia
 - 调用: 未安装，收藏备查
 
+### [YuLab-SMU/Rho（人与 Agent 的数据工作区）](cards/external-collection/yulab-smu-rho.md)
+
+- 一句话: 人与 agent 共用的数据工作区：在数据里发现问题、用结果检验解释，树内 11 个 SKILL.md（含 WorkBuddy 适配复本 1 个）。
+- 来源: 外部
+- 许可: AGPL-3.0
+- 位置: https://github.com/YuLab-SMU/Rho
+- 调用: 未安装，收藏备查
+
 ### [Yvson/my-skills（可复用 Agent 技能集）](cards/external-collection/yvson-my-skills.md)
 
 - 一句话: 可复用 Agent 技能集：树内 48 个 SKILL.md（行动项、ADR、API 文档、bug 报告、changelog、代码评审等）。
@@ -1864,6 +1888,14 @@
 - 位置: https://github.com/ahmedmostafa147/whiteboard-lesson
 - 调用: 未安装，收藏备查
 
+### [ahundt/autorun（让 AI 持续运行的插件技能集）](cards/external-collection/ahundt-autorun.md)
+
+- 一句话: Claude Code / Codex 插件与 Gemini CLI 扩展：让 AI 持续运行、保数据安全、更好规划直到任务完成，树内 23 个 SKILL.md（含内部维护技能）。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明 SPDX）
+- 位置: https://github.com/ahundt/autorun
+- 调用: 未安装，收藏备查
+
 ### [aicodedecode/awesome-muse-skills（Muse 技能聚合目录）](cards/external-collection/aicodedecode-awesome-muse-skills.md)
 
 - 一句话: 面向 Meta Muse 个人助手的社区技能目录：自称收录 2,384 个 agent 技能、经安全审查、免费可用，树内 3,494 个 SKILL.md 均为导入的第三方技能。
@@ -1886,6 +1918,14 @@
 - 来源: 外部
 - 许可: 未标注
 - 位置: https://github.com/aiskillstore/marketplace
+- 调用: 未安装，收藏备查
+
+### [aivanelabs/ai-rpa（浏览器与桌面任务录制回放）](cards/external-collection/aivanelabs-ai-rpa.md)
+
+- 一句话: 给 AI agent 的录制与回放：录一次浏览器或桌面任务，让 Claude Code / Codex / Cursor 回放，RPA 技能加 MCP，树内 5 个 SKILL.md 含复本。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/aivanelabs/ai-rpa
 - 调用: 未安装，收藏备查
 
 ### [akiiwa-games/AgentCompass（多 agent 任务路由器）](cards/external-collection/akiiwa-games-agentcompass.md)
@@ -2352,6 +2392,14 @@
 - 位置: https://github.com/brycewang-stanford/Paper-WorkFlow
 - 调用: 未安装，收藏备查
 
+### [c2g-dev/city2graph（地理空间关系转图单技能）](cards/external-collection/c2g-dev-city2graph.md)
+
+- 一句话: 把地理空间关系转成图，用于图神经网络与空间网络分析，仓内附带 1 个 SKILL.md（skills/city2graph）。
+- 来源: 外部
+- 许可: BSD-3-Clause
+- 位置: https://github.com/c2g-dev/city2graph
+- 调用: 未安装，收藏备查
+
 ### [cardene777/agent-shuriken（Claude Code 谨慎插件集）](cards/external-collection/cardene777-agent-shuriken.md)
 
 - 一句话: 给 Claude Code、Codex 等编码 agent 的谨慎插件集：账号清理、对比报告、图表组合、文档发布、EVM 合约开发等 39 个技能。
@@ -2808,6 +2856,14 @@
 - 位置: https://github.com/e2e-inc/e2e
 - 调用: 未安装，收藏备查
 
+### [eduair94/cambio-uruguay（乌拉圭价格与汇率技能）](cards/external-collection/eduair94-cambio-uruguay.md)
+
+- 一句话: 乌拉圭汇率、租房、二手车与价格查询：公开 API、远程 MCP 与 Agent Skill，树内 3 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/eduair94/cambio-uruguay
+- 调用: 未安装，收藏备查
+
 ### [egguy886/h3-drama-kit（MiniMax H3 AI 短剧全流程技能）](cards/external-collection/egguy886-h3-drama-kit.md)
 
 - 一句话: 端到端 AI 短剧流水线技能：剧本→素材→分镜提示词→质检→AutoDL 生成→审片→后期，从 60 集实战生产里提炼的方法，根目录 1 个 SKILL.md。
@@ -2934,6 +2990,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/eugenelim/agent-ready-repo
+- 调用: 未安装，收藏备查
+
+### [eust-w/open-robotics-plugin（机器人 Agent 技能集）](cards/external-collection/eust-w-open-robotics-plugin.md)
+
+- 一句话: 机器人 agent 技能（MuJoCo、感知、规划、sim2real、bring-up），简介称改编自 google-deepmind 的机器人插件，27 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/eust-w/open-robotics-plugin
 - 调用: 未安装，收藏备查
 
 ### [everyinfra/seo-skills（全球 SEO/GEO 技能）](cards/external-collection/everyinfra-seo-skills.md)
@@ -3416,6 +3480,14 @@
 - 位置: https://github.com/hany202507/finance-ai-skills
 - 调用: 未安装，收藏备查
 
+### [haoming-luo/agentfem（AI 原生有限元平台）](cards/external-collection/haoming-luo-agentfem.md)
+
+- 一句话: AI 原生开源有限元平台，连接工程、计算、数据与 AI，附带 2 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/haoming-luo/agentfem
+- 调用: 未安装，收藏备查
+
 ### [hariharanvisves/indian-market-skills（印度市场技能集）](cards/external-collection/hariharanvisves-indian-market-skills.md)
 
 - 一句话: 面向印度市场的 agent 技能与评审 agent：资本利得税、个税申报、F&O、NSE 数据、回测与券商 API，共 22 个 SKILL.md。
@@ -3566,6 +3638,14 @@
 - 来源: 外部
 - 许可: CC-BY-4.0
 - 位置: https://github.com/ikaijua/Awesome-AITools
+- 调用: 未安装，收藏备查
+
+### [indie-dev-kevin/build-software（可维护软件构建技能）](cards/external-collection/indie-dev-kevin-build-software.md)
+
+- 一句话: 《用 AI 构建可维护软件》指南的配套仓：需求、设计、执行、验收四阶段 Claude Code 技能，树内 5 个 SKILL.md 含 1 个旧版复本。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/indie-dev-kevin/build-software
 - 调用: 未安装，收藏备查
 
 ### [inkatze/planwright（规格驱动开发自动驾驶）](cards/external-collection/inkatze-planwright.md)
@@ -3758,6 +3838,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/kanfu-panda/pdlc-skills
+- 调用: 未安装，收藏备查
+
+### [kanghelyu/dsh-deepseek-flow（DeepSeek Harness 工作流编辑器）](cards/external-collection/kanghelyu-dsh-deepseek-flow.md)
+
+- 一句话: DeepSeek Harness 的可视化 Markdown 工作流编辑器：Markdown 驱动实时执行、内置 RSI 改写与版本管理，1 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明 SPDX）
+- 位置: https://github.com/kanghelyu/dsh-deepseek-flow
 - 调用: 未安装，收藏备查
 
 ### [kaomei/explainer-video（复刻爆款讲解视频风格单技能）](cards/external-collection/kaomei-explainer-video.md)
@@ -5000,6 +5088,14 @@
 - 位置: https://github.com/runxhq/runx
 - 调用: 未安装，收藏备查
 
+### [ryanduguid/australian-accounting-skills（澳洲会计技能集）](cards/external-collection/ryanduguid-australian-accounting-skills.md)
+
+- 一句话: 给澳洲会计的 130 个 agent 技能：BAS、月结、工资、FBT、Division 7A 与信托等工作底稿，树内 130 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/ryanduguid/australian-accounting-skills
+- 调用: 未安装，收藏备查
+
 ### [sageadvicellc/bowerloom（Harness 与 Agent 环境管理）](cards/external-collection/sageadvicellc-bowerloom.md)
 
 - 一句话: 用 CLI + App 管 harness 与 agent 环境：工厂式交付四件套（接单、交付、交接、评审）加 wiki-keeper 笔记技能与 labs-to-blog 配方，共 12 个 SKILL.md。
@@ -5198,6 +5294,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/silverstein/minutes
+- 调用: 未安装，收藏备查
+
+### [sinkytiger/day-trader-skill-kr（韩国股票日内交易检查）](cards/external-collection/sinkytiger-day-trader-skill-kr.md)
+
+- 一句话: 买入前检查一笔韩国股票（KOSPI/KOSDAQ）日内交易：先定止损与目标、万次回放、按最大风险定仓位，17 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/sinkytiger/day-trader-skill-kr
 - 调用: 未安装，收藏备查
 
 ### [skeptrunedev/call4me（编码 agent 打电话）](cards/external-collection/skeptrunedev-call4me.md)
@@ -5518,6 +5622,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/vercel-labs/skills
+- 调用: 未安装，收藏备查
+
+### [verri0129-png/agent-skills（prune-my-md 指令文件修剪）](cards/external-collection/verri0129-png-agent-skills.md)
+
+- 一句话: 可复用 Agent Skills 集，目前 1 个 SKILL.md（prune-my-md）：审计并修剪常驻加载的 AI 指令与记忆文件，先备份、给 diff、批准后才写。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/verri0129-png/agent-skills
 - 调用: 未安装，收藏备查
 
 ### [vibe-motion/sound（视频音效技能）](cards/external-collection/vibe-motion-sound.md)
