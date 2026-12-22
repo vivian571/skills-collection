@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 737 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 751 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -118,6 +118,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/23blocks-OS/ai-maestro
+- 调用: 未安装，收藏备查
+
+### [7etsuo/banger（Suno 热歌写作单技能）](cards/external-collection/7etsuo-banger.md)
+
+- 一句话: 给 Suno 写热歌的单技能：钩子优先的歌词、经验证的风格提示词与专家设置，1 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/7etsuo/banger
 - 调用: 未安装，收藏备查
 
 ### [ADRenaline-Suite/plugin-documentation（文档写作插件）](cards/external-collection/adrenaline-suite-plugin-documentation.md)
@@ -254,6 +262,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/AgriciDaniel/claude-seo
+- 调用: 未安装，收藏备查
+
+### [AgriciDaniel/prompting-master-brain（提示词工程大脑单技能）](cards/external-collection/agricidaniel-prompting-master-brain.md)
+
+- 一句话: 免费提示词工程大脑：带来源的打法、提示词模板、迁移清单与评测量规，根目录 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/AgriciDaniel/prompting-master-brain
 - 调用: 未安装，收藏备查
 
 ### [AlexjComeau/marmalade（开源 AEO / GEO 替代品技能）](cards/external-collection/alexjcomeau-marmalade.md)
@@ -406,6 +422,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/CTO-DRS/design-arsenal
+- 调用: 未安装，收藏备查
+
+### [Carm1ne6/quant-strategies（量化交易手册技能集）](cards/external-collection/carm1ne6-quant-strategies.md)
+
+- 一句话: 量化交易手册：14 套机构公开策略、10 个基于 SEC 13F 与 CFTC 数据的 bot、10 个交易台，树内 34 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Carm1ne6/quant-strategies
 - 调用: 未安装，收藏备查
 
 ### [CathyErer/frog-and-toad-studio（按章节生成教学材料）](cards/external-collection/cathyerer-frog-and-toad-studio.md)
@@ -976,6 +1000,14 @@
 - 位置: https://github.com/JuneYaooo/rea-video（本地安装：~/workspace/custom-skills/local-rea-video/）
 - 调用: 未安装，收藏备查
 
+### [Justin-sky/experience-engine-skill（游戏设计宪法单技能）](cards/external-collection/justin-sky-experience-engine-skill.md)
+
+- 一句话: 源自《体验引擎》的游戏设计宪法单技能：给后游戏开发时代的 AI agent 一套设计准则，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Justin-sky/experience-engine-skill
+- 调用: 未安装，收藏备查
+
 ### [Jzrmanzano/panelready（评审小组准备技能集）](cards/external-collection/jzrmanzano-panelready.md)
 
 - 一句话: 评审小组准备技能集 6 个：从 intake 到 slides 与演练，走完一次 panel 筹备。
@@ -1104,6 +1136,14 @@
 - 位置: https://github.com/Leonxlnx/taste-skill
 - 调用: 未安装，收藏备查
 
+### [Light5566/claude-lightkeeper（代码知识地图技能）](cards/external-collection/light5566-claude-lightkeeper.md)
+
+- 一句话: Lightkeeper：给代码库维护一张活的知识地图，agent 改代码前先读、停下前更新，共 4 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Light5566/claude-lightkeeper
+- 调用: 未安装，收藏备查
+
 ### [LinklyAI/best-skills（Agent 技能 Top 100 日榜）](cards/external-collection/linklyai-best-skills.md)
 
 - 一句话: 跨平台的 Agent 技能排行榜单技能：每日更新的 Top 100 榜单（安装量、涨势、社媒热度、官方榜等），只推荐与比对、不安装，根目录 1 个 SKILL.md。
@@ -1198,6 +1238,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Mingo07-dev/Clean_your_phone
+- 调用: 未安装，收藏备查
+
+### [MiniH3/video-skills（一张图做视频技能集）](cards/external-collection/minih3-video-skills.md)
+
+- 一句话: MiniH3 视频技能集：一张照片做第一条视频，含广告钩子、产品图、分镜、复刻等 8 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/MiniH3/video-skills
 - 调用: 未安装，收藏备查
 
 ### [Moh4696/cinematic-skill（纯代码叙事电影技能）](cards/external-collection/moh4696-cinematic-skill.md)
@@ -3032,6 +3080,14 @@
 - 位置: https://github.com/fahniazz/claude-shorts-skills
 - 调用: 未安装，收藏备查
 
+### [fahniazz/shorts-studio-skills（竖屏短片工作室技能）](cards/external-collection/fahniazz-shorts-studio-skills.md)
+
+- 一句话: 做竖屏短片的技能集：3D 动画、Minecraft 故事、逐词同步字幕，走 Remotion 与 three.js，共 4 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/fahniazz/shorts-studio-skills
+- 调用: 未安装，收藏备查
+
 ### [fcakyon/claude-codex-settings（Claude Code / Codex 配置与插件集）](cards/external-collection/fcakyon-claude-codex-settings.md)
 
 - 一句话: 久经实战的 Claude Code、OpenAI Codex、Cursor 配置、插件、hooks 与 agents，支持 Kimi、MiniMax、GLM API，树内 153 个 SKILL.md。
@@ -3342,6 +3398,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/greensock/gsap-skills
+- 调用: 未安装，收藏备查
+
+### [grimesprg/Paper-Review-And-Digest（论文评审与摘要双技能）](cards/external-collection/grimesprg-paper-review-and-digest.md)
+
+- 一句话: 读一篇论文的两个技能：确定性 GRADE 评审加 CrossRef 核查、内容摘要，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/grimesprg/Paper-Review-And-Digest
 - 调用: 未安装，收藏备查
 
 ### [guaikei/douyin-reply（抖音评论回复数据技能）](cards/external-collection/guaikei-douyin-reply.md)
@@ -3920,6 +3984,14 @@
 - 位置: https://github.com/kerfnotes/skills
 - 调用: 未安装，收藏备查
 
+### [kevin-2023-code/job-agent（求职 Agent 技能集）](cards/external-collection/kevin-2023-code-job-agent.md)
+
+- 一句话: 开源求职技能集：岗位打分、简历定制、申请填写（到提交前）、跟踪与面试准备，树内 59 个 SKILL.md 含多 harness 复本。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/kevin-2023-code/job-agent
+- 调用: 未安装，收藏备查
+
 ### [kinti/a11y-toolkit（AI 编码 agent 无障碍层）](cards/external-collection/kinti-a11y-toolkit.md)
 
 - 一句话: 给 AI 编码 agent 的无障碍层：按 WCAG 2.2 做静态与渲染后审计，单技能。
@@ -4062,6 +4134,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/leopard627/fire-your-seo-agency
+- 调用: 未安装，收藏备查
+
+### [leozanee/kinetic2d-skill（单图转 2.5D 绑骨模型单技能）](cards/external-collection/leozanee-kinetic2d-skill.md)
+
+- 一句话: 把单张角色图自动拆层绑骨成 2.5D Live2D 风格模型与 Cubism 就绪 PSD，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/leozanee/kinetic2d-skill
 - 调用: 未安装，收藏备查
 
 ### [linxie654-netizen/Robot-Skills（ABB 机器人编程技能）](cards/external-collection/linxie654-netizen-robot-skills.md)
@@ -4976,6 +5056,14 @@
 - 位置: https://github.com/remotion-dev/remotion
 - 调用: 未安装，收藏备查
 
+### [renky1025/agent-skills（契约式生产级技能库）](cards/external-collection/renky1025-agent-skills.md)
+
+- 一句话: 生产级 Agent 技能库：30+ 标准化、契约式技能，覆盖内容创作、多媒体、代码评审与知识库，树内 34 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/renky1025/agent-skills
+- 调用: 未安装，收藏备查
+
 ### [resonatingloop/repository-continuity-skills（仓库连续性技能）](cards/external-collection/resonatingloop-repository-continuity-skills.md)
 
 - 一句话: 仓库连续性 agent 技能与文档工具包：状态机式工作流，执行前强制先捕获意图并冻结，单技能。
@@ -5320,6 +5408,14 @@
 - 位置: https://github.com/skill-smith/wordsmith
 - 调用: 未安装，收藏备查
 
+### [skillland-io/skills（SKILL.md 校验修复技能）](cards/external-collection/skillland-io-skills.md)
+
+- 一句话: 用 Skillland 校验器验证、修复、构建 SKILL.md 文件的技能，3 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/skillland-io/skills
+- 调用: 未安装，收藏备查
+
 ### [skrodahl/delegate-to-local（本地模型写代码）](cards/external-collection/skrodahl-delegate-to-local.md)
 
 - 一句话: Claude 负责规划和评审，本地模型负责写代码的分工技能，1 个 SKILL.md。
@@ -5430,6 +5526,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/sybil-solutions/skill-distill
+- 调用: 未安装，收藏备查
+
+### [systemoperators/claude-plugins（个人数据插件技能集）](cards/external-collection/systemoperators-claude-plugins.md)
+
+- 一句话: System Operator 的 Claude Code 插件集（alto.index、tinydot 等），树内 280 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/systemoperators/claude-plugins
 - 调用: 未安装，收藏备查
 
 ### [tadshino/free-model-rotation-skill-for-ai-agents（免费模型轮换运维单技能）](cards/external-collection/tadshino-free-model-rotation-skill-for-ai-agents.md)
@@ -5782,6 +5886,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/yan-labs/yan-skills
+- 调用: 未安装，收藏备查
+
+### [yangchenghan2515/paper-snowball-no-s2（无 S2 文献滚雪球单技能）](cards/external-collection/yangchenghan2515-paper-snowball-no-s2.md)
+
+- 一句话: 不用 Semantic Scholar API 的文献滚雪球单技能：走 OpenAlex 加本地 SPECTER2，根目录 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/yangchenghan2515/paper-snowball-no-s2
 - 调用: 未安装，收藏备查
 
 ### [ydmitry/skill-finder（找技能的技能）](cards/external-collection/ydmitry-skill-finder.md)
