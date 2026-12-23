@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 751 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 765 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -456,6 +456,14 @@
 - 位置: https://github.com/ChanMeng666/archlang
 - 调用: 未安装，收藏备查
 
+### [ChanMeng666/chanmeng-linkedin-post（LinkedIn 与 X 发帖单技能）](cards/external-collection/chanmeng666-chanmeng-linkedin-post.md)
+
+- 一句话: 把一个想法变成符合个人品牌调性的 LinkedIn 与 X 帖子的单技能，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ChanMeng666/chanmeng-linkedin-post
+- 调用: 未安装，收藏备查
+
 ### [ChaseSunstrom/sampo（通用 agent 插件技能集）](cards/external-collection/chasesunstrom-sampo.md)
 
 - 一句话: 通用 agent 插件技能集：头脑风暴、捕获、调试测试、设计提取、诊断等，共 24 个 SKILL.md。
@@ -470,6 +478,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/ChromeDevTools/chrome-devtools-mcp
+- 调用: 未安装，收藏备查
+
+### [CodandoTV/awesome-ai-coding-assistants-playbook（AI 编码助手配置清单）](cards/external-collection/codandotv-awesome-ai-coding-assistants-playbook.md)
+
+- 一句话: 清单型 playbook：集中索引各 AI 编码助手的 skills、指令、提示词、agents、规则与 SDD 工具配置参考，树内另有 1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（仓库未声明许可）
+- 位置: https://github.com/CodandoTV/awesome-ai-coding-assistants-playbook
 - 调用: 未安装，收藏备查
 
 ### [Codewithaiyan/reforge-mcp（代码库分析 MCP 技能）](cards/external-collection/codewithaiyan-reforge-mcp.md)
@@ -534,6 +550,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/DannyQuick/kiko-public-skills
+- 调用: 未安装，收藏备查
+
+### [DattaDhebe/ape（Agent 提示工程单技能）](cards/external-collection/dattadhebe-ape.md)
+
+- 一句话: APE（Agent Prompt Engineer）：一次配好编码 agent、用大白话提改动、按正确结果计量 token 成本，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/DattaDhebe/ape
 - 调用: 未安装，收藏备查
 
 ### [DeadInternetStudios/100x-engineer-skill（100x 工程师技能）](cards/external-collection/deadinternetstudios-100x-engineer-skill.md)
@@ -1080,12 +1104,28 @@
 - 位置: https://github.com/Kinprove/genealogy-research-recipes
 - 调用: 未安装，收藏备查
 
+### [Kitful/seo-skills（SEO 文章技能集）](cards/external-collection/kitful-seo-skills.md)
+
+- 一句话: 不显 AI 味的 SEO 文章、站内 SEO、店铺与产品营销免费技能集，22 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Kitful/seo-skills
+- 调用: 未安装，收藏备查
+
 ### [KnowifyLab/Understand-Anything（代码知识图谱技能集）](cards/external-collection/knowifylab-understand-anything.md)
 
 - 一句话: 把任意代码变成可探索、搜索、提问的交互式知识图谱，含理解、对话、差异、领域、讲解、入职等 10 个技能。
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/KnowifyLab/Understand-Anything
+- 调用: 未安装，收藏备查
+
+### [Krocean/PPHTML-BD（PPT 内嵌活网页单技能）](cards/external-collection/krocean-pphtml-bd.md)
+
+- 一句话: HTML-in-PPT：让真实网页在 PowerPoint 放映时活着运行的单技能，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Krocean/PPHTML-BD
 - 调用: 未安装，收藏备查
 
 ### [Kulaxyz/self-learning-skills（会话最优路径沉淀）](cards/external-collection/kulaxyz-self-learning-skills.md)
@@ -1190,6 +1230,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/MSKazemi/reachweaver
+- 调用: 未安装，收藏备查
+
+### [Mazensf/khatat-skill（多模型分工规划单技能）](cards/external-collection/mazensf-khatat-skill.md)
+
+- 一句话: 用 Opus 做规划、把活拆给 Haiku / Sonnet / Opus 分工执行的单技能，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Mazensf/khatat-skill
 - 调用: 未安装，收藏备查
 
 ### [MetcalfSolutions/Satori（AI 智慧单技能）](cards/external-collection/metcalfsolutions-satori.md)
@@ -1678,6 +1726,14 @@
 - 来源: 外部
 - 许可: NOASSERTION
 - 位置: https://github.com/TACTlancer/tact-profile
+- 调用: 未安装，收藏备查
+
+### [Tamircohen28/tamirs-superpowers（可移植 Agent 工具包）](cards/external-collection/tamircohen28-tamirs-superpowers.md)
+
+- 一句话: 可移植 agent 工具包：自述 30 个技能、10 个专家 agent、工作树 hooks 与 MCP 桩，树内 44 个 SKILL.md（含多平台复本）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Tamircohen28/tamirs-superpowers
 - 调用: 未安装，收藏备查
 
 ### [TerminallyLazy/Tree-Ring-Memory（本地优先的 Agent 记忆生命周期）](cards/external-collection/terminallylazy-tree-ring-memory.md)
@@ -3640,6 +3696,14 @@
 - 位置: https://github.com/hfadhlullah/kaizen
 - 调用: 未安装，收藏备查
 
+### [hi-harness/hi-harness（个人 Agent Harness）](cards/external-collection/hi-harness-hi-harness.md)
+
+- 一句话: 把 harness 变成记得你的目标、主动跟进的个人 agent，树内 5 个 SKILL.md（含目标与主题构建等内置技能）。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/hi-harness/hi-harness
+- 调用: 未安装，收藏备查
+
 ### [hieuday88/claude-image（Antigravity CLI 出图技能）](cards/external-collection/hieuday88-claude-image.md)
 
 - 一句话: Claude Code 出图技能：经 Antigravity CLI（agy）调用 Google 的 Gemini 图像模型出图，不用付费 API key。
@@ -4198,6 +4262,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/luizguilherme5/claude-delegation-skills
+- 调用: 未安装，收藏备查
+
+### [lumpen-mya/claude-handoff（省 token 插件技能）](cards/external-collection/lumpen-mya-claude-handoff.md)
+
+- 一句话: save-my-tokens：未用工具不预载、工具结果保持精简以压低 token 成本的插件技能，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/lumpen-mya/claude-handoff
 - 调用: 未安装，收藏备查
 
 ### [luxmanbhattarai/SkillForge（277 技能通用技能库）](cards/external-collection/luxmanbhattarai-skillforge.md)
@@ -4928,6 +5000,14 @@
 - 位置: https://github.com/pingdotgg/t3code
 - 调用: 未安装，收藏备查
 
+### [pkid9212/pixelbanana-skills（像素画与精灵图技能集）](cards/external-collection/pkid9212-pixelbanana-skills.md)
+
+- 一句话: 用 Nano Banana（Gemini）做精确尺寸像素画与精灵图的技能集，树内 4 个 SKILL.md（含 Codex 适配复本）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/pkid9212/pixelbanana-skills
+- 调用: 未安装，收藏备查
+
 ### [pku2319/project-template（新项目脚手架技能）](cards/external-collection/pku2319-project-template.md)
 
 - 一句话: 用 agent 技能创建新项目的脚手架：可交付技能 1 个，另带 1 个模板内安装技能复本。
@@ -5174,6 +5254,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/runxhq/runx
+- 调用: 未安装，收藏备查
+
+### [rxsklife/claude-security-skills（安全审查技能集）](cards/external-collection/rxsklife-claude-security-skills.md)
+
+- 一句话: 8 个只读、证据优先的安全技能：代码安全审查、全仓审计、密钥扫描、Supabase RLS、OWASP LLM 等，8 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/rxsklife/claude-security-skills
 - 调用: 未安装，收藏备查
 
 ### [ryanduguid/australian-accounting-skills（澳洲会计技能集）](cards/external-collection/ryanduguid-australian-accounting-skills.md)
@@ -5880,6 +5968,14 @@
 - 位置: https://github.com/xikhar/pixelcore
 - 调用: 未安装，收藏备查
 
+### [xingkongliang/skills-manager（技能管理桌面应用）](cards/external-collection/xingkongliang-skills-manager.md)
+
+- 一句话: 跨 50+ 编码工具管理、同步与组织 AI agent 技能的轻量桌面应用，树内 1 个 SKILL.md（manage-skills）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/xingkongliang/skills-manager
+- 调用: 未安装，收藏备查
+
 ### [yan-labs/yan-skills（Yan 的 Agent 技能集）](cards/external-collection/yan-labs-yan-skills.md)
 
 - 一句话: Yan 的 agent 技能合集：Google Trends SEO 工作流、AI 新闻、外链、博客、出图与 agent 编队，共 11 个 SKILL.md。
@@ -5960,6 +6056,14 @@
 - 位置: https://github.com/zanwei/design-dna
 - 调用: 未安装，收藏备查
 
+### [zayansalman/brew-secretary（V60 手冲咖啡单技能）](cards/external-collection/zayansalman-brew-secretary.md)
+
+- 一句话: 按你的磨豆机、水与豆子适配 V60 配方、一次只改一个变量迭代的单技能，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/zayansalman/brew-secretary
+- 调用: 未安装，收藏备查
+
 ### [zemul/wifi-optimizer（Wi-Fi 深度排查与优化技能）](cards/external-collection/zemul-wifi-optimizer.md)
 
 - 一句话: macOS/Windows 的 Wi-Fi 深度排查技能：只读诊断，定位信道、带宽、AWDL、VPN 等根因，给最小修复方案并前后复测，根目录 1 个 SKILL.md。
@@ -5982,6 +6086,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/zenstory-ai/oh-story-claudecode
+- 调用: 未安装，收藏备查
+
+### [zenstory-ai/oh-story（网文写作技能包）](cards/external-collection/zenstory-ai-oh-story.md)
+
+- 一句话: 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去 AI 味与封面生成，14 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/zenstory-ai/oh-story
 - 调用: 未安装，收藏备查
 
 ### [zenstory-ai/video-recap-skills（AI 视频解说技能包）](cards/external-collection/zenstory-ai-video-recap-skills.md)
