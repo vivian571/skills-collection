@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 765 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 778 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -568,6 +568,14 @@
 - 位置: https://github.com/DeadInternetStudios/100x-engineer-skill
 - 调用: 未安装，收藏备查
 
+### [DeadInternetStudios/unslop-godot（Godot 4 修复单技能）](cards/external-collection/deadinternetstudios-unslop-godot.md)
+
+- 一句话: 找 Godot 4 里坏掉的 GDScript 与场景连接，先在游戏副本里测修复再落地的单技能，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/DeadInternetStudios/unslop-godot
+- 调用: 未安装，收藏备查
+
 ### [DietrichGebert/ponytail（懒人程序员思维技能）](cards/external-collection/dietrichgebert-ponytail.md)
 
 - 一句话: 让 AI agent「像最懒的老程序员一样思考」——review/audit/debt/gain 四件套加主技能，共 13 个 SKILL.md。
@@ -670,6 +678,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Ekko237/imagegen-swarm
+- 调用: 未安装，收藏备查
+
+### [Eliot5566/paper-radar（每日 arXiv 论文雷达）](cards/external-collection/eliot5566-paper-radar.md)
+
+- 一句话: 每日论文雷达：读 arXiv 新论文、按大白话兴趣筛选并说明理由，附 MCP 服务器与 Claude Code/Codex 技能，共 4 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Eliot5566/paper-radar
 - 调用: 未安装，收藏备查
 
 ### [EminBudak/launch-film（产品启动视频技能）](cards/external-collection/eminbudak-launch-film.md)
@@ -782,6 +798,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/GoogleCloudPlatform/knowledge-compiler
+- 调用: 未安装，收藏备查
+
+### [Harrypatria/senior-fde（可追溯规格工程技能集）](cards/external-collection/harrypatria-senior-fde.md)
+
+- 一句话: 阻止编码 agent 幻觉式提前写码：以 BRD/SRD/UML 可追溯规格与受治理的 ERP 回写约束 MVP，树内 15 个 SKILL.md（简介自述 11 个）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Harrypatria/senior-fde
 - 调用: 未安装，收藏备查
 
 ### [Hasan-Laraib/Mirofy（带出处引用的仓库结构图）](cards/external-collection/hasan-laraib-mirofy.md)
@@ -1110,6 +1134,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Kitful/seo-skills
+- 调用: 未安装，收藏备查
+
+### [Knowasiak/alumnider（大学知名校友检索单技能）](cards/external-collection/knowasiak-alumnider.md)
+
+- 一句话: 检索全球大学知名校友的现职、资历、所在地与公开联系方式，每条带来源，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Knowasiak/alumnider
 - 调用: 未安装，收藏备查
 
 ### [KnowifyLab/Understand-Anything（代码知识图谱技能集）](cards/external-collection/knowifylab-understand-anything.md)
@@ -1752,6 +1784,22 @@
 - 位置: https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills
 - 调用: 未安装，收藏备查
 
+### [TiElixir/blender-anything（手机拍实景转 Blender 单技能）](cards/external-collection/tielixir-blender-anything.md)
+
+- 一句话: 手机拍一个地方、按真实尺寸回到 Blender 的单技能：先测量、把猜测标注出来，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/TiElixir/blender-anything
+- 调用: 未安装，收藏备查
+
+### [Toadoum/ai-research-skill（AI 研究单技能）](cards/external-collection/toadoum-ai-research-skill.md)
+
+- 一句话: AI 研究单技能，根目录 1 个 SKILL.md；仓库简介为空，具体功能以仓内 SKILL.md 为准。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Toadoum/ai-research-skill
+- 调用: 未安装，收藏备查
+
 ### [UnderleveledBuilder/awesome-short-drama-skills（AI 短剧技能精选清单）](cards/external-collection/underleveledbuilder-awesome-short-drama-skills.md)
 
 - 一句话: 清单型合集：AI 短剧、漫剧技能包精选，覆盖剧本、改编、分镜与 Seedance / 可灵 / MiniMax 视频提示词，仓内附 1 个找技能的技能。
@@ -1902,6 +1950,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/Zaious/journal-atlas
+- 调用: 未安装，收藏备查
+
+### [ZeeMaicee/project-blueprint（项目蓝图单技能）](cards/external-collection/zeemaicee-project-blueprint.md)
+
+- 一句话: 可移植项目蓝图单技能：写代码前生成 14 份项目文档、AGENTS.md、21 份 vibe coding 包、分阶段计划与安全门，根目录 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ZeeMaicee/project-blueprint
 - 调用: 未安装，收藏备查
 
 ### [aaron-he-zhu/aaron-marketing-skills（120 个营销技能）](cards/external-collection/aaron-he-zhu-aaron-marketing-skills.md)
@@ -3272,6 +3328,14 @@
 - 位置: https://github.com/fortunto2/solo-factory
 - 调用: 未安装，收藏备查
 
+### [fournarin/claymation（黏土定格动画单技能）](cards/external-collection/fournarin-claymation.md)
+
+- 一句话: 用 three.js 做定格黏土场景、循环动画、网页与游戏的 agent 单技能，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/fournarin/claymation
+- 调用: 未安装，收藏备查
+
 ### [francosae/maneki-vfx（Godot 游戏特效技能）](cards/external-collection/francosae-maneki-vfx.md)
 
 - 一句话: Godot 4 游戏特效技能：用 JSON 写特效、编译成 GLSL，Godot 插件 + agent 技能一体，共 1 个 SKILL.md。
@@ -3854,6 +3918,14 @@
 - 来源: 外部
 - 许可: 见上游（API 标注 NOASSERTION）
 - 位置: https://github.com/jangtrinh/design-os-3d-blender
+- 调用: 未安装，收藏备查
+
+### [jarrodwatts/claude-hud（Claude Code 状态 HUD 插件）](cards/external-collection/jarrodwatts-claude-hud.md)
+
+- 一句话: Claude Code 插件：实时显示上下文用量、活跃工具、运行中 agent 与待办进度，附 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/jarrodwatts/claude-hud
 - 调用: 未安装，收藏备查
 
 ### [jek-bao-choo/productivity-plugins（效率插件集）](cards/external-collection/jek-bao-choo-productivity-plugins.md)
@@ -4440,6 +4512,14 @@
 - 位置: https://github.com/microsoft/azure-skills
 - 调用: 未安装，收藏备查
 
+### [mikezupper/modern-css-skill（现代原生 CSS 单技能）](cards/external-collection/mikezupper-modern-css-skill.md)
+
+- 一句话: 用现代平台原生 CSS 构建高性能 Web 界面的单技能，不靠 JS 技巧，根目录 SKILL.md。
+- 来源: 外部
+- 许可: CC-BY-4.0
+- 位置: https://github.com/mikezupper/modern-css-skill
+- 调用: 未安装，收藏备查
+
 ### [mileson/chaojifeng-video-design（超级峰的视频设计方法论）](cards/external-collection/mileson-chaojifeng-video-design.md)
 
 - 一句话: 面向 AI Agent 的视频设计方法论技能：从导演意图到分镜、声画节奏、制作与交付验收，覆盖知识讲解、产品演示、音乐视觉等 8 类视频任务。
@@ -4566,6 +4646,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/mvschwarz/openrig
+- 调用: 未安装，收藏备查
+
+### [nagisanzenin/nonhuman（Agent 优先编码模式单技能）](cards/external-collection/nagisanzenin-nonhuman.md)
+
+- 一句话: Agent 优先的编码模式单技能：简介自述省约 18% 计费 token，可交付 1 个 SKILL.md（树内另 1 个为 bench 对照臂）。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/nagisanzenin/nonhuman
 - 调用: 未安装，收藏备查
 
 ### [nainishshafi/developer-productivity-skills（开发者生产力技能）](cards/external-collection/nainishshafi-developer-productivity-skills.md)
@@ -5640,6 +5728,14 @@
 - 位置: https://github.com/tamnguyendinh/Anvien
 - 调用: 未安装，收藏备查
 
+### [taomatoi/dig-and-apply（经验库与简历定制单技能）](cards/external-collection/taomatoi-dig-and-apply.md)
+
+- 一句话: 建经验库、探索岗位、按已核实职位定制简历的求职单技能，根目录 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/taomatoi/dig-and-apply
+- 调用: 未安装，收藏备查
+
 ### [techhorizonlabs/gearlist（来源核查过的 MCP 与技能清单）](cards/external-collection/techhorizonlabs-gearlist.md)
 
 - 一句话: 来源核查过的 MCP 服务器、agent 技能与工具清单，附访问说明，6 个 SKILL.md。
@@ -5950,6 +6046,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/xezom-labs/xezom-web-accessibility
+- 调用: 未安装，收藏备查
+
+### [xiaoguo123456/qc-meteo（中国城市天气技能）](cards/external-collection/xiaoguo123456-qc-meteo.md)
+
+- 一句话: 免费中国城市天气（3577 城）、中央气象台实时预警与数值预报 API：零依赖 CLI / AI Skill / Remote MCP，2 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/xiaoguo123456/qc-meteo
 - 调用: 未安装，收藏备查
 
 ### [xikhar/papercraft（立体剪纸风游戏与动画技能）](cards/external-collection/xikhar-papercraft.md)
