@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 778 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 794 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -504,6 +504,14 @@
 - 位置: https://github.com/ComposioHQ/awesome-claude-skills
 - 调用: 未安装，收藏备查
 
+### [Correr-Zhou/code2image-master（想法转可编辑 artwork 技能）](cards/external-collection/correr-zhou-code2image-master.md)
+
+- 一句话: 打包成 Skill 的工具箱：让编码 agent 把想法转成高质量、可编辑的 artwork，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/Correr-Zhou/code2image-master
+- 调用: 未安装，收藏备查
+
 ### [Cotal-AI/Cotal（Agent 协同开放标准）](cards/external-collection/cotal-ai-cotal.md)
 
 - 一句话: 面向 agent 协同的开放标准与技能包，7 个 SKILL.md。
@@ -544,12 +552,28 @@
 - 位置: https://github.com/D0shi-Eng/AI-Engineering-Skills
 - 调用: 未安装，收藏备查
 
+### [Dankosik/cargo-modernize（Rust 版本现代化技能）](cards/external-collection/dankosik-cargo-modernize.md)
+
+- 一句话: 版本精确的 Rust 现代化知识目录加只读工作区扫描器（覆盖 Rust 1.64–1.100），核心技能 rust-modern-guidelines，树内共 10 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/Dankosik/cargo-modernize
+- 调用: 未安装，收藏备查
+
 ### [DannyQuick/kiko-public-skills（创作者营销技能）](cards/external-collection/dannyquick-kiko-public-skills.md)
 
 - 一句话: 创作者营销与增长技能 10 个：钩子分析、赞助定价、创作者背调、投稿审核、内容排期与简报撰写。
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/DannyQuick/kiko-public-skills
+- 调用: 未安装，收藏备查
+
+### [DanteboIz420/immersive-section-skill（参考图转 3D 滚动网页区块单技能）](cards/external-collection/danteboiz420-immersive-section-skill.md)
+
+- 一句话: 一张参考图加一个粗糙想法，转成 3D、滚动驱动的网站区块，1 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/DanteboIz420/immersive-section-skill
 - 调用: 未安装，收藏备查
 
 ### [DattaDhebe/ape（Agent 提示工程单技能）](cards/external-collection/dattadhebe-ape.md)
@@ -1184,6 +1208,14 @@
 - 位置: https://github.com/KylonAI/self-driving-crm
 - 调用: 未安装，收藏备查
 
+### [LambdaTest/embody（Agent 真机沙箱技能）](cards/external-collection/lambdatest-embody.md)
+
+- 一句话: Agent 沙箱产品附带技能：经一个 MCP 服务器给 agent 真 Mac（带 iOS 模拟器）、Linux 机器、Android 模拟器与真 iPhone/Android 手机，树内 5 个 SKILL.md 含多位置复本。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/LambdaTest/embody
+- 调用: 未安装，收藏备查
+
 ### [LemonFace0309/charles-skills（设计手艺与剪辑技能集）](cards/external-collection/lemonface0309-charles-skills.md)
 
 - 一句话: Claude Code 与 Codex 技能集：设计手艺、reel 剪辑、生活小工具，以及作者 reels 里的每个技能，共 29 个 SKILL.md。
@@ -1334,6 +1366,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Moh4696/cinematic-skill
+- 调用: 未安装，收藏备查
+
+### [Moh4696/inkworks-skill（工程图纸风交互式 3D 讲解页单技能）](cards/external-collection/moh4696-inkworks-skill.md)
+
+- 一句话: 把「它如何工作」做成工程图纸风格的交互式 3D 讲解页，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Moh4696/inkworks-skill
 - 调用: 未安装，收藏备查
 
 ### [Motionsites-AI/claude-skill（电影感落地页技能）](cards/external-collection/motionsites-ai-claude-skill.md)
@@ -1696,6 +1736,14 @@
 - 位置: https://github.com/SnailSploit/Claude-Red
 - 调用: 未安装，收藏备查
 
+### [Somiona/OpenVibeModel（四边面角色建模技能集）](cards/external-collection/somiona-openvibemodel.md)
+
+- 一句话: 配合 Blender 的四边面角色建模技能集，共 19 个：blockbench、体块雕刻、看板、身体与服装、贡献、核心、制造、硬表面、头脸、出图、Live2D、lookdev、四边面拓扑、设定图、审美与技术评审、绑定表演、教学与视觉调研。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Somiona/OpenVibeModel
+- 调用: 未安装，收藏备查
+
 ### [SpeakingColors/claude-skills（Studio 87 软件构建技能集）](cards/external-collection/speakingcolors-claude-skills.md)
 
 - 一句话: 作者为 Studio 87 软件自建的技能集：DAW 与音频制作、DJ、硬件、Linux、GitHub 与设计，共 71 个 SKILL.md。
@@ -1878,6 +1926,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/WenyuChiou/awesome-agentic-ai-zh
+- 调用: 未安装，收藏备查
+
+### [WinkLore/cartoon-shorts-kit（竖屏动画短片单技能）](cards/external-collection/winklore-cartoon-shorts-kit.md)
+
+- 一句话: 竖屏动画短片技能：扁平 2D 角色站在绘画感 3D 世界里，用 three.js + Remotion 制作，附示例场景、角色包与 PASS/FAIL 检查器，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/WinkLore/cartoon-shorts-kit
 - 调用: 未安装，收藏备查
 
 ### [WireCatLabs/claude-plugins（WireCat 办公 CLI 技能集）](cards/external-collection/wirecatlabs-claude-plugins.md)
@@ -2224,6 +2280,14 @@
 - 位置: https://github.com/andrew-babo/muse4ai
 - 调用: 未安装，收藏备查
 
+### [andyhuo520/ink-in-motion（万物入画·中国工艺微距短片单技能）](cards/external-collection/andyhuo520-ink-in-motion.md)
+
+- 一句话: 中国工艺微距短片技能：以水墨、瓷器、刺绣与剪纸入画，含 20 支案例和中英文指南，1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/andyhuo520/ink-in-motion
+- 调用: 未安装，收藏备查
+
 ### [anjotadena/asterweave（理解仓库、协调专家的 agent 技能集）](cards/external-collection/anjotadena-asterweave.md)
 
 - 一句话: 理解你的仓库、协调多个专家 agent 的技能集：规划、分析、实现、评审、提交 PR、复盘等，共 26 个 SKILL.md。
@@ -2310,6 +2374,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/assb-lab/github-issue-flow
+- 调用: 未安装，收藏备查
+
+### [augustoschndr/untitled-skills（无简介聚合型技能合集）](cards/external-collection/augustoschndr-untitled-skills.md)
+
+- 一句话: 仓库简介为空的聚合型技能合集：树内 72 个 SKILL.md，按路径覆盖 bot-skills 与 claude-skills 下 builder、content、design 等目录，逐个未验真。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/augustoschndr/untitled-skills
 - 调用: 未安装，收藏备查
 
 ### [avivsinai/agent-message-queue（本地 agent 间文件消息队列）](cards/external-collection/avivsinai-agent-message-queue.md)
@@ -2712,6 +2784,14 @@
 - 位置: https://github.com/coreyhaines31/marketingskills
 - 调用: 未安装，收藏备查
 
+### [craicoverflow/herdr-spec-kit（Herdr 规格驱动开发技能集）](cards/external-collection/craicoverflow-herdr-spec-kit.md)
+
+- 一句话: Herdr Core 里的规格驱动开发技能加按模型分级的任务运行器，共 7 个：build、config、idea-refine、plan、review、run、spec。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/craicoverflow/herdr-spec-kit
+- 调用: 未安装，收藏备查
+
 ### [criptogus/juridico-open（巴西法律技能）](cards/external-collection/criptogus-juridico-open.md)
 
 - 一句话: 巴西法律的版本化立法与开放技能：给法律 agent 与机器人用的可核查来源技能，共 9 个 SKILL.md。
@@ -2766,6 +2846,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/danjdewhurst/story-skills
+- 调用: 未安装，收藏备查
+
+### [dat1368/erl-zen（Erlang/OTP 写作与评审技能）](cards/external-collection/dat1368-erl-zen.md)
+
+- 一句话: Claude Code 插件：写与评审 Erlang/OTP 代码的技能与 hooks，共 2 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/dat1368/erl-zen
 - 调用: 未安装，收藏备查
 
 ### [data-x-api/skills（DataX API 数据技能集）](cards/external-collection/data-x-api-skills.md)
@@ -2998,6 +3086,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/driftproofhq/driftproof
+- 调用: 未安装，收藏备查
+
+### [ducquocai/quoc-studio（Agent 自测自审技能集）](cards/external-collection/ducquocai-quoc-studio.md)
+
+- 一句话: 不用盯着 AI 干活：它先自测、自审再交付，面向 Claude Code、Codex 与 OpenCode，共 45 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ducquocai/quoc-studio
 - 调用: 未安装，收藏备查
 
 ### [e1dred/agent-skills（桌面应用驱动技能）](cards/external-collection/e1dred-agent-skills.md)
@@ -4512,6 +4608,14 @@
 - 位置: https://github.com/microsoft/azure-skills
 - 调用: 未安装，收藏备查
 
+### [mikaozhao-dot/hardfence（确定性护栏与 MCP 省 token 技能集）](cards/external-collection/mikaozhao-dot-hardfence.md)
+
+- 一句话: 确定性、零 token 的编码 agent 护栏加 stdio MCP 代理，5 个纯 Python 标准库技能：token-autopsy、mcp-diet、egress-shield、atomic-edit-guard、slop-gate。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/mikaozhao-dot/hardfence
+- 调用: 未安装，收藏备查
+
 ### [mikezupper/modern-css-skill（现代原生 CSS 单技能）](cards/external-collection/mikezupper-modern-css-skill.md)
 
 - 一句话: 用现代平台原生 CSS 构建高性能 Web 界面的单技能，不靠 JS 技巧，根目录 SKILL.md。
@@ -4590,6 +4694,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/morluto/rea
+- 调用: 未安装，收藏备查
+
+### [msr2604/readytoship（应用商店上架规则检查单技能）](cards/external-collection/msr2604-readytoship.md)
+
+- 一句话: 列出 Android 或 iOS 应用在应用商店现行规则下会踩什么坑，1 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/msr2604/readytoship
 - 调用: 未安装，收藏备查
 
 ### [mujakayadan/tickit（最小权限 Agent 运维工具包）](cards/external-collection/mujakayadan-tickit.md)
@@ -4710,6 +4822,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/nathankim0/ssul
+- 调用: 未安装，收藏备查
+
+### [ndragun92/gamedev-craft（游戏开发实战技能集）](cards/external-collection/ndragun92-gamedev-craft.md)
+
+- 一句话: 从真实游戏开发与上线经验提炼的 20 个技能：音频、审计、角色动画、概念、操控、合作、导演、遭遇、反馈、帧节奏、关卡、加载、战利品、移动、新手引导、试玩、恢复、发布、垂直切片与视觉可读性。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ndragun92/gamedev-craft
 - 调用: 未安装，收藏备查
 
 ### [netresearch/agent-rules-skill（AGENTS.md 生成技能）](cards/external-collection/netresearch-agent-rules-skill.md)
@@ -5710,6 +5830,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/systemoperators/claude-plugins
+- 调用: 未安装，收藏备查
+
+### [systoai-design/astra-animation（电影感 3D 产品片单技能）](cards/external-collection/systoai-design-astra-animation.md)
+
+- 一句话: 教任意模型做电影感 3D 产品片：连续运镜、角色表现、卡点运动、原创声音与检查过的渲染，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/systoai-design/astra-animation
 - 调用: 未安装，收藏备查
 
 ### [tadshino/free-model-rotation-skill-for-ai-agents（免费模型轮换运维单技能）](cards/external-collection/tadshino-free-model-rotation-skill-for-ai-agents.md)
