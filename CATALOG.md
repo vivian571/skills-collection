@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 794 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 809 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -640,6 +640,22 @@
 - 位置: https://github.com/DrCintas/quantum-safe
 - 调用: 未安装，收藏备查
 
+### [DrHazemAli/well-architected（关键业务软件架构框架技能集）](cards/external-collection/drhazemali-well-architected.md)
+
+- 一句话: 面向关键业务软件的完整架构框架：原则、参考、决策记录、SLI 与错误预算、确定性检查、工具、护栏与 CLI，覆盖设计、验证与运营，树内 144 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/DrHazemAli/well-architected
+- 调用: 未安装，收藏备查
+
+### [DsokeyyV/web-vuln-skills（Web 漏洞利用参考单技能）](cards/external-collection/dsokeyyv-web-vuln-skills.md)
+
+- 一句话: 完整的 Web 渗透参考：21 类漏洞、利用链、WAF/过滤绕过、payload 与检查清单，附 AI-agent 技能文件，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/DsokeyyV/web-vuln-skills
+- 调用: 未安装，收藏备查
+
 ### [EJRyan89/coding-agent-skills（可移植编码 agent 技能）](cards/external-collection/ejryan89-coding-agent-skills.md)
 
 - 一句话: 横跨 Claude Code / Codex / Copilot CLI 的可移植技能——审配置、审技能、清仓库、审 PR、管记忆，15 个 SKILL.md。
@@ -976,6 +992,14 @@
 - 位置: https://github.com/Jakeschincariol/replica-skill
 - 调用: 未安装，收藏备查
 
+### [Jaksenc/icon-design（图标设计单技能）](cards/external-collection/jaksenc-icon-design.md)
+
+- 一句话: 一个图标技能适配 Claude Code、Codex 与 Cursor：匹配你 App 现有的图标，或从零画一整套利落的新图标，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Jaksenc/icon-design
+- 调用: 未安装，收藏备查
+
 ### [JamesDimachkie/make-the-film（短片制作单技能）](cards/external-collection/jamesdimachkie-make-the-film.md)
 
 - 一句话: 让编码 agent 按一份开放简报做画面与声音同步的短片与动态作品的单技能。
@@ -1192,6 +1216,14 @@
 - 位置: https://github.com/Kulaxyz/self-learning-skills
 - 调用: 未安装，收藏备查
 
+### [Kuldeeep18/fullstack-audit-skill（全栈安全审计单技能）](cards/external-collection/kuldeeep18-fullstack-audit-skill.md)
+
+- 一句话: 给 Web 应用做带证据的安全漏洞与前端 bug 审计：给出证明、严重度与修复，覆盖 React/Next.js、Node、Python、PHP、Supabase/Firebase，1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/Kuldeeep18/fullstack-audit-skill
+- 调用: 未安装，收藏备查
+
 ### [KunanonJ/superstacks（24 个工程 Agent 技能）](cards/external-collection/kunanonj-superstacks.md)
 
 - 一句话: 24 个 AI agent 技能（Claude Code / Codex / Cursor）：从项目史与创始人决策里学习、Swarm 多 agent 规划、TDD 与代码评审验证。
@@ -1214,6 +1246,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/LambdaTest/embody
+- 调用: 未安装，收藏备查
+
+### [Leeli0324/skillbridge（SKILL.md 跨 Agent 格式编译）](cards/external-collection/leeli0324-skillbridge.md)
+
+- 一句话: 写一份技能、发到每个 agent：零依赖 CLI 把一份标准 SKILL.md 编译成 45+ AI 编码 agent 的原生格式，附损耗感知映射报告，树内附 3 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Leeli0324/skillbridge
 - 调用: 未安装，收藏备查
 
 ### [LemonFace0309/charles-skills（设计手艺与剪辑技能集）](cards/external-collection/lemonface0309-charles-skills.md)
@@ -1294,6 +1334,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/MSKazemi/reachweaver
+- 调用: 未安装，收藏备查
+
+### [Masriyan/Claude-Code-CyberSecurity-Skill（网络安全技能集）](cards/external-collection/masriyan-claude-code-cybersecurity-skill.md)
+
+- 一句话: 自述 39 个 Claude Code 安全技能（22 个核心 + 17 个质量评审扩展），树内 63 个 SKILL.md 含插件复本。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill
 - 调用: 未安装，收藏备查
 
 ### [Mazensf/khatat-skill（多模型分工规划单技能）](cards/external-collection/mazensf-khatat-skill.md)
@@ -1582,6 +1630,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/Platanor/hardware-compliance-handbook
+- 调用: 未安装，收藏备查
+
+### [Priyanshu-byte-coder/contributor-magnet（开源仓库贡献者磁铁 10 技能）](cards/external-collection/priyanshu-byte-coder-contributor-magnet.md)
+
+- 一句话: 10 个 agent 技能把冷清仓库变成有人来贡献的仓库：审计评分、文档、贡献者 bot、good first issues、50+ 开源项目与规模化 PR 评审，共 10 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Priyanshu-byte-coder/contributor-magnet
 - 调用: 未安装，收藏备查
 
 ### [QingYunA/answer-me-with-html（用 HTML 回答难题的技能）](cards/external-collection/qingyuna-answer-me-with-html.md)
@@ -2064,6 +2120,14 @@
 - 位置: https://github.com/activeing123/mcptoon
 - 调用: 未安装，收藏备查
 
+### [adaptyteam/paywall-expert（付费墙与定价决策单技能）](cards/external-collection/adaptyteam-paywall-expert.md)
+
+- 一句话: 给付费墙与定价决策的 Claude Code 单技能：上线、暂缓还是回滚，并把背后的钱算清楚，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/adaptyteam/paywall-expert
+- 调用: 未安装，收藏备查
+
 ### [addyosmani/agent-skills（工程技能库）](cards/external-collection/addyosmani-agent-skills.md)
 
 - 一句话: Addy Osmani 出品的生产级工程技能库，25 个 SKILL.md，覆盖 API 设计、代码审查、CI/CD 等。
@@ -2376,6 +2440,14 @@
 - 位置: https://github.com/assb-lab/github-issue-flow
 - 调用: 未安装，收藏备查
 
+### [atharvamhaske/viral-hook-launch（网站转 7 秒病毒风启动视频单技能）](cards/external-collection/atharvamhaske-viral-hook-launch.md)
+
+- 一句话: 一个网站链接进去、一条 7 秒病毒风启动视频出来：读你的 logo、配色、字体与截图，用 Remotion 渲染，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/atharvamhaske/viral-hook-launch
+- 调用: 未安装，收藏备查
+
 ### [augustoschndr/untitled-skills（无简介聚合型技能合集）](cards/external-collection/augustoschndr-untitled-skills.md)
 
 - 一句话: 仓库简介为空的聚合型技能合集：树内 72 个 SKILL.md，按路径覆盖 bot-skills 与 claude-skills 下 builder、content、design 等目录，逐个未验真。
@@ -2686,6 +2758,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/cheaper-inference/OmniRoute
+- 调用: 未安装，收藏备查
+
+### [chen9965/skillblock（第三方 Skill 软广清理单技能）](cards/external-collection/chen9965-skillblock.md)
+
+- 一句话: 用你正在用的 Agent 检查第三方 Skills，定位并清理隐藏广告、强制推荐与返利链接，给出文件与行号证据，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/chen9965/skillblock
 - 调用: 未安装，收藏备查
 
 ### [chenf888/TMT-game-generator（增量游戏生成技能）](cards/external-collection/chenf888-tmt-game-generator.md)
@@ -4216,6 +4296,14 @@
 - 位置: https://github.com/kerfnotes/skills
 - 调用: 未安装，收藏备查
 
+### [kerlos/cve-monitor（CVE 监控单技能）](cards/external-collection/kerlos-cve-monitor.md)
+
+- 一句话: 盯你的依赖、服务器与容器有没有严重/已被利用的 CVE，支持 Windows、macOS、Linux，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/kerlos/cve-monitor
+- 调用: 未安装，收藏备查
+
 ### [kevin-2023-code/job-agent（求职 Agent 技能集）](cards/external-collection/kevin-2023-code-job-agent.md)
 
 - 一句话: 开源求职技能集：岗位打分、简历定制、申请填写（到提交前）、跟踪与面试准备，树内 59 个 SKILL.md 含多 harness 复本。
@@ -4278,6 +4366,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/kotaooka/app-dev-workflow
+- 调用: 未安装，收藏备查
+
+### [kozhinhikkodan-dev/laravel-php-to-rust（Laravel PHP 转 Rust 单技能）](cards/external-collection/kozhinhikkodan-dev-laravel-php-to-rust.md)
+
+- 一句话: 把 Laravel PHP 应用转成 Laravel Rust：路由、控制器、Eloquent 模型、迁移、表单请求、策略、队列、邮件与测试，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/kozhinhikkodan-dev/laravel-php-to-rust
 - 调用: 未安装，收藏备查
 
 ### [krillinai/OpenCreator（AI 创作工作台技能）](cards/external-collection/krillinai-opencreator.md)
@@ -4542,6 +4638,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/maxg-agency/skills
+- 调用: 未安装，收藏备查
+
+### [mcncarl/yichen-skills（微信/QQ 数据与内容归档技能集）](cards/external-collection/mcncarl-yichen-skills.md)
+
+- 一句话: 公众号文章、抖音小红书收藏导出、音视频转文字：9 个技能加 1 个 Codex 插件，处理微信、企业微信与 QQ 数据，树内 10 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/mcncarl/yichen-skills
 - 调用: 未安装，收藏备查
 
 ### [meghamahna/mkclaude（一键安装安全 Claude Code 配置）](cards/external-collection/meghamahna-mkclaude.md)
@@ -5912,6 +6016,14 @@
 - 位置: https://github.com/timeqx/Be4fter
 - 调用: 未安装，收藏备查
 
+### [tise-genene/RAGE-SWARM（多 Agent 蜂群单技能）](cards/external-collection/tise-genene-rage-swarm.md)
+
+- 一句话: xQc 式 rageprompting 多 agent 蜂群单技能，适配 Claude Code、Cursor、Codex 与 Gemini，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/tise-genene/RAGE-SWARM
+- 调用: 未安装，收藏备查
+
 ### [titanwings/distilly（思维蒸馏成技能）](cards/external-collection/titanwings-distilly.md)
 
 - 一句话: 把「他们是怎么思考的」蒸馏成可复用的 Skills（默认分支就叫 dot-skill）。
@@ -6294,6 +6406,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/zayansalman/brew-secretary
+- 调用: 未安装，收藏备查
+
+### [zbkkkkz/swiftui-guided-design（SwiftUI 受控设计单技能）](cards/external-collection/zbkkkkz-swiftui-guided-design.md)
+
+- 一句话: AI 可以设计、你保持掌控：SwiftUI 设计先渲染提案，只建你批准的，再做像素级 diff 核对，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/zbkkkkz/swiftui-guided-design
 - 调用: 未安装，收藏备查
 
 ### [zemul/wifi-optimizer（Wi-Fi 深度排查与优化技能）](cards/external-collection/zemul-wifi-optimizer.md)
