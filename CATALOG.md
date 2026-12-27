@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 809 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 821 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -990,6 +990,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Jakeschincariol/replica-skill
+- 调用: 未安装，收藏备查
+
+### [Jakeschincariol/wrapped-skill（Claude 年度回顾技能集）](cards/external-collection/jakeschincariol-wrapped-skill.md)
+
+- 一句话: Claude Wrapped：把你一整年的 Claude 聊天做成一个故事——热门话题、高峰时段、提示词双胞胎、人格画像，共 11 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Jakeschincariol/wrapped-skill
 - 调用: 未安装，收藏备查
 
 ### [Jaksenc/icon-design（图标设计单技能）](cards/external-collection/jaksenc-icon-design.md)
@@ -2408,6 +2416,14 @@
 - 位置: https://github.com/arcasilesgroup/ai-engineering
 - 调用: 未安装，收藏备查
 
+### [arjun988/blender-skills（94 个 Blender 专家技能）](cards/external-collection/arjun988-blender-skills.md)
+
+- 一句话: 94 个 Blender 专家技能（Cursor、Claude Code、Kiro、Codex）：MCP 驱动的生产流水线，从 blockout 到引擎导出，树内 190 个 SKILL.md 含多 harness 复本。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/arjun988/blender-skills
+- 调用: 未安装，收藏备查
+
 ### [arm-pz/harness-audit（Harness 审计修剪单技能）](cards/external-collection/arm-pz-harness-audit.md)
 
 - 一句话: 审计并修剪已有 coding-agent harness：臃肿的 CLAUDE.md/AGENTS.md、无证据无执行的规则、闲置 MCP 工具、过期文档与反复出现的纠正，diff 经批准才落。
@@ -2558,6 +2574,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/benrwarner/clogo
+- 调用: 未安装，收藏备查
+
+### [beyondtahir/skillchecker（安装前检查 AI 技能单技能）](cards/external-collection/beyondtahir-skillchecker.md)
+
+- 一句话: 点 Install 之前先查一个 AI 技能：它做什么、适不适合你的助手与电脑、哪些功能要额外付费，根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: 未标注（API 未返回 SPDX）
+- 位置: https://github.com/beyondtahir/skillchecker
 - 调用: 未安装，收藏备查
 
 ### [billy-enrizky/openbrowser-ai（浏览器自动化 harness 附带技能）](cards/external-collection/billy-enrizky-openbrowser-ai.md)
@@ -2958,6 +2982,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/davepoon/buildwithclaude
+- 调用: 未安装，收藏备查
+
+### [davidondrej/skills（David Ondrej 个人 Agent 技能集）](cards/external-collection/davidondrej-skills.md)
+
+- 一句话: David Ondrej 的个人 Agent 技能集：决策、规划、写作、技能自检等日常工作流，树内 61 个 SKILL.md 含备份目录。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/davidondrej/skills
 - 调用: 未安装，收藏备查
 
 ### [davila7/claude-code-templates（Claude Code 组件注册表与 CLI）](cards/external-collection/davila7-claude-code-templates.md)
@@ -3952,6 +3984,14 @@
 - 位置: https://github.com/hieuday88/claude-image
 - 调用: 未安装，收藏备查
 
+### [hminhphi/kicad-pcb-workflow（KiCad PCB 设计工作流技能）](cards/external-collection/hminhphi-kicad-pcb-workflow.md)
+
+- 一句话: KiCad PCB 设计的 Agent 技能（Claude Code、Codex、OpenCode、Antigravity）：配合 KiCad MCP 服务器做工作流、脚本、自布线、验证、电流检查与 fab 导出，共 8 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/hminhphi/kicad-pcb-workflow
+- 调用: 未安装，收藏备查
+
 ### [hoangsonww/Claude-Code-Agent-Monitor（Claude Code 实时监控台技能集）](cards/external-collection/hoangsonww-claude-code-agent-monitor.md)
 
 - 一句话: Claude Code 与 Codex 的实时监控台，附带调试、发布、i18n 等 agent 技能，树内 86 个 SKILL.md。
@@ -3982,6 +4022,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/hugohe3/ppt-master
+- 调用: 未安装，收藏备查
+
+### [hungphamwp/bo-anh-dien-anh-ai（一张照片做五套电影感肖像单技能）](cards/external-collection/hungphamwp-bo-anh-dien-anh-ai.md)
+
+- 一句话: 一张照片做 5 套保持面孔的电影感肖像（40 个场景，经 Muse 运行或只取提示词），根目录 1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/hungphamwp/bo-anh-dien-anh-ai
 - 调用: 未安装，收藏备查
 
 ### [huzlex/readthisplz（全文阅读单技能）](cards/external-collection/huzlex-readthisplz.md)
@@ -4038,6 +4086,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/isatimur/catalog-md
+- 调用: 未安装，收藏备查
+
+### [j3lte/dutch-data（荷兰公共数据 MCP 与技能集）](cards/external-collection/j3lte-dutch-data.md)
+
+- 一句话: 荷兰公共数据（CBS、Politie、Tweede Kamer、Rechtspraak、wetten、Rijkswaterstaat、data.overheid.nl）给 LLM agent 用：MCP 服务器、CLI 与 Claude 技能，树内 28 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/j3lte/dutch-data
 - 调用: 未安装，收藏备查
 
 ### [jacobdelljr/writing-context（个人文风写作技能）](cards/external-collection/jacobdelljr-writing-context.md)
@@ -4102,6 +4158,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/jarrodwatts/claude-hud
+- 调用: 未安装，收藏备查
+
+### [jdadahan/soonos-dj-skills（SOONOS 免费 DJ 技能集）](cards/external-collection/jdadahan-soonos-dj-skills.md)
+
+- 一句话: 给 Claude Code、Codex 与 AI 聊天的免费 DJ 技能：排 set、映射过渡、整理 Rekordbox 曲库、把混音笔记变成练习，共 14 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
+- 位置: https://github.com/jdadahan/soonos-dj-skills
 - 调用: 未安装，收藏备查
 
 ### [jek-bao-choo/productivity-plugins（效率插件集）](cards/external-collection/jek-bao-choo-productivity-plugins.md)
@@ -4520,6 +4584,14 @@
 - 位置: https://github.com/lottshin/scholar-kit
 - 调用: 未安装，收藏备查
 
+### [luckberonne/rewrite-it-in-rust（任意代码库增量迁 Rust 技能集）](cards/external-collection/luckberonne-rewrite-it-in-rust.md)
+
+- 一句话: 「考虑过用 Rust 重写吗」：把任意代码库（C、C++、Python、JS/TS、Go、Java 等）增量迁到 Rust，带对等测试与诚实的 go/no-go 判断，树内 14 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/luckberonne/rewrite-it-in-rust
+- 调用: 未安装，收藏备查
+
 ### [luizguilherme5/claude-delegation-skills（委派给本地 Claude 的技能）](cards/external-collection/luizguilherme5-claude-delegation-skills.md)
 
 - 一句话: 让 Codex/Cursor/OpenCode 等终端 agent 把工程活委派给本地 Claude Code CLI，带受限权限与会话续跑，2 个 SKILL.md。
@@ -4590,6 +4662,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/mankidev/antialgorithm
+- 调用: 未安装，收藏备查
+
+### [maojueshi008-cyber/maojueshi-relationship-mcp（关系分析与识人侧写 MCP 单技能）](cards/external-collection/maojueshi008-cyber-maojueshi-relationship-mcp.md)
+
+- 一句话: 怎么回消息、看透关系、人际关系分析与识人侧写的 MCP Server 与 Claude Code Skill（AI 恋爱军师与情感咨询），1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp
 - 调用: 未安装，收藏备查
 
 ### [markfulton/luck-accelerator（本周该见谁的技能）](cards/external-collection/markfulton-luck-accelerator.md)
@@ -4798,6 +4878,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/morluto/rea
+- 调用: 未安装，收藏备查
+
+### [mrbusysky/ecu（Unreal Engine 5.9 C++ 插件技能集）](cards/external-collection/mrbusysky-ecu.md)
+
+- 一句话: ECU（Engine Control Unit）帮 AI 编码 agent 构建、测试、调试与评审 Unreal Engine 5.9 的 C++ 插件与玩法代码，支持 22 个 agent/客户端，树内 63 个 SKILL.md 含多 harness 复本。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/mrbusysky/ecu
 - 调用: 未安装，收藏备查
 
 ### [msr2604/readytoship（应用商店上架规则检查单技能）](cards/external-collection/msr2604-readytoship.md)
@@ -5414,6 +5502,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/reactive-resume/reactive-resume
+- 调用: 未安装，收藏备查
+
+### [realMatthewhsu/folkbench-mcp（AI API 中转站测评 MCP 与技能）](cards/external-collection/realmatthewhsu-folkbench-mcp.md)
+
+- 一句话: Folkbench MCP 服务器：在 Claude Code、Codex、Cursor、VS Code 里查 AI API 中转站推荐与测评（排名、可用率、首字延迟、降智检测、价格对比），附 3 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/realMatthewhsu/folkbench-mcp
 - 调用: 未安装，收藏备查
 
 ### [rebelytics/one-skill-to-rule-them-all（改进技能的元技能）](cards/external-collection/rebelytics-one-skill-to-rule-them-all.md)
