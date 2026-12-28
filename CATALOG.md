@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 821 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 834 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -128,6 +128,14 @@
 - 位置: https://github.com/7etsuo/banger
 - 调用: 未安装，收藏备查
 
+### [8toy/antigravity-skills（创作者提示词技能集）](cards/external-collection/8toy-antigravity-skills.md)
+
+- 一句话: 不用再重写创作者提示词：42 个 AI agent 技能（100 种电影风格、文档、16 种动画、Instagram、YouTube），树内 43 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/8toy/antigravity-skills
+- 调用: 未安装，收藏备查
+
 ### [ADRenaline-Suite/plugin-documentation（文档写作插件）](cards/external-collection/adrenaline-suite-plugin-documentation.md)
 
 - 一句话: 文档写作插件：按 Diataxis 类型一次写一份面向读者的文档，单技能。
@@ -198,6 +206,22 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/AIPMAndy/ClearSkill
+- 调用: 未安装，收藏备查
+
+### [Aaaaq-as/GrowMe（与你一起成长的 AI 技能）](cards/external-collection/aaaaq-as-growme.md)
+
+- 一句话: 会随你成长的 AI 技能：从反馈中学习、练习新技能、验证进展、保留有效做法，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Aaaaq-as/GrowMe
+- 调用: 未安装，收藏备查
+
+### [Aaaaq-as/UnMold（保留品味、打破模具的视觉语法技能）](cards/external-collection/aaaaq-as-unmold.md)
+
+- 一句话: 保留品味、打破模具：轻量双语 Agent Skill，把可迁移的视觉语法与具体风格分开，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Aaaaq-as/UnMold
 - 调用: 未安装，收藏备查
 
 ### [Aaryan1524/visualize（一步一图的可视化讲解单技能）](cards/external-collection/aaryan1524-visualize.md)
@@ -856,6 +880,14 @@
 - 位置: https://github.com/Hasan-Laraib/Mirofy
 - 调用: 未安装，收藏备查
 
+### [Hash-7777/Opus-5.6_blender_motion_graphics_skill（一句话出 Blender 3D 动效视频）](cards/external-collection/hash-7777-opus-5.6_blender_motion_graphics_skill.md)
+
+- 一句话: 文字进、影片出：一句话在 Blender 里生成 3D 动态图形视频的开源 agent 技能，根目录 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill
+- 调用: 未安装，收藏备查
+
 ### [HelloYeew/dotnet-skill（个人 C#/.NET 偏好技能）](cards/external-collection/helloyeew-dotnet-skill.md)
 
 - 一句话: 作者个人的 C# 代码风格与 .NET 偏好技能：常用库与 Sakura Framework 用法指南，单技能。
@@ -1486,6 +1518,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Nanako0129/sepia
+- 调用: 未安装，收藏备查
+
+### [Neeeophytee/last-1-year（用个人记录回顾这一年）](cards/external-collection/neeeophytee-last-1-year.md)
+
+- 一句话: 17 个 AI agent 技能，用你选定的日历、笔记、邮件、提交与对话回顾这一年，17 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Neeeophytee/last-1-year
 - 调用: 未安装，收藏备查
 
 ### [NevaMind-AI/memU（跨 Agent 个人记忆）](cards/external-collection/nevamind-ai-memu.md)
@@ -2488,6 +2528,14 @@
 - 位置: https://github.com/awalsh128/skills
 - 调用: 未安装，收藏备查
 
+### [awesome-video-skills/awesome-video-skills（用 Claude 做视频单技能）](cards/external-collection/awesome-video-skills-awesome-video-skills.md)
+
+- 一句话: Claude Code 视频技能：用 Claude 做启动片、讲解片与短视频，带动效设计，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/awesome-video-skills/awesome-video-skills
+- 调用: 未安装，收藏备查
+
 ### [ayghri/i-have-adhd（ADHD 友好输出技能）](cards/external-collection/ayghri-i-have-adhd.md)
 
 - 一句话: 让 coding agent 别再把答案埋在一堆废话里——专为 ADHD 用户设计的输出风格技能，1 个 SKILL.md。
@@ -2720,6 +2768,14 @@
 - 位置: https://github.com/brycewang-stanford/Paper-WorkFlow
 - 调用: 未安装，收藏备查
 
+### [burgermato/metric-guard-agent（确定性统计护栏技能）](cards/external-collection/burgermato-metric-guard-agent.md)
+
+- 一句话: 确定性统计护栏（2σ + Robust MAD、LMDI-I、SQL 周期审计），Agent Skill + MCP Server，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/burgermato/metric-guard-agent
+- 调用: 未安装，收藏备查
+
 ### [c2g-dev/city2graph（地理空间关系转图单技能）](cards/external-collection/c2g-dev-city2graph.md)
 
 - 一句话: 把地理空间关系转成图，用于图神经网络与空间网络分析，仓内附带 1 个 SKILL.md（skills/city2graph）。
@@ -2862,6 +2918,14 @@
 - 来源: 外部
 - 许可: 见上游（GitHub API 未标注 SPDX）
 - 位置: https://github.com/code-yeongyu/oh-my-openagent
+- 调用: 未安装，收藏备查
+
+### [codesiddhant/3d-animator-lite（一句话出电影感 3D 动画 MP4）](cards/external-collection/codesiddhant-3d-animator-lite.md)
+
+- 一句话: Claude Code 3D 动画技能：打一句话，得到电影感 3D 动画 MP4，纯代码（three.js），1 个 SKILL.md。
+- 来源: 外部
+- 许可: NOASSERTION
+- 位置: https://github.com/codesiddhant/3d-animator-lite
 - 调用: 未安装，收藏备查
 
 ### [coinbase/agentic-wallet-skills（Coinbase Agent 钱包技能）](cards/external-collection/coinbase-agentic-wallet-skills.md)
@@ -5072,6 +5136,14 @@
 - 位置: https://github.com/nexu-io/opengame
 - 调用: 未安装，收藏备查
 
+### [nexu-io/openmotion（Claude Motion 开源替代·参考视频转可编辑动效）](cards/external-collection/nexu-io-openmotion.md)
+
+- 一句话: 开源的 Claude Motion 与 CapCut 替代：把参考视频转成可编辑的动态图形，树内 432 个 SKILL.md。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/nexu-io/openmotion
+- 调用: 未安装，收藏备查
+
 ### [nexu-io/opentv（短剧与漫剧模板技能集）](cards/external-collection/nexu-io-opentv.md)
 
 - 一句话: 开源的 Higgsfield 与 LibTV 替代：200+ 爆款短剧与动态漫模板，一键 remix 工作流，面向 20+ 编码 agent。
@@ -5118,6 +5190,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/nk-mjk/design-sense
+- 调用: 未安装，收藏备查
+
+### [noahmorriz/and-then-but（给 AI 故事装上真剧情）](cards/external-collection/noahmorriz-and-then-but.md)
+
+- 一句话: 给 AI 写的故事、视频和营销装上真剧情的 agent 技能：用 but 和 therefore 推进，永不用 and then，1 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/noahmorriz/and-then-but
 - 调用: 未安装，收藏备查
 
 ### [notque/vexjoy-agent（Jev 路由的专家 agent 技能集）](cards/external-collection/notque-vexjoy-agent.md)
@@ -5478,6 +5558,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/rahadexe/agent-video-editor
+- 调用: 未安装，收藏备查
+
+### [rajrules21/sre-agent-skills（SRE 与平台工程技能集）](cards/external-collection/rajrules21-sre-agent-skills.md)
+
+- 一句话: 16 个可上生产的 SRE、DevOps 与平台工程 Agent Skills（SKILL.md），16 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/rajrules21/sre-agent-skills
 - 调用: 未安装，收藏备查
 
 ### [ramboz/jig（跨平台工程技能集）](cards/external-collection/ramboz-jig.md)
@@ -6224,6 +6312,14 @@
 - 位置: https://github.com/vector-digital-studios/vector-digital-skills
 - 调用: 未安装，收藏备查
 
+### [vedantdhande04/matchcut-studio（动态拼贴短视频技能）](cards/external-collection/vedantdhande04-matchcut-studio.md)
+
+- 一句话: 用 Claude 做动态拼贴 reels：带可编辑离线工作室、定时图层与音频混音的技能，根目录 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/vedantdhande04/matchcut-studio
+- 调用: 未安装，收藏备查
+
 ### [vercel-labs/agent-browser（Agent 浏览器技能）](cards/external-collection/vercel-labs-agent-browser.md)
 
 - 一句话: Vercel 出品的 agent 浏览器自动化 CLI 附带技能：浏览器操作、沙箱、部署与 WebMCP 生成，共 11 个 SKILL.md。
@@ -6390,6 +6486,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/xiaoguo123456/qc-meteo
+- 调用: 未安装，收藏备查
+
+### [xiaoming728/mstack（从想法到可合并 PR 的 23 技能）](cards/external-collection/xiaoming728-mstack.md)
+
+- 一句话: 23 个 agent 技能把想法带到可合并的 PR：think、spec、build、verify、ship，23 个 SKILL.md。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/xiaoming728/mstack
 - 调用: 未安装，收藏备查
 
 ### [xikhar/papercraft（立体剪纸风游戏与动画技能）](cards/external-collection/xikhar-papercraft.md)
