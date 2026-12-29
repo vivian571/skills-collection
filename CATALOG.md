@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 834 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 849 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -368,6 +368,14 @@
 - 位置: https://github.com/AxolDad/anti-nanny-state-skill
 - 调用: 未安装，收藏备查
 
+### [Aymendjmax/Keyarc-ui-motion-video-skill（逐场景确认的动效视频技能）](cards/external-collection/aymendjmax-keyarc-ui-motion-video-skill.md)
+
+- 一句话: 动效视频逐场景做：先与你确认每个场景，再用代码把视频建出来，附大型参考包库。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Aymendjmax/Keyarc-ui-motion-video-skill
+- 调用: 未安装，收藏备查
+
 ### [BaixuanZhu/skills（Java 生态与敏捷技能集）](cards/external-collection/baixuanzhu-skills.md)
 
 - 一句话: Java 生态与敏捷技能集：9 个可交付技能，覆盖敏捷 backlog/冲刺/战略、Java 契约测试、MyBatis-Plus、消息可靠性与 Sa-Token 开发。
@@ -494,6 +502,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/ChaseSunstrom/sampo
+- 调用: 未安装，收藏备查
+
+### [Chrixtia/open-mograph（开源动效图形技能集）](cards/external-collection/chrixtia-open-mograph.md)
+
+- 一句话: 开源动效图形技能：做流畅、可交付生产的动画。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Chrixtia/open-mograph
 - 调用: 未安装，收藏备查
 
 ### [ChromeDevTools/chrome-devtools-mcp（Chrome DevTools 浏览器调试技能）](cards/external-collection/chromedevtools-chrome-devtools-mcp.md)
@@ -886,6 +902,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill
+- 调用: 未安装，收藏备查
+
+### [HeavenFYouMissed/nock3d（AI 编码 Agent 的 3D 引擎单技能）](cards/external-collection/heavenfyoumissed-nock3d.md)
+
+- 一句话: 开源 3D 引擎：告诉 Claude Code、Codex 或 Cursor 想要什么，Agent 逐部件以可读代码建模游戏资产、3D 零件、汽车、房屋乃至整个 3D 世界，可导出 GLB 到 Blender、three.js 或游戏引擎。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/HeavenFYouMissed/nock3d
 - 调用: 未安装，收藏备查
 
 ### [HelloYeew/dotnet-skill（个人 C#/.NET 偏好技能）](cards/external-collection/helloyeew-dotnet-skill.md)
@@ -1688,6 +1712,14 @@
 - 位置: https://github.com/Priyanshu-byte-coder/contributor-magnet
 - 调用: 未安装，收藏备查
 
+### [Pythonation/saql-3d-stores（纯代码交互式 3D 商店单技能）](cards/external-collection/pythonation-saql-3d-stores.md)
+
+- 一句话: 阿拉伯语技能：只用代码建造交互式三维商店，从 C++ 到 WebGL 2，源自 Python Arabic 系列。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Pythonation/saql-3d-stores
+- 调用: 未安装，收藏备查
+
 ### [QingYunA/answer-me-with-html（用 HTML 回答难题的技能）](cards/external-collection/qingyuna-answer-me-with-html.md)
 
 - 一句话: 把难题的答案做成自包含交互式 HTML 的 agent 技能：难问题不再只给一段文字，而是给一张能看能点的页面。
@@ -2360,6 +2392,14 @@
 - 位置: https://github.com/allxsmith/bestax-skills
 - 调用: 未安装，收藏备查
 
+### [alvisevivian/swiftforge（Swift 与 Apple 项目分析技能集）](cards/external-collection/alvisevivian-swiftforge.md)
+
+- 一句话: 本地 Swift 与 Apple 项目分析、终端仪表盘、Agent Skills、MCP 服务器与可复现模型基准。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/alvisevivian/swiftforge
+- 调用: 未安装，收藏备查
+
 ### [amierlorenz/skills（日常学习与建造技能）](cards/external-collection/amierlorenz-skills.md)
 
 - 一句话: 作者每天自用的 Claude Code 技能——每篇都是能一分钟读完的纯 Markdown，1 个 SKILL.md。
@@ -2768,6 +2808,14 @@
 - 位置: https://github.com/brycewang-stanford/Paper-WorkFlow
 - 调用: 未安装，收藏备查
 
+### [bubu-brain-com/skills（BUBU Brain 记忆与数据技能集）](cards/external-collection/bubu-brain-com-skills.md)
+
+- 一句话: BUBU Brain 记忆、BUBU DATA（经 MCP）与 PIA-mRNA 技能开发的 Agent 技能，每包含 SKILL.md、任务参考与带版本完整性文件。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/bubu-brain-com/skills
+- 调用: 未安装，收藏备查
+
 ### [burgermato/metric-guard-agent（确定性统计护栏技能）](cards/external-collection/burgermato-metric-guard-agent.md)
 
 - 一句话: 确定性统计护栏（2σ + Robust MAD、LMDI-I、SQL 周期审计），Agent Skill + MCP Server，1 个 SKILL.md。
@@ -2822,6 +2870,30 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/cbrock84/headcount
+- 调用: 未安装，收藏备查
+
+### [celticmatheus/claude-new-shorts-channels（找病毒式 Shorts 新频道单技能）](cards/external-collection/celticmatheus-claude-new-shorts-channels.md)
+
+- 一句话: 免费 Claude Code 技能：用官方 YouTube Data API 的公开数据，找正在出病毒式 Shorts 的新 YouTube 频道。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/celticmatheus/claude-new-shorts-channels
+- 调用: 未安装，收藏备查
+
+### [cezzv0816-max/atlas-risk-guard（AI 交易 Agent 交易前风险防火墙单技能）](cards/external-collection/cezzv0816-max-atlas-risk-guard.md)
+
+- 一句话: 零依赖、失败即关闭的交易前风险防火墙：透明 MCP 代理、Claude Code PreToolUse 插件与 Agent Skill，面向 AI 交易 Agent（Python 标准库）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/cezzv0816-max/atlas-risk-guard
+- 调用: 未安装，收藏备查
+
+### [chacha95/swipemaxxing（话题转 Instagram 轮播图单技能）](cards/external-collection/chacha95-swipemaxxing.md)
+
+- 一句话: 话题进、成品 Instagram 轮播图出：真实照片与视频、经核查的事实、任意语言，自述额外工具成本 0 美元。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/chacha95/swipemaxxing
 - 调用: 未安装，收藏备查
 
 ### [chauhan17nitin/post-master（AI 原生 Postman 式 API 测试技能）](cards/external-collection/chauhan17nitin-post-master.md)
@@ -3544,6 +3616,14 @@
 - 位置: https://github.com/firecrawl/firecrawl-workflows
 - 调用: 未安装，收藏备查
 
+### [flatmoonsociety/team-lead（多 Agent 编码领队技能集）](cards/external-collection/flatmoonsociety-team-lead.md)
+
+- 一句话: 面向 T3 Code 的多 Agent 编码技能：领队按任务选模型、协调并行工作、用独立评审者验证改动。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/flatmoonsociety/team-lead
+- 调用: 未安装，收藏备查
+
 ### [flaviomartil/herdr-jev（Herdr 的 Jev 多模型分诊插件）](cards/external-collection/flaviomartil-herdr-jev.md)
 
 - 一句话: Jev 驱动的多模型分诊与 Triad 编排插件（面向 Herdr 与 AI-Harness），2 个 SKILL.md。
@@ -3736,6 +3816,14 @@
 - 位置: https://github.com/github/spec-kit
 - 调用: 未安装，收藏备查
 
+### [glebis/claude-skills（个人 Agent 技能大合集）](cards/external-collection/glebis-claude-skills.md)
+
+- 一句话: 增强 AI 工作流的 Agent 技能合集：会议流水线、研究、图像生成、TDD、发布、个人分析与 Claude Code 运维等。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/glebis/claude-skills
+- 调用: 未安装，收藏备查
+
 ### [gnawbit/tabretake（可重复 Web 演示与 GIF 录制单技能）](cards/external-collection/gnawbit-tabretake.md)
 
 - 一句话: 用可编辑 JSON 步骤或已有录屏，做出可重复的 Web 应用演示、README GIF 与 9:16 视频：本地 CLI + Claude Code agent 技能，单技能。
@@ -3926,6 +4014,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/h4ckf0r0day/obscura
+- 调用: 未安装，收藏备查
+
+### [haalp/paint2blood（多语言移植到 Blood 单技能）](cards/external-collection/haalp-paint2blood.md)
+
+- 一句话: 把 Python、Go、TypeScript、Rust 代码移植到 Blood 并逐函数检查、做基准、与原版对照验证。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/haalp/paint2blood
 - 调用: 未安装，收藏备查
 
 ### [hany202507/finance-ai-skills（韩国会计·税务技能）](cards/external-collection/hany202507-finance-ai-skills.md)
@@ -4880,6 +4976,14 @@
 - 位置: https://github.com/mileson/chaojifeng-video-design
 - 调用: 「用 chaojifeng-video-design 做一期关于 XX 的概念知识科普视频」
 
+### [millibook/polymarket-checks（Polymarket 回测纠错单技能）](cards/external-collection/millibook-polymarket-checks.md)
+
+- 一句话: 抓 Polymarket 回测里的历史费用错误、Chainlink TWAP 翻转、V1/V2 代币反转与 1 秒前视泄漏：零依赖 CLI、Python 库、不到 500 token 的 Agent Skill 与 50 个 JSON 测试向量。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/millibook/polymarket-checks
+- 调用: 未安装，收藏备查
+
 ### [miqdadbadjuber/anti-slop（去 AI 味规则技能集）](cards/external-collection/miqdadbadjuber-anti-slop.md)
 
 - 一句话: 给编码 agent 的去 AI 味规则：过滤千篇一律的 AI 生成 UI、文案与代码，共 7 个 SKILL.md（antislop 主技能 + code/copywriting/human/layoutmobile/pixel/ui）。
@@ -5078,6 +5182,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/nathankim0/ssul
+- 调用: 未安装，收藏备查
+
+### [nazrielnr/material-glass（Material 3 液态玻璃组件单技能）](cards/external-collection/nazrielnr-material-glass.md)
+
+- 一句话: Jetpack Compose 的 Material 3 组件、Apple 式 Liquid Glass 风格，附展示 App，并打包为 Agent Skill。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/nazrielnr/material-glass
 - 调用: 未安装，收藏备查
 
 ### [ndragun92/gamedev-craft（游戏开发实战技能集）](cards/external-collection/ndragun92-gamedev-craft.md)
@@ -6270,6 +6382,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/ueberdosis/tiptap
+- 调用: 未安装，收藏备查
+
+### [umitunc/gemini-best-practice-skills（Gemini 与 Antigravity 最佳实践技能集）](cards/external-collection/umitunc-gemini-best-practice-skills.md)
+
+- 一句话: 2026 Gemini 与 Google Antigravity 宪法、省 token 模型路由、确定性 hooks 与生产级 Agent 技能，覆盖工程、UI/动效、3D/CAD、游戏/VR、音乐/音频、视频与艺术。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/umitunc/gemini-best-practice-skills
 - 调用: 未安装，收藏备查
 
 ### [uxpilot-ai/frontend-design-skill（UX Pilot 前端设计单技能）](cards/external-collection/uxpilot-ai-frontend-design-skill.md)
