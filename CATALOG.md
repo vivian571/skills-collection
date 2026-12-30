@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 849 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 864 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -296,6 +296,14 @@
 - 位置: https://github.com/AgriciDaniel/prompting-master-brain
 - 调用: 未安装，收藏备查
 
+### [Ajian-Motion/ajian-motion（程序化人体动画单技能）](cards/external-collection/ajian-motion-ajian-motion.md)
+
+- 一句话: 程序化人体动画：可编辑手势、姿态重建、离线查看器，附 Codex 技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Ajian-Motion/ajian-motion
+- 调用: 未安装，收藏备查
+
 ### [AlexjComeau/marmalade（开源 AEO / GEO 替代品技能）](cards/external-collection/alexjcomeau-marmalade.md)
 
 - 一句话: 不再为 AEO / GEO 付高价：开源替代 Profound、Peec AI 与 Jam，查 AI 向买家推荐了哪些品牌，共 8 个 SKILL.md。
@@ -310,6 +318,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Alisa0808/vox-director
+- 调用: 未安装，收藏备查
+
+### [Andrea010725/tokendiet（省 token 的数值门禁技能）](cards/external-collection/andrea010725-tokendiet.md)
+
+- 一句话: 零依赖 CLI + Agent Skill + PostToolUse 数值门禁钩子，面向 Python 与 ML 编码 Agent，附可选 MCP。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Andrea010725/tokendiet
 - 调用: 未安装，收藏备查
 
 ### [ApolloMonasa/contest-solver（编程竞赛做题工作流）](cards/external-collection/apollomonasa-contest-solver.md)
@@ -502,6 +518,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/ChaseSunstrom/sampo
+- 调用: 未安装，收藏备查
+
+### [ChefZihengChen/collage-cover-design（拼贴封面设计单技能）](cards/external-collection/chefzihengchen-collage-cover-design.md)
+
+- 一句话: 把文章变成博物馆素材的抽象拼贴封面，或带 CJK 安全排字的标题封面，适配小红书、微信、LinkedIn、Substack 等。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ChefZihengChen/collage-cover-design
 - 调用: 未安装，收藏备查
 
 ### [Chrixtia/open-mograph（开源动效图形技能集）](cards/external-collection/chrixtia-open-mograph.md)
@@ -1488,12 +1512,28 @@
 - 位置: https://github.com/Moh4696/inkworks-skill
 - 调用: 未安装，收藏备查
 
+### [Motionsites-AI/cinematic-scroll（电影感滚动网站单技能）](cards/external-collection/motionsites-ai-cinematic-scroll.md)
+
+- 一句话: 让 Agent 建出随滚动播放的电影感网站：10 种滚动动效模式与对应构建提示词，适配 Claude Code、Codex 与 Cursor。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Motionsites-AI/cinematic-scroll
+- 调用: 未安装，收藏备查
+
 ### [Motionsites-AI/claude-skill（电影感落地页技能）](cards/external-collection/motionsites-ai-claude-skill.md)
 
 - 一句话: 免费 Claude 技能，让 Claude 做出获奖级、电影感的落地页，单技能。
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/Motionsites-AI/claude-skill
+- 调用: 未安装，收藏备查
+
+### [Motionsites-AI/walk-in-skill（可走入式网站单技能）](cards/external-collection/motionsites-ai-walk-in-skill.md)
+
+- 一句话: 让 Agent 建出人能走进去的沉浸式网站，附 7 个开源参考站与构建提示词，适配 Claude Code、Codex 与 Cursor。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Motionsites-AI/walk-in-skill
 - 调用: 未安装，收藏备查
 
 ### [MozartofCode/backtest-the-paper（交易论文回测技能）](cards/external-collection/mozartofcode-backtest-the-paper.md)
@@ -1838,6 +1878,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle
+- 调用: 未安装，收藏备查
+
+### [Serion89/gamedev（游戏手感与表现单技能）](cards/external-collection/serion89-gamedev.md)
+
+- 一句话: 改善游戏观感、动作、音效与运行表现的 Claude Code 技能，在 Godot 与 Unity 中实测。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Serion89/gamedev
 - 调用: 未安装，收藏备查
 
 ### [Servosity/msp-skills（MSP 工具技能集）](cards/external-collection/servosity-msp-skills.md)
@@ -2270,6 +2318,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/aigorahub/elves
+- 调用: 未安装，收藏备查
+
+### [aimrdy/dotta-experiments（高比特像素风 3D 单技能）](cards/external-collection/aimrdy-dotta-experiments.md)
+
+- 一句话: Claude Code 高比特风格技能：真实 3D 物体画成锐利像素画，附武士刀、可拆手枪与 F-35 示例，WebGPU + Three.js。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/aimrdy/dotta-experiments
 - 调用: 未安装，收藏备查
 
 ### [aiskillstore/marketplace（技能市场）](cards/external-collection/aiskillstore-marketplace.md)
@@ -2744,6 +2800,14 @@
 - 位置: https://github.com/boracomet/go-anything
 - 调用: 未安装，收藏备查
 
+### [boraiks/illustrate（交互式剖面图解单技能）](cards/external-collection/boraiks-illustrate.md)
+
+- 一句话: 报一个东西的名字，得到一张讲清它如何工作的交互式剖面图，Agent 单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/boraiks/illustrate
+- 调用: 未安装，收藏备查
+
 ### [boraoztunc/skills（文案与 SEO 综合技能集）](cards/external-collection/boraoztunc-skills.md)
 
 - 一句话: 文案、SEO、设计等方向的 Claude Code 综合技能集，共 87 个 SKILL.md。
@@ -3006,6 +3070,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/coinbase/agentic-wallet-skills
+- 调用: 未安装，收藏备查
+
+### [conorbronsdon/avoid-ai-writing（去 AI 写作痕迹技能）](cards/external-collection/conorbronsdon-avoid-ai-writing.md)
+
+- 一句话: 审计并改写内容、去除 AI 写作痕迹的技能，适配 Claude Code、OpenClaw、Codex 与 Hermes。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/conorbronsdon/avoid-ai-writing
 - 调用: 未安装，收藏备查
 
 ### [corcassianwalnut/git-workflow-skill（多并行 Agent Git 工程规范单技能）](cards/external-collection/corcassianwalnut-git-workflow-skill.md)
@@ -3502,6 +3574,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/eust-w/open-robotics-plugin
+- 调用: 未安装，收藏备查
+
+### [evertrustai/claude-hunter（漏洞赏金与安全研究技能库）](cards/external-collection/evertrustai-claude-hunter.md)
+
+- 一句话: Claude Code 漏洞赏金与安全研究技能库：208 个技能、16 条斜杠命令，覆盖 AI/LLM、API、Web、云、移动与 Web3 等 13 个安全域。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/evertrustai/claude-hunter
 - 调用: 未安装，收藏备查
 
 ### [everyinfra/seo-skills（全球 SEO/GEO 技能）](cards/external-collection/everyinfra-seo-skills.md)
@@ -4408,6 +4488,14 @@
 - 位置: https://github.com/juninmd/skills
 - 调用: 未安装，收藏备查
 
+### [justianbuilds/OpenPersonGS（单图转 3D 人像单技能）](cards/external-collection/justianbuilds-openpersongs.md)
+
+- 一句话: 单张照片转 3D 高斯泼溅人像管线：单卡 GPU、60fps 3D 人像，附 Agent 技能、QA 扫描与离线 WebGL 查看器。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/justianbuilds/OpenPersonGS
+- 调用: 未安装，收藏备查
+
 ### [kaankiziltug/logo-design-skill（Logo 设计技能）](cards/external-collection/kaankiziltug-logo-design-skill.md)
 
 - 一句话: 给 AI agent 的 Logo 设计技能：设计原则、流程、SVG 手艺与自检，适配 Claude、Gemini CLI、Codex 等多家 agent。
@@ -4558,6 +4646,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/knowledgeislands/ki-agentic-harness
+- 调用: 未安装，收藏备查
+
+### [komako-workshop/awesome-tested-design-skills（实测过的设计技能清单）](cards/external-collection/komako-workshop-awesome-tested-design-skills.md)
+
+- 一句话: 清单型合集：807+ 开源 UI、前端、动效、3D 与视频 AI 设计技能，同题有无技能对照实测，每日更新；仓内附 1 个查找技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/komako-workshop/awesome-tested-design-skills
 - 调用: 未安装，收藏备查
 
 ### [komako-workshop/stringers（独立移动应用全栈技能）](cards/external-collection/komako-workshop-stringers.md)
@@ -5048,6 +5144,14 @@
 - 位置: https://github.com/morluto/rea
 - 调用: 未安装，收藏备查
 
+### [movekit-dev/agent-skills（3D 健身动作技能）](cards/external-collection/movekit-dev-agent-skills.md)
+
+- 一句话: MoveKit Agent 插件、技能与 MCP 服务器，提供 849 个 3D 健身动作动画，适配 Claude Code、Cursor、Codex 与 Copilot。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/movekit-dev/agent-skills
+- 调用: 未安装，收藏备查
+
 ### [mrbusysky/ecu（Unreal Engine 5.9 C++ 插件技能集）](cards/external-collection/mrbusysky-ecu.md)
 
 - 一句话: ECU（Engine Control Unit）帮 AI 编码 agent 构建、测试、调试与评审 Unreal Engine 5.9 的 C++ 插件与玩法代码，支持 22 个 agent/客户端，树内 63 个 SKILL.md 含多 harness 复本。
@@ -5262,6 +5366,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/nexu-io/opentv
+- 调用: 未安装，收藏备查
+
+### [nickeynikolovv/qa-automation-pro-skill（测试自动化专家技能）](cards/external-collection/nickeynikolovv-qa-automation-pro-skill.md)
+
+- 一句话: 一句话搭起资深级测试自动化：从零或在现有仓库里建 Playwright + TypeScript 或 API 测试框架，覆盖登录、2FA 与 CI。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/nickeynikolovv/qa-automation-pro-skill
 - 调用: 未安装，收藏备查
 
 ### [nidhinjs/prompt-master（提示词写作技能）](cards/external-collection/nidhinjs-prompt-master.md)
@@ -5494,6 +5606,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/oxylabs/web-api-skills
+- 调用: 未安装，收藏备查
+
+### [paipiange2/easygame（AI 小游戏多平台一键发布）](cards/external-collection/paipiange2-easygame.md)
+
+- 一句话: AI 小游戏多平台一键发布与小白可视化工作台（原 ai-minigame-publisher）：400+ 模板、可选 AI 二创、17 平台一键上架。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/paipiange2/easygame
 - 调用: 未安装，收藏备查
 
 ### [paperclipai/paperclip（Agent 管理应用的技能包）](cards/external-collection/paperclipai-paperclip.md)
