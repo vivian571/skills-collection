@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 864 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 879 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -118,6 +118,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/23blocks-OS/ai-maestro
+- 调用: 未安装，收藏备查
+
+### [37800556-boop/product-story-skill（剧情带货编剧单技能）](cards/external-collection/37800556-boop-product-story-skill.md)
+
+- 一句话: 用产品故事、新闻改编和 11 条案例，写出有情感转折与购买理由的中文短片剧本，Codex 单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/37800556-boop/product-story-skill
 - 调用: 未安装，收藏备查
 
 ### [7etsuo/banger（Suno 热歌写作单技能）](cards/external-collection/7etsuo-banger.md)
@@ -472,6 +480,14 @@
 - 位置: https://github.com/CTO-DRS/design-arsenal
 - 调用: 未安装，收藏备查
 
+### [CaoGongce02/insight-research-skills（科研七技能）](cards/external-collection/caogongce02-insight-research-skills.md)
+
+- 一句话: 作者用 Claude Code 和 Codex 做科研的七个 Skills（见地）。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/CaoGongce02/insight-research-skills
+- 调用: 未安装，收藏备查
+
 ### [Carm1ne6/quant-strategies（量化交易手册技能集）](cards/external-collection/carm1ne6-quant-strategies.md)
 
 - 一句话: 量化交易手册：14 套机构公开策略、10 个基于 SEC 13F 与 CFTC 数据的 bot、10 个交易台，树内 34 个 SKILL.md。
@@ -518,6 +534,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/ChaseSunstrom/sampo
+- 调用: 未安装，收藏备查
+
+### [Chee-0806/potato-skills（中文开发难题 Router 技能集）](cards/external-collection/chee-0806-potato-skills.md)
+
+- 一句话: 用中文描述开发难题，Router 结合项目推荐下一步并给出可直接使用的提示词。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Chee-0806/potato-skills
 - 调用: 未安装，收藏备查
 
 ### [ChefZihengChen/collage-cover-design（拼贴封面设计单技能）](cards/external-collection/chefzihengchen-collage-cover-design.md)
@@ -662,6 +686,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/DeadInternetStudios/unslop-godot
+- 调用: 未安装，收藏备查
+
+### [DeadInternetStudios/wet-pixels（像素画动态光照单技能）](cards/external-collection/deadinternetstudios-wet-pixels.md)
+
+- 一句话: 像素画加实时 3D 动态光照，面向任意游戏引擎的 Agent 技能与 Python 工具包。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/DeadInternetStudios/wet-pixels
 - 调用: 未安装，收藏备查
 
 ### [DietrichGebert/ponytail（懒人程序员思维技能）](cards/external-collection/dietrichgebert-ponytail.md)
@@ -1014,6 +1046,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/JDhruv14/line-art-animation
+- 调用: 未安装，收藏备查
+
+### [JLSteenwyk/iris（科学可视化技能集）](cards/external-collection/jlsteenwyk-iris.md)
+
+- 一句话: 科学绘图、插图、图文摘要与无障碍图表的开源技能集（Iris）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/JLSteenwyk/iris
 - 调用: 未安装，收藏备查
 
 ### [JSONbored/awesome-Muse（HeyClaude 技能注册表清单）](cards/external-collection/jsonbored-awesome-Muse.md)
@@ -2224,6 +2264,14 @@
 - 位置: https://github.com/abdelaalimouid/qgis-agent
 - 调用: 未安装，收藏备查
 
+### [abdelali-01/github-profile-studio（GitHub 主页重建单技能）](cards/external-collection/abdelali-01-github-profile-studio.md)
+
+- 一句话: 重建整个 GitHub 主页：设计页、产品图、简介、置顶与项目 README。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/abdelali-01/github-profile-studio
+- 调用: 未安装，收藏备查
+
 ### [abdiraimov-otabek/dashboard-design-skill（仪表盘设计技能）](cards/external-collection/abdiraimov-otabek-dashboard-design-skill.md)
 
 - 一句话: 教 coding agent 做出干净、不误导人的仪表盘的单技能：KPI 卡片、图表、日期选择器、排名列表与布局，并用真实截图自查后才收工。
@@ -2590,6 +2638,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/assb-lab/github-issue-flow
+- 调用: 未安装，收藏备查
+
+### [atharva557/teach-me-everything（主题转交互式教材单技能）](cards/external-collection/atharva557-teach-me-everything.md)
+
+- 一句话: 把任意主题或学习材料变成交互式教材式学习书，一个 HTML 文件适配手机与电脑。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/atharva557/teach-me-everything
 - 调用: 未安装，收藏备查
 
 ### [atharvamhaske/viral-hook-launch（网站转 7 秒病毒风启动视频单技能）](cards/external-collection/atharvamhaske-viral-hook-launch.md)
@@ -3624,6 +3680,14 @@
 - 位置: https://github.com/fahniazz/shorts-studio-skills
 - 调用: 未安装，收藏备查
 
+### [farrashaykar/not-just-x（跨媒介去 AI 味单技能）](cards/external-collection/farrashaykar-not-just-x.md)
+
+- 一句话: 面向各种媒介的去 AI 味与人性化技能，支持英文、印尼文与中文（beta）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/farrashaykar/not-just-x
+- 调用: 未安装，收藏备查
+
 ### [fcakyon/claude-codex-settings（Claude Code / Codex 配置与插件集）](cards/external-collection/fcakyon-claude-codex-settings.md)
 
 - 一句话: 久经实战的 Claude Code、OpenAI Codex、Cursor 配置、插件、hooks 与 agents，支持 Kimi、MiniMax、GLM API，树内 153 个 SKILL.md。
@@ -3774,6 +3838,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/francosae/maneki-vfx
+- 调用: 未安装，收藏备查
+
+### [frankchu91/elemental-agent-skills（三元素 Agent 技能）](cards/external-collection/frankchu91-elemental-agent-skills.md)
+
+- 一句话: 设计原则、项目目标、实证研究三个技能组成自主 Agent 的闭环。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/frankchu91/elemental-agent-skills
 - 调用: 未安装，收藏备查
 
 ### [frontmost-ai/aeo-skills（AEO 技能集）](cards/external-collection/frontmost-ai-aeo-skills.md)
@@ -3950,6 +4022,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/gosuda/The-Dalcom-Skills
+- 调用: 未安装，收藏备查
+
+### [gouzikit/claude-defender（Claude 多账号隔离单技能）](cards/external-collection/gouzikit-claude-defender.md)
+
+- 一句话: Claude / Claude Code 多账号防封与隔离的 Agent 技能加零依赖 CLI。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/gouzikit/claude-defender
 - 调用: 未安装，收藏备查
 
 ### [greensock/gsap-skills（GSAP 官方动画技能）](cards/external-collection/greensock-gsap-skills.md)
@@ -4254,6 +4334,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/hoobnn/hoobnn-skills
+- 调用: 未安装，收藏备查
+
+### [hooosberg/SOP.md（纯文本工作流契约与 MCP）](cards/external-collection/hooosberg-sop.md.md)
+
+- 一句话: RFC 2119 纯文本工作流契约、随时间衰减的路由与 7 工具 MCP 服务器。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/hooosberg/SOP.md
 - 调用: 未安装，收藏备查
 
 ### [hugohe3/ppt-master（文档转原生 PPT 技能）](cards/external-collection/hugohe3-ppt-master.md)
@@ -4638,6 +4726,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/kjranyone/artcraft-agent-skills
+- 调用: 未安装，收藏备查
+
+### [kkmookhey/outpace（离线 DFIR 技能集）](cards/external-collection/kkmookhey-outpace.md)
+
+- 一句话: 离线数字取证工具与 Agent 技能：指标情报源、日志扫描，以及调查与报告技能。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/kkmookhey/outpace
 - 调用: 未安装，收藏备查
 
 ### [knowledgeislands/ki-agentic-harness（知识岛 agent 装备库）](cards/external-collection/knowledgeislands-ki-agentic-harness.md)
@@ -5222,6 +5318,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/mvschwarz/openrig
+- 调用: 未安装，收藏备查
+
+### [myzhao0114-del/automatic-word（Word 修订模式排版单技能）](cards/external-collection/myzhao0114-del-automatic-word.md)
+
+- 一句话: AI 识别 Word 文档结构，在修订模式下按规范分步排版（SCI / APA / 公文 / 毕业论文）。
+- 来源: 外部
+- 许可: 许可未标注
+- 位置: https://github.com/myzhao0114-del/automatic-word
 - 调用: 未安装，收藏备查
 
 ### [nagisanzenin/nonhuman（Agent 优先编码模式单技能）](cards/external-collection/nagisanzenin-nonhuman.md)
@@ -6240,6 +6344,14 @@
 - 位置: https://github.com/skrodahl/delegate-to-local
 - 调用: 未安装，收藏备查
 
+### [smixs/fabrika（编码 Agent 信任系统技能集）](cards/external-collection/smixs-fabrika.md)
+
+- 一句话: Fabrika 是给编码 Agent 的信任系统：运行手册、技能与钩子，让 Agent 写代码并证明其工作。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/smixs/fabrika
+- 调用: 未安装，收藏备查
+
 ### [smixs/mentor（会话复盘洞察技能）](cards/external-collection/smixs-mentor.md)
 
 - 一句话: 读你本地的 Claude Code / Codex 会话记录，写一份 /insights 风格的 HTML 复盘报告：做了什么、在哪丢时间、每个重复摩擦对应的具体修复办法，单技能。
@@ -6302,6 +6414,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/stancsz/northstar
+- 调用: 未安装，收藏备查
+
+### [starl3xx/ethical-genealogy-agent-kit（伦理家谱研究工具包）](cards/external-collection/starl3xx-ethical-genealogy-agent-kit.md)
+
+- 一句话: 面向伦理化 AI 家谱研究的开源工具包与多平台插件。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/starl3xx/ethical-genealogy-agent-kit
 - 调用: 未安装，收藏备查
 
 ### [starslingdev/skills（Agent 原生 CI 技能）](cards/external-collection/starslingdev-skills.md)
