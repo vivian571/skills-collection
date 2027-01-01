@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 879 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 892 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -342,6 +342,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/ApolloMonasa/contest-solver
+- 调用: 未安装，收藏备查
+
+### [Appllama/appllama-skills（高收入应用模式转移动界面技能）](cards/external-collection/appllama-appllama-skills.md)
+
+- 一句话: 把头部高收入应用的模式转成原生品质移动端界面的 Agent 技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/Appllama/appllama-skills
 - 调用: 未安装，收藏备查
 
 ### [Ar9av/obsidian-wiki（Obsidian 数字大脑技能集）](cards/external-collection/ar9av-obsidian-wiki.md)
@@ -784,6 +792,14 @@
 - 位置: https://github.com/EbrahimAbdelwahed/cold-email-skill
 - 调用: 未安装，收藏备查
 
+### [EddizEge/photoskin（3D 模型代码皮肤单技能）](cards/external-collection/eddizege-photoskin.md)
+
+- 一句话: 不用图片文件、纯用代码给普通 3D 模型生成写实表面（three.js，实验性）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/EddizEge/photoskin
+- 调用: 未安装，收藏备查
+
 ### [Egonex-AI/Understand-Anything（代码知识图谱理解技能）](cards/external-collection/egonex-ai-understand-anything.md)
 
 - 一句话: 把任何代码变成可探索、可搜索的交互式知识图谱——「Graphs that teach > graphs that impress」，9 个 SKILL.md。
@@ -846,6 +862,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/Fallen-leaves089/project-health
+- 调用: 未安装，收藏备查
+
+### [Fandhe-AI/agent-cli-skills（Agent CLI 技能集）](cards/external-collection/fandhe-ai-agent-cli-skills.md)
+
+- 一句话: 仓库简介为空的 Agent CLI 相关技能集，树内含多个主流 Agent CLI 的技能。
+- 来源: 外部
+- 许可: 未标注
+- 位置: https://github.com/Fandhe-AI/agent-cli-skills
 - 调用: 未安装，收藏备查
 
 ### [Fangx-AI/awesome-xiaodou（小豆皇帝模拟器技能）](cards/external-collection/fangx-ai-awesome-xiaodou.md)
@@ -1038,6 +1062,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Intelfy-Co/virality-skills
+- 调用: 未安装，收藏备查
+
+### [ItIsCuthNotCup/bloodbag（Blood 语言默认配置单技能）](cards/external-collection/itiscuthnotcup-bloodbag.md)
+
+- 一句话: 把编码 Agent 配置为默认使用 Blood 语言及经 SHA-256 校验的 Blood CLI 工具。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/ItIsCuthNotCup/bloodbag
 - 调用: 未安装，收藏备查
 
 ### [JDhruv14/line-art-animation（线条动画技能）](cards/external-collection/jdhruv14-line-art-animation.md)
@@ -2472,6 +2504,14 @@
 - 位置: https://github.com/alibaba/open-code-review
 - 调用: 未安装，收藏备查
 
+### [alirezarezvani/claude-code-skill-factory（Claude 技能工厂工具包）](cards/external-collection/alirezarezvani-claude-code-skill-factory.md)
+
+- 一句话: 构建与部署生产级 Claude 技能、代码 Agent、自定义斜杠命令与 LLM 提示词的工具包。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/alirezarezvani/claude-code-skill-factory
+- 调用: 未安装，收藏备查
+
 ### [alirezarezvani/claude-skills（380 技能大合集）](cards/external-collection/alirezarezvani-claude-skills.md)
 
 - 一句话: "380 Claude Code skills & agent skills & plugins" —— 实测树里 465 个 SKILL.md 的综合大合集。
@@ -3632,6 +3672,14 @@
 - 位置: https://github.com/eust-w/open-robotics-plugin
 - 调用: 未安装，收藏备查
 
+### [ever-just/agentskills（深度研究与工程技能大合集）](cards/external-collection/ever-just-agentskills.md)
+
+- 一句话: 面向文件型编码 Agent 的大合集，覆盖深度研究、OSINT、生产 Agent 审计、设计、动画、部署与技术写作。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/ever-just/agentskills
+- 调用: 未安装，收藏备查
+
 ### [evertrustai/claude-hunter（漏洞赏金与安全研究技能库）](cards/external-collection/evertrustai-claude-hunter.md)
 
 - 一句话: Claude Code 漏洞赏金与安全研究技能库：208 个技能、16 条斜杠命令，覆盖 AI/LLM、API、Web、云、移动与 Web3 等 13 个安全域。
@@ -4384,6 +4432,14 @@
 - 位置: https://github.com/ikaijua/Awesome-AITools
 - 调用: 未安装，收藏备查
 
+### [imagine-art/skills（ImagineArt 生成技能集）](cards/external-collection/imagine-art-skills.md)
+
+- 一句话: 经 ImagineArt MCP 做 AI 图片、视频、配音与音效生成的插件技能集。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/imagine-art/skills
+- 调用: 未安装，收藏备查
+
 ### [indie-dev-kevin/build-software（可维护软件构建技能）](cards/external-collection/indie-dev-kevin-build-software.md)
 
 - 一句话: 《用 AI 构建可维护软件》指南的配套仓：需求、设计、执行、验收四阶段 Claude Code 技能，树内 5 个 SKILL.md 含 1 个旧版复本。
@@ -5000,6 +5056,14 @@
 - 位置: https://github.com/majiayu000/claude-skill-registry
 - 调用: 未安装，收藏备查
 
+### [makeev/alphai-holiday-skills（金融新闻与 SEC 文件技能）](cards/external-collection/makeev-alphai-holiday-skills.md)
+
+- 一句话: 经 AlphAI MCP 研究金融新闻与 SEC 文件：组合体检、内部人信念、假期归来简报与指引评分。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/makeev/alphai-holiday-skills
+- 调用: 未安装，收藏备查
+
 ### [manalens/game-marketing-skills（独立游戏营销技能集）](cards/external-collection/manalens-game-marketing-skills.md)
 
 - 一句话: 独立游戏营销技能：Steam 页面评审、Shorts/TikTok 脚本、Reddit 帖、开发日志、媒体包、发售时间线与愿望单归因。
@@ -5070,6 +5134,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/maxg-agency/skills
+- 调用: 未安装，收藏备查
+
+### [mcncarl/yichen-content-archive（多平台收藏归档单技能）](cards/external-collection/mcncarl-yichen-content-archive.md)
+
+- 一句话: 把抖音、小红书、X 等 16 个平台的收藏与链接存成本地可检索资料库。
+- 来源: 外部
+- 许可: NOASSERTION
+- 位置: https://github.com/mcncarl/yichen-content-archive
 - 调用: 未安装，收藏备查
 
 ### [mcncarl/yichen-skills（微信/QQ 数据与内容归档技能集）](cards/external-collection/mcncarl-yichen-skills.md)
@@ -5174,6 +5246,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/millibook/polymarket-checks
+- 调用: 未安装，收藏备查
+
+### [minorun365/unslop-ai-text（日语去 AI 味单技能）](cards/external-collection/minorun365-unslop-ai-text.md)
+
+- 一句话: 与另一个 AI 一起改掉 AI 味日语文本。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/minorun365/unslop-ai-text
 - 调用: 未安装，收藏备查
 
 ### [miqdadbadjuber/anti-slop（去 AI 味规则技能集）](cards/external-collection/miqdadbadjuber-anti-slop.md)
@@ -6144,6 +6224,14 @@
 - 位置: https://github.com/sarojkjha/aaj-marketing-skills
 - 调用: 未安装，收藏备查
 
+### [satyakwok/ngindo（印尼语写作与翻译单技能）](cards/external-collection/satyakwok-ngindo.md)
+
+- 一句话: 按语境写印尼语，并在印尼语与英语之间互译。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/satyakwok/ngindo
+- 调用: 未安装，收藏备查
+
 ### [say8425/SimpleKorean（易懂韩语写作技能）](cards/external-collection/say8425-simplekorean.md)
 
 - 一句话: 让 LLM 把技术文档和聊天回答写成简单易懂的韩语，源自 SimpleEnglish（ASD-STE100）的韩语派生项目。
@@ -6520,6 +6608,14 @@
 - 位置: https://github.com/teng-lin/notebooklm-py
 - 调用: 未安装，收藏备查
 
+### [tewarishishir/dataforge（指标数据流水线技能）](cards/external-collection/tewarishishir-dataforge.md)
+
+- 一句话: 四个技能按项目清单构建指标流水线，技能本身不含你的目录、表或领域名（Databricks 与 DuckDB）。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/tewarishishir/dataforge
+- 调用: 未安装，收藏备查
+
 ### [thatmike1/claude-skills（多 Agent 会话管理技能集）](cards/external-collection/thatmike1-claude-skills.md)
 
 - 一句话: 同时跑多个 Claude Code / Codex agent 的技能与脚本：会话阅读、线程分诊、盲验委派、晨晚简报与思维结构化。
@@ -6878,6 +6974,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/xingkongliang/skills-manager
+- 调用: 未安装，收藏备查
+
+### [xraymemory/shrooms.md（用途未明单技能）](cards/external-collection/xraymemory-shrooms.md.md)
+
+- 一句话: 仓库简介仅为一句口号、未说明用途的根目录单技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/xraymemory/shrooms.md
 - 调用: 未安装，收藏备查
 
 ### [yan-labs/yan-skills（Yan 的 Agent 技能集）](cards/external-collection/yan-labs-yan-skills.md)
