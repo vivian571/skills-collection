@@ -1,6 +1,6 @@
 # CATALOG · 技能总索引
 
-共 892 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
+共 905 张卡，7 个分类。本文件由 `scripts/build_catalog.py` 自动生成，不要手改。
 
 ## 写作与出版
 
@@ -103,6 +103,14 @@
 - 调用: 「解这道立体几何题」「随机出一道圆锥曲线题」「把这道物理题做成讲解视频」
 
 ## 外部收藏
+
+### [0x0funky/agent-sprite-forge（2D 游戏美术资产锻造技能）](cards/external-collection/0x0funky-agent-sprite-forge.md)
+
+- 一句话: 做像素角色、精灵表、角色动画、瓦片地图与特效等 2D 游戏资产的 Agent 技能集。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/0x0funky/agent-sprite-forge
+- 调用: 未安装，收藏备查
 
 ### [1npo/dossier（带引用、可定位提交的 HTML 调研档案）](cards/external-collection/1npo-dossier.md)
 
@@ -358,6 +366,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/Ar9av/obsidian-wiki
+- 调用: 未安装，收藏备查
+
+### [Asakitan/midolan-atelier-skills（米多岚角色画室技能）](cards/external-collection/asakitan-midolan-atelier-skills.md)
+
+- 一句话: 两套角色制作技能：从数学原画、逐笔回放到 Blender 绑定、步态和衣发模拟，含例图与复现指南。
+- 来源: 外部
+- 许可: NOASSERTION
+- 位置: https://github.com/Asakitan/midolan-atelier-skills
 - 调用: 未安装，收藏备查
 
 ### [AspireSpartan/spirit-of-fire-sdd（Halo Wars 主题规格驱动开发技能包）](cards/external-collection/aspirespartan-spirit-of-fire-sdd.md)
@@ -646,6 +662,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/D0shi-Eng/AI-Engineering-Skills
+- 调用: 未安装，收藏备查
+
+### [DanisFabric/pixel-city-atlas（像素城市图鉴单技能）](cards/external-collection/danisfabric-pixel-city-atlas.md)
+
+- 一句话: 把真实地点做成可交互的等距像素城市，可跟随通勤者在黄昏城市里移动。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/DanisFabric/pixel-city-atlas
 - 调用: 未安装，收藏备查
 
 ### [Dankosik/cargo-modernize（Rust 版本现代化技能）](cards/external-collection/dankosik-cargo-modernize.md)
@@ -1800,6 +1824,14 @@
 - 位置: https://github.com/PaodingAI/skills
 - 调用: 未安装，收藏备查
 
+### [PestoPost/claude-marketing-skills（社媒营销技能集）](cards/external-collection/pestopost-claude-marketing-skills.md)
+
+- 一句话: 免费 Claude 社媒技能：审计、报告、去 AI 味、钩子、内容再利用、主页与内容计划。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/PestoPost/claude-marketing-skills
+- 调用: 未安装，收藏备查
+
 ### [PigeonAI-Yang/ymt-ui-style-system（25 种 UI 风格系统单技能）](cards/external-collection/pigeonai-yang-ymt-ui-style-system.md)
 
 - 一句话: 25 种现成 UI 风格（macOS、Linear、Notion、报纸、终端等）任选，做完自动检查不过关不许交，根目录单技能。
@@ -1814,6 +1846,14 @@
 - 来源: 外部
 - 许可: NOASSERTION（仓库未声明标准 SPDX 许可）
 - 位置: https://github.com/Platanor/hardware-compliance-handbook
+- 调用: 未安装，收藏备查
+
+### [Pominis/pominis（互动剧集 AI 工作室）](cards/external-collection/pominis-pominis.md)
+
+- 一句话: 开源互动剧集 AI 工作室：一句话做可玩的剧集、由观众决定走向；本仓主体是工作室产品，树内附多插件技能。
+- 来源: 外部
+- 许可: AGPL-3.0
+- 位置: https://github.com/Pominis/pominis
 - 调用: 未安装，收藏备查
 
 ### [Priyanshu-byte-coder/contributor-magnet（开源仓库贡献者磁铁 10 技能）](cards/external-collection/priyanshu-byte-coder-contributor-magnet.md)
@@ -2214,6 +2254,14 @@
 - 来源: 外部
 - 许可: 未标注（API 未返回 SPDX）
 - 位置: https://github.com/XiaoMaColtAI/math-modeling-skill
+- 调用: 未安装，收藏备查
+
+### [Yash-Kavaiya/research-scholar-agent-skills（科研全周期 59 技能）](cards/external-collection/yash-kavaiya-research-scholar-agent-skills.md)
+
+- 一句话: 覆盖选题到答辩的科研全周期 59 个 Agent 技能，每技能带参考指南。
+- 来源: 外部
+- 许可: 许可未标注
+- 位置: https://github.com/Yash-Kavaiya/research-scholar-agent-skills
 - 调用: 未安装，收藏备查
 
 ### [YeagerZhao/feishu-interview-retro（飞书访谈复盘技能）](cards/external-collection/yeagerzhao-feishu-interview-retro.md)
@@ -3152,6 +3200,14 @@
 - 位置: https://github.com/code-yeongyu/oh-my-openagent
 - 调用: 未安装，收藏备查
 
+### [coder-xieshijie/dev-skills（生产级开发技能集）](cards/external-collection/coder-xieshijie-dev-skills.md)
+
+- 一句话: 从需求到可验证、可合并 PR 的生产级 Agent 技能集。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/coder-xieshijie/dev-skills
+- 调用: 未安装，收藏备查
+
 ### [codesiddhant/3d-animator-lite（一句话出电影感 3D 动画 MP4）](cards/external-collection/codesiddhant-3d-animator-lite.md)
 
 - 一句话: Claude Code 3D 动画技能：打一句话，得到电影感 3D 动画 MP4，纯代码（three.js），1 个 SKILL.md。
@@ -3478,6 +3534,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/doorlessai/stickman-video-director
+- 调用: 未安装，收藏备查
+
+### [dososo/blcaptain-book-pages（书页图文排版单技能）](cards/external-collection/dososo-blcaptain-book-pages.md)
+
+- 一句话: 把一篇文章排成像书刊内页的多页图片，16 套版式，可发 X 和小红书。
+- 来源: 外部
+- 许可: Apache-2.0
+- 位置: https://github.com/dososo/blcaptain-book-pages
 - 调用: 未安装，收藏备查
 
 ### [dream-num/univer-sdk-skills（Univer 集成开发技能）](cards/external-collection/dream-num-univer-sdk-skills.md)
@@ -4472,6 +4536,14 @@
 - 位置: https://github.com/isatimur/catalog-md
 - 调用: 未安装，收藏备查
 
+### [izlabs/tvckit（Blender 产品广告片单技能）](cards/external-collection/izlabs-tvckit.md)
+
+- 一句话: 用照片在 Blender 里做 3D 产品广告片与产品视频的 Agent 技能。
+- 来源: 外部
+- 许可: GPL-3.0
+- 位置: https://github.com/izlabs/tvckit
+- 调用: 未安装，收藏备查
+
 ### [j3lte/dutch-data（荷兰公共数据 MCP 与技能集）](cards/external-collection/j3lte-dutch-data.md)
 
 - 一句话: 荷兰公共数据（CBS、Politie、Tweede Kamer、Rechtspraak、wetten、Rijkswaterstaat、data.overheid.nl）给 LLM agent 用：MCP 服务器、CLI 与 Claude 技能，树内 28 个 SKILL.md。
@@ -5016,6 +5088,14 @@
 - 位置: https://github.com/lumpen-mya/claude-handoff
 - 调用: 未安装，收藏备查
 
+### [lutfur-rahman-build/ai-talking-head-reel-editor（口播视频竖屏剪辑单技能）](cards/external-collection/lutfur-rahman-build-ai-talking-head-reel-editor.md)
+
+- 一句话: 把原始口播视频剪成高级感竖屏 Reel 的 Claude Code / Agent 技能。
+- 来源: 外部
+- 许可: NOASSERTION
+- 位置: https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor
+- 调用: 未安装，收藏备查
+
 ### [luxmanbhattarai/SkillForge（277 技能通用技能库）](cards/external-collection/luxmanbhattarai-skillforge.md)
 
 - 一句话: 通用 AI agent 技能库：277 个技能、24 个 agent、16 条工作流，覆盖 AI 工程、架构、认证、Claude Code、Codex 等方向。
@@ -5398,6 +5478,14 @@
 - 来源: 外部
 - 许可: Apache-2.0
 - 位置: https://github.com/mvschwarz/openrig
+- 调用: 未安装，收藏备查
+
+### [mys1erious/ux-playbook（产品界面 UX 手册单技能）](cards/external-collection/mys1erious-ux-playbook.md)
+
+- 一句话: 让编码 Agent 做安静、清晰、快速的产品界面的技能。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/mys1erious/ux-playbook
 - 调用: 未安装，收藏备查
 
 ### [myzhao0114-del/automatic-word（Word 修订模式排版单技能）](cards/external-collection/myzhao0114-del-automatic-word.md)
@@ -6456,6 +6544,14 @@
 - 位置: https://github.com/smixs/visual-story
 - 调用: 未安装，收藏备查
 
+### [smukh/founder-decisions（创始人决策 19 技能）](cards/external-collection/smukh-founder-decisions.md)
+
+- 一句话: 24 篇文章、14 位思想者炼成的 19 个创始人决策技能，含离线提示词构建器与计算器。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/smukh/founder-decisions
+- 调用: 未安装，收藏备查
+
 ### [solanabr/ai-kit（Solana 专家构建者配置技能）](cards/external-collection/solanabr-ai-kit.md)
 
 - 一句话: 给 Solana 专家构建者的 Claude Code / Codex 配置：CLAUDE.md、agents、commands、hooks、rules、skills 与 settings，覆盖 Web、Anchor、Pinocchio 等，共 4 个 SKILL.md。
@@ -6526,6 +6622,14 @@
 - 来源: 外部
 - 许可: MIT
 - 位置: https://github.com/staryone/motlab
+- 调用: 未安装，收藏备查
+
+### [sunmodza/picgrep（本地图片 grep 工具与技能）](cards/external-collection/sunmodza-picgrep.md)
+
+- 一句话: 用 Rust 按对象、布局、OCR 与 CLIP 检索本地图片，面向终端与 AI Agent；本仓主体是检索工具。
+- 来源: 外部
+- 许可: MIT
+- 位置: https://github.com/sunmodza/picgrep
 - 调用: 未安装，收藏备查
 
 ### [supabase/agent-skills（Supabase 官方 agent 技能）](cards/external-collection/supabase-agent-skills.md)
